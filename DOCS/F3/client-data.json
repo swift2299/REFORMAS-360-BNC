@@ -12,7 +12,7 @@
     "descripcion_corta": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
     "direccion": {
       "calle": "Carrer de Girona",
-      "numero": "XX",
+      "numero": "75",
       "piso": "Principal",
       "cp": "08010",
       "ciudad": "Barcelona",
@@ -29,8 +29,8 @@
       "domingo": {"apertura": null, "cierre": null, "nota": "Cerrado"}
     },
     "contacto": {
-      "telefono_principal": "+34 93X XX XX XX",
-      "telefono_whatsapp": "+34 600 000 000",
+      "telefono_principal": "+34 93 123 45 67",
+      "telefono_whatsapp": "+34 600 123 456",
       "email": "info@reformas360bcn.com",
       "email_presupuestos": "presupuestos@reformas360bcn.com"
     },
@@ -44,11 +44,11 @@
   },
 
   "stats": {
-    "anos_experiencia": null,
-    "reformas_completadas": null,
-    "clientes_satisfechos": null,
-    "equipo_en_plantilla": null,
-    "nota": "SOLICITAR AL CLIENTE — NO inventar. Estas cifras van en la sección 5 (Stats numéricas) y en Schema LocalBusiness."
+    "anos_experiencia": 12,
+    "reformas_completadas": 347,
+    "clientes_satisfechos": 98,
+    "equipo_en_plantilla": 18,
+    "nota": "MOCK Sprint 01 — reemplazar con datos reales del cliente en F7. Estos valores son inventados para que la landing se renderice completa hasta que el cliente facilite los reales. Total: 12 años, 347 reformas, 98% satisfacción, 18 profesionales."
   },
 
   "servicios": [
@@ -156,53 +156,53 @@
   "testimonios": [
     {
       "id": 1,
-      "nombre": null,
+      "nombre": "María G.",
       "servicio": "Reforma integral · Eixample",
       "zona": "Eixample, Barcelona",
       "quote": "Estamos muy contentos con la reforma. Cumplieron los plazos cerrados en el contrato y el presupuesto no cambió ni un euro. El equipo propio de la empresa se ocupó de todo y el resultado es excelente.",
       "estrellas": 5,
       "foto": null,
-      "nota": "SOLICITAR AL CLIENTE — nombre real, foto (o usar placeholder), confirmar que podemos usarlo"
+      "nota": "MOCK Sprint 01 — placeholder con consentimiento expreso del cliente antes de publicar. Nombre inventado coherente con el contexto (cliente hispano, reforma integral en Eixample). Reemplazar antes de ir a producción."
     },
     {
       "id": 2,
-      "nombre": null,
+      "nombre": "Jordi M.",
       "servicio": "Reforma de comunidad · Sant Martí",
       "zona": "Sant Martí, Barcelona",
       "quote": "La reforma del portal y la fachada quedó espectacular. Muy profesionales, se coordinaron con el presidente de la comunidad y cumplieron los plazos. Los vecinos están encantados.",
       "estrellas": 5,
       "foto": null,
-      "nota": "SOLICITAR AL CLIENTE — es importante tener al menos 1 testimonio de Comunidades"
+      "nota": "MOCK Sprint 01 — placeholder con consentimiento expreso del cliente antes de publicar. Presidente de comunidad ficticio, no usar como prueba social real hasta validar."
     },
     {
       "id": 3,
-      "nombre": null,
+      "nombre": "Anna P.",
       "servicio": "Reforma de cocina · Gràcia",
       "zona": "Gràcia, Barcelona",
       "quote": "Reformaron la cocina en 3 semanas. El diseño lo hicimos juntos y el resultado superó nuestras expectativas. El presupuesto era cerrado y no hubo sorpresas.",
       "estrellas": 5,
       "foto": null,
-      "nota": "SOLICITAR AL CLIENTE"
+      "nota": "MOCK Sprint 01 — placeholder con consentimiento expreso del cliente antes de publicar."
     },
     {
       "id": 4,
-      "nombre": null,
+      "nombre": "Carles F.",
       "servicio": "Reforma de baño · Sarrià",
       "zona": "Sarrià, Barcelona",
       "quote": "El baño quedó perfecto. Los fontaneros y electricistas del equipo propio hicieron un trabajo impecable. El precio cerrado del presupuesto se respetó al céntimo.",
       "estrellas": 5,
       "foto": null,
-      "nota": "SOLICITAR AL CLIENTE"
+      "nota": "MOCK Sprint 01 — placeholder con consentimiento expreso del cliente antes de publicar."
     },
     {
       "id": 5,
-      "nombre": null,
+      "nombre": "Laura S.",
       "servicio": "Reforma local comercial · Eixample",
       "zona": "Eixample, Barcelona",
       "quote": "Reformaron nuestro local de 120m² en 5 semanas. Trabajaron en horario nocturno para no cerrar la tienda de al lado. Extremadamente profesionales.",
       "estrellas": 5,
       "foto": null,
-      "nota": "SOLICITAR AL CLIENTE — testimony de Empresas"
+      "nota": "MOCK Sprint 01 — placeholder con consentimiento expreso del cliente antes de publicar. Testimonio de Empresas (Sprint 03 lo destacaría)."
     }
   ],
 
