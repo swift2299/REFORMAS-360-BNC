@@ -346,16 +346,132 @@
       <div class="container">
         <header class="section-header">
           <h2 id="segmentos-h" class="section-header__title" data-i18n="segmentos.title">Soluciones para cada tipo de cliente</h2>
-          <p class="section-header__subtitle" data-i18n="segmentos.subtitle">Sprint 03: 3 cards (Particulares / Comunidades destacado / Empresas)</p>
+          <p class="section-header__subtitle" data-i18n="segmentos.subtitle">Adaptamos cada reforma a tu realidad: vivienda, comunidad o negocio.</p>
         </header>
+        <ul class="segmentos-grid" role="list">
+          <li class="segmento-card">
+            <div class="segmento-card__icon" aria-hidden="true">
+              <svg class="segmento-card__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="32" height="32">
+                <path d="M3 12L12 3l9 9"/>
+                <path d="M5 10v10h14V10"/>
+                <path d="M9 20v-6h6v6"/>
+              </svg>
+            </div>
+            <h3 class="segmento-card__title" data-i18n="segmentos.items.particulares.title">Particulares</h3>
+            <p class="segmento-card__desc" data-i18n="segmentos.items.particulares.desc">Reforma integral de pisos y casas con presupuesto cerrado y plazos por escrito.</p>
+            <a href="#servicios" class="ds-btn ds-btn--ghost-accent segmento-card__cta" data-i18n="segmentos.items.particulares.cta">Ver servicios</a>
+          </li>
+
+          <li class="segmento-card segmento-card--featured">
+            <span class="segmento-card__badge" data-i18n="segmentos.items.comunidades.badge">Servicio destacado</span>
+            <div class="segmento-card__icon" aria-hidden="true">
+              <svg class="segmento-card__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="32" height="32">
+                <path d="M3 21V8l9-5 9 5v13"/>
+                <path d="M9 21V12h6v9"/>
+                <path d="M9 8h.01M15 8h.01"/>
+              </svg>
+            </div>
+            <h3 class="segmento-card__title" data-i18n="segmentos.items.comunidades.title">Comunidades de vecinos</h3>
+            <p class="segmento-card__desc" data-i18n="segmentos.items.comunidades.desc">Portales, fachadas, ascensores y zonas comunes con experiencia demostrable.</p>
+            <a href="#servicios" class="ds-btn ds-btn--primary segmento-card__cta" data-i18n="segmentos.items.comunidades.cta">Ver más</a>
+          </li>
+
+          <li class="segmento-card">
+            <div class="segmento-card__icon" aria-hidden="true">
+              <svg class="segmento-card__icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="32" height="32">
+                <rect x="3" y="7" width="18" height="13" rx="2"/>
+                <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                <path d="M3 13h18"/>
+              </svg>
+            </div>
+            <h3 class="segmento-card__title" data-i18n="segmentos.items.empresas.title">Empresas y locales</h3>
+            <p class="segmento-card__desc" data-i18n="segmentos.items.empresas.desc">Reforma de oficinas y locales comerciales sin interrumpir tu actividad.</p>
+            <a href="#servicios" class="ds-btn ds-btn--ghost-accent segmento-card__cta" data-i18n="segmentos.items.empresas.cta">Ver servicios</a>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section id="servicios" class="section" aria-labelledby="servicios-h">
+    <section id="servicios" class="section section--alt" aria-labelledby="servicios-h">
       <div class="container">
         <header class="section-header">
           <h2 id="servicios-h" class="section-header__title" data-i18n="servicios.title">Nuestros servicios</h2>
+          <p class="section-header__subtitle" data-i18n="servicios.subtitle">Cubrimos todo el ciclo de la reforma, desde el proyecto hasta la entrega de llaves.</p>
         </header>
+        <ul class="servicios-grid" role="list">
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="reforma-integral">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.reforma-integral.title">Reforma integral</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.reforma-integral.desc">Transformamos tu hogar al completo con presupuesto cerrado, proyecto y dirección de obra.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="reforma-cocinas">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.reforma-cocinas.title">Reforma de cocinas</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.reforma-cocinas.desc">Diseño, derribo, instalaciones y mobiliario. Cocinas funcionales y con estilo.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="reforma-banos">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.reforma-banos.title">Reforma de baños</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.reforma-banos.desc">Cambio de distribución, sanitarios nuevos, grifería y revestimientos de calidad.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="pintura-acabados">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><polyline points="9 18 15 12 9 6"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.pintura-acabados.title">Pintura y acabados</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.pintura-acabados.desc">Alisado de paredes, pintura interior y exterior, papeles pintados y microcemento.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="comunidades">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.comunidades.title">Reforma de comunidades</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.comunidades.desc">Portales, fachadas, cubiertas, ascensores y zonas comunes con permisos al día.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+          <li class="service-card">
+            <a href="#contacto" class="service-card__link" data-service-id="empresas">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22 6 12 13 2 6"/></svg>
+              </div>
+              <h3 class="service-card__title" data-i18n="servicios.items.empresas.title">Reforma de empresas</h3>
+              <p class="service-card__desc" data-i18n="servicios.items.empresas.desc">Oficinas, locales comerciales y naves con planificación adaptada a tu negocio.</p>
+              <span class="service-card__arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -390,7 +506,30 @@
       <div class="container">
         <header class="section-header">
           <h2 id="proceso-h" class="section-header__title" data-i18n="proceso.title">Cómo trabajamos</h2>
+          <p class="section-header__subtitle" data-i18n="proceso.subtitle">Un proceso claro, con plazos cerrados y comunicación constante en cada fase.</p>
         </header>
+        <ol class="proceso-steps" role="list">
+          <li class="process-step">
+            <div class="process-step__number" aria-hidden="true">1</div>
+            <h3 class="process-step__title" data-i18n="proceso.steps.1.title">Contacto</h3>
+            <p class="process-step__desc" data-i18n="proceso.steps.1.desc">Llámanos, escríbenos por WhatsApp o usa el formulario. Te respondemos en menos de 24h.</p>
+          </li>
+          <li class="process-step">
+            <div class="process-step__number" aria-hidden="true">2</div>
+            <h3 class="process-step__title" data-i18n="proceso.steps.2.title">Visita gratuita</h3>
+            <p class="process-step__desc" data-i18n="proceso.steps.2.desc">Vamos a tu vivienda o local, tomamos medidas y evaluamos el estado actual.</p>
+          </li>
+          <li class="process-step">
+            <div class="process-step__number" aria-hidden="true">3</div>
+            <h3 class="process-step__title" data-i18n="proceso.steps.3.title">Presupuesto cerrado</h3>
+            <p class="process-step__desc" data-i18n="proceso.steps.3.desc">Te entregamos un presupuesto detallado por escrito en 48-72h, sin sorpresas.</p>
+          </li>
+          <li class="process-step">
+            <div class="process-step__number" aria-hidden="true">4</div>
+            <h3 class="process-step__title" data-i18n="proceso.steps.4.title">Ejecución</h3>
+            <p class="process-step__desc" data-i18n="proceso.steps.4.desc">Equipo propio ejecuta la obra con plazos cerrados y garantía por escrito.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -398,7 +537,115 @@
       <div class="container">
         <header class="section-header">
           <h2 id="portfolio-h" class="section-header__title" data-i18n="portfolio.title">Proyectos realizados</h2>
+          <p class="section-header__subtitle" data-i18n="portfolio.subtitle">Una selección de reformas recientes en Barcelona y área metropolitana.</p>
         </header>
+        <div class="portfolio-filters" role="group" data-i18n-attr="aria-label:portfolio.filtersAriaLabel">
+          <button type="button" class="filter-btn filter-btn--active" data-filter="todos" aria-pressed="true" data-i18n="portfolio.filters.todos">Todos</button>
+          <button type="button" class="filter-btn" data-filter="particulares" aria-pressed="false" data-i18n="portfolio.filters.particulares">Particulares</button>
+          <button type="button" class="filter-btn" data-filter="comunidades" aria-pressed="false" data-i18n="portfolio.filters.comunidades">Comunidades</button>
+          <button type="button" class="filter-btn" data-filter="cocinas" aria-pressed="false" data-i18n="portfolio.filters.cocinas">Cocinas</button>
+          <button type="button" class="filter-btn" data-filter="banos" aria-pressed="false" data-i18n="portfolio.filters.banos">Baños</button>
+          <button type="button" class="filter-btn" data-filter="empresas" aria-pressed="false" data-i18n="portfolio.filters.empresas">Empresas</button>
+        </div>
+        <ul class="portfolio-grid" role="list">
+          <li class="portfolio-card" data-categories="reforma-integral reforma-cocinas reforma-banos particulares">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-integral">Reforma integral</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.1.title">Reforma integral en el Eixample</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.1.desc">Reforma completa de piso de 85m² con redistribución de la zona de día y actualización de instalaciones.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.1.zona">Eixample, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.1.duracion">8 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="portfolio-card" data-categories="reforma-cocinas particulares">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-cocinas">Reforma cocinas</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.2.title">Cocina abierta en Gràcia</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.2.desc">Reforma de cocina con derribo de tabique, isla central y electrodomésticos integrados.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.2.zona">Gràcia, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.2.duracion">6 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="portfolio-card" data-categories="comunidades">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.comunidades">Comunidades</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.3.title">Portal y escalera en Sant Martí</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.3.desc">Renovación de portal, iluminación LED, buzones y acabados en comunidades de vecinos.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.3.zona">Sant Martí, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.3.duracion">10 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="portfolio-card" data-categories="reforma-banos particulares">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-banos">Reforma baños</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.4.title">Baño principal en Sarrià</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.4.desc">Reforma integral de baño con plato de ducha, sanitarios suspendidos y grifería termostática.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.4.zona">Sarrià, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.4.duracion">5 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="portfolio-card" data-categories="empresas">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.empresas">Empresas</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.5.title">Oficina creativa en Eixample</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.5.desc">Reforma de oficina de 120m² con sala de reuniones, zona open-space y área de descanso.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.5.zona">Eixample, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.5.duracion">7 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="portfolio-card" data-categories="comunidades">
+            <article class="portfolio-card__inner">
+              <div class="portfolio-card__image">
+                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <span class="portfolio-card__type" data-i18n="portfolio.types.comunidades">Comunidades</span>
+              </div>
+              <div class="portfolio-card__body">
+                <h3 class="portfolio-card__title" data-i18n="portfolio.items.6.title">Fachada y cubierta en Sants</h3>
+                <p class="portfolio-card__desc" data-i18n="portfolio.items.6.desc">Rehabilitación de fachada, aislamiento de cubierta y mejora de accesibilidad en finca.</p>
+                <ul class="portfolio-card__meta" role="list">
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.6.zona">Sants, Barcelona</li>
+                  <li class="portfolio-card__meta-item" data-i18n="portfolio.items.6.duracion">14 semanas</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+        </ul>
+        <p class="portfolio-empty" role="status" hidden data-i18n="portfolio.empty">No hay proyectos en esta categoría todavía.</p>
       </div>
     </section>
 
@@ -406,7 +653,115 @@
       <div class="container">
         <header class="section-header">
           <h2 id="testimonios-h" class="section-header__title" data-i18n="testimonios.title">Lo que dicen nuestros clientes</h2>
+          <p class="section-header__subtitle" data-i18n="testimonios.subtitle">Opiniones reales de personas que ya han confiado en nosotros.</p>
         </header>
+        <ul class="testimonios-grid" role="list">
+          <li class="testimonial-card">
+            <article class="testimonial-card__inner">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar" aria-hidden="true">MG</div>
+                <div class="testimonial-card__rating" role="img" data-i18n-attr="aria-label:testimonios.ratingAriaLabel">
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p data-i18n="testimonios.items.1.quote">Estamos muy contentos con la reforma. Cumplieron los plazos que nos dieron y el acabado final es exactamente lo que esperábamos.</p>
+                <footer class="testimonial-card__cite">
+                  <cite class="testimonial-card__name" data-i18n="testimonios.items.1.name">María G.</cite>
+                  <span class="testimonial-card__service" data-i18n="testimonios.items.1.service">Reforma integral · Eixample</span>
+                </footer>
+              </blockquote>
+            </article>
+          </li>
+          <li class="testimonial-card">
+            <article class="testimonial-card__inner">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar" aria-hidden="true">JM</div>
+                <div class="testimonial-card__rating" role="img" data-i18n-attr="aria-label:testimonios.ratingAriaLabel">
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p data-i18n="testimonios.items.2.quote">Hicieron el portal y la escalera de la finca con muy buena coordinación con los vecinos. Recomendados al 100%.</p>
+                <footer class="testimonial-card__cite">
+                  <cite class="testimonial-card__name" data-i18n="testimonios.items.2.name">Jordi M.</cite>
+                  <span class="testimonial-card__service" data-i18n="testimonios.items.2.service">Reforma comunidades · Sant Martí</span>
+                </footer>
+              </blockquote>
+            </article>
+          </li>
+          <li class="testimonial-card">
+            <article class="testimonial-card__inner">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar" aria-hidden="true">AP</div>
+                <div class="testimonial-card__rating" role="img" data-i18n-attr="aria-label:testimonios.ratingAriaLabel">
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p data-i18n="testimonios.items.3.quote">La cocina quedó preciosa. El equipo fue muy limpio y respetuoso durante toda la obra.</p>
+                <footer class="testimonial-card__cite">
+                  <cite class="testimonial-card__name" data-i18n="testimonios.items.3.name">Anna P.</cite>
+                  <span class="testimonial-card__service" data-i18n="testimonios.items.3.service">Reforma cocinas · Sarrià</span>
+                </footer>
+              </blockquote>
+            </article>
+          </li>
+          <li class="testimonial-card">
+            <article class="testimonial-card__inner">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar" aria-hidden="true">CF</div>
+                <div class="testimonial-card__rating" role="img" data-i18n-attr="aria-label:testimonios.ratingAriaLabel">
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p data-i18n="testimonios.items.4.quote">Reformaron el baño en cinco semanas y el resultado es moderno y muy funcional. Buen trato y seriedad.</p>
+                <footer class="testimonial-card__cite">
+                  <cite class="testimonial-card__name" data-i18n="testimonios.items.4.name">Carles F.</cite>
+                  <span class="testimonial-card__service" data-i18n="testimonios.items.4.service">Reforma baños · Gràcia</span>
+                </footer>
+              </blockquote>
+            </article>
+          </li>
+          <li class="testimonial-card">
+            <article class="testimonial-card__inner">
+              <div class="testimonial-card__header">
+                <div class="testimonial-card__avatar" aria-hidden="true">LS</div>
+                <div class="testimonial-card__rating" role="img" data-i18n-attr="aria-label:testimonios.ratingAriaLabel">
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg class="testimonial-card__star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <blockquote class="testimonial-card__quote">
+                <p data-i18n="testimonios.items.5.quote">Adaptaron la reforma a nuestros horarios para no parar la actividad del despacho. Todo perfecto.</p>
+                <footer class="testimonial-card__cite">
+                  <cite class="testimonial-card__name" data-i18n="testimonios.items.5.name">Laia S.</cite>
+                  <span class="testimonial-card__service" data-i18n="testimonios.items.5.service">Reforma oficinas · Eixample</span>
+                </footer>
+              </blockquote>
+            </article>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -538,8 +893,9 @@
 
   <!-- JS al final del body, defer (orden: i18n primero expone window.AppI18n) -->
   <script src="/js/i18n.js" defer></script>
-  <script src="/js/whatsapp.js" defer></script>
-  <script src="/js/form-handler.js" defer></script>
-  <script src="/js/main.js" defer></script>
+    <script src="/js/whatsapp.js" defer></script>
+    <script src="/js/form-handler.js" defer></script>
+    <script src="/js/portfolio.js" defer></script>
+    <script src="/js/main.js" defer></script>
 </body>
 </html>

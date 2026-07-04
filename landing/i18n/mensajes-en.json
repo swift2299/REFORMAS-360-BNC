@@ -47,10 +47,55 @@
   },
   "segmentos": {
     "title": "Solutions for every type of client",
-    "subtitle": "Sprint 03: 3 cards (Individuals / Featured Homeowners Associations / Businesses)"
+    "subtitle": "We tailor every renovation to your reality: home, community or business.",
+    "items": {
+      "particulares": {
+        "title": "Individuals",
+        "desc": "Full renovation of flats and houses with a fixed quote and written deadlines.",
+        "cta": "See services"
+      },
+      "comunidades": {
+        "title": "Homeowners' associations",
+        "desc": "Portals, facades, lifts and common areas with proven experience.",
+        "cta": "See more",
+        "badge": "Featured service"
+      },
+      "empresas": {
+        "title": "Businesses and commercial premises",
+        "desc": "Renovation of offices and commercial premises without disrupting your activity.",
+        "cta": "See services"
+      }
+    }
   },
   "servicios": {
-    "title": "Our services"
+    "title": "Our services",
+    "subtitle": "We cover the full renovation cycle, from project to key handover.",
+    "items": {
+      "reforma-integral": {
+        "title": "Full renovation",
+        "desc": "We transform your home with a fixed quote, project plan and site management."
+      },
+      "reforma-cocinas": {
+        "title": "Kitchen renovation",
+        "desc": "Design, demolition, installations and furniture. Functional, stylish kitchens."
+      },
+      "reforma-banos": {
+        "title": "Bathroom renovation",
+        "desc": "New layout, new sanitaryware, taps and high-quality wall and floor finishes."
+      },
+      "pintura-acabados": {
+        "title": "Painting and finishes",
+        "desc": "Wall levelling, interior and exterior painting, wallpaper and microcement."
+      },
+      "comunidades": {
+        "title": "Homeowners' association renovation",
+        "desc": "Portals, facades, roofs, lifts and common areas with all permits in place."
+      },
+      "empresas": {
+        "title": "Business renovation",
+        "desc": "Offices, commercial premises and warehouses planned around your business."
+      }
+    }
   },
   "stats": {
     "title": "Our track record",
@@ -60,13 +105,122 @@
     "equipo_en_plantilla": "professionals"
   },
   "proceso": {
-    "title": "How we work"
+    "title": "How we work",
+    "subtitle": "A clear process, with fixed deadlines and constant communication in every stage.",
+    "steps": {
+      "1": {
+        "title": "Contact",
+        "desc": "Call us, message us on WhatsApp or use the form. We reply in less than 24 hours."
+      },
+      "2": {
+        "title": "Free visit",
+        "desc": "We visit your home or premises, take measurements and assess the current state."
+      },
+      "3": {
+        "title": "Fixed quote",
+        "desc": "We deliver a detailed written quote in 48-72h, with no surprises."
+      },
+      "4": {
+        "title": "Execution",
+        "desc": "Our in-house team carries out the work with fixed deadlines and a written warranty."
+      }
+    }
   },
   "portfolio": {
-    "title": "Completed projects"
+    "title": "Completed projects",
+    "subtitle": "A selection of recent renovations in Barcelona and the metropolitan area.",
+    "filtersAriaLabel": "Filter projects by category",
+    "filters": {
+      "todos": "All",
+      "particulares": "Individuals",
+      "comunidades": "Homeowners' associations",
+      "cocinas": "Kitchens",
+      "banos": "Bathrooms",
+      "empresas": "Businesses"
+    },
+    "types": {
+      "reforma-integral": "Full renovation",
+      "reforma-cocinas": "Kitchen renovation",
+      "reforma-banos": "Bathroom renovation",
+      "pintura-acabados": "Painting and finishes",
+      "comunidades": "Homeowners' associations",
+      "empresas": "Businesses"
+    },
+    "items": {
+      "1": {
+        "title": "Full renovation in Eixample",
+        "desc": "Full renovation of an 85m² flat with day-area reconfiguration and updated installations.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "8 weeks"
+      },
+      "2": {
+        "title": "Open kitchen in Gràcia",
+        "desc": "Kitchen renovation with wall removal, central island and integrated appliances.",
+        "zona": "Gràcia, Barcelona",
+        "duracion": "6 weeks"
+      },
+      "3": {
+        "title": "Portal and stairwell in Sant Martí",
+        "desc": "Portal renovation, LED lighting, mailboxes and finishes in a homeowners' association.",
+        "zona": "Sant Martí, Barcelona",
+        "duracion": "10 weeks"
+      },
+      "4": {
+        "title": "Main bathroom in Sarrià",
+        "desc": "Full bathroom renovation with shower tray, wall-hung sanitaryware and thermostatic taps.",
+        "zona": "Sarrià, Barcelona",
+        "duracion": "5 weeks"
+      },
+      "5": {
+        "title": "Creative office in Eixample",
+        "desc": "120m² office renovation with meeting room, open-space area and break zone.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "7 weeks"
+      },
+      "6": {
+        "title": "Facade and roof in Sants",
+        "desc": "Facade refurbishment, roof insulation and accessibility improvements in a residential building.",
+        "zona": "Sants, Barcelona",
+        "duracion": "14 weeks"
+      }
+    },
+    "empty": "There are no projects in this category yet."
   },
   "testimonios": {
-    "title": "What our clients say"
+    "title": "What our clients say",
+    "subtitle": "Real feedback from people who have already trusted us.",
+    "ratingAriaLabel": "5 stars out of 5",
+    "items": {
+      "1": {
+        "name": "María G.",
+        "service": "Full renovation · Eixample",
+        "quote": "We are very happy with the renovation. They met the agreed deadlines and the final finish is exactly what we expected."
+      },
+      "2": {
+        "name": "Jordi M.",
+        "service": "HOA renovation · Sant Martí",
+        "quote": "They renovated the building's portal and stairwell with great coordination with the neighbours. Highly recommended."
+      },
+      "3": {
+        "name": "Anna P.",
+        "service": "Kitchen renovation · Sarrià",
+        "quote": "The kitchen turned out beautiful. The team was very clean and respectful throughout the works."
+      },
+      "4": {
+        "name": "Carles F.",
+        "service": "Bathroom renovation · Gràcia",
+        "quote": "They renovated the bathroom in five weeks and the result is modern and very functional. Great service and professionalism."
+      },
+      "5": {
+        "name": "Laia S.",
+        "service": "Office renovation · Eixample",
+        "quote": "They adapted the renovation to our schedule so the practice could keep running. Everything turned out perfect."
+      }
+    }
+  },
+  "common": {
+    "ctaVerMas": "See more",
+    "ctaPedirPresupuesto": "Request a quote"
   },
   "faq": {
     "title": "Frequently asked questions",

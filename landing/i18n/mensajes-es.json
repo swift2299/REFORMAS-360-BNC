@@ -47,10 +47,55 @@
   },
   "segmentos": {
     "title": "Soluciones para cada tipo de cliente",
-    "subtitle": "Sprint 03: 3 cards (Particulares / Comunidades destacado / Empresas)"
+    "subtitle": "Adaptamos cada reforma a tu realidad: vivienda, comunidad o negocio.",
+    "items": {
+      "particulares": {
+        "title": "Particulares",
+        "desc": "Reforma integral de pisos y casas con presupuesto cerrado y plazos por escrito.",
+        "cta": "Ver servicios"
+      },
+      "comunidades": {
+        "title": "Comunidades de vecinos",
+        "desc": "Portales, fachadas, ascensores y zonas comunes con experiencia demostrable.",
+        "cta": "Ver más",
+        "badge": "Servicio destacado"
+      },
+      "empresas": {
+        "title": "Empresas y locales",
+        "desc": "Reforma de oficinas y locales comerciales sin interrumpir tu actividad.",
+        "cta": "Ver servicios"
+      }
+    }
   },
   "servicios": {
-    "title": "Nuestros servicios"
+    "title": "Nuestros servicios",
+    "subtitle": "Cubrimos todo el ciclo de la reforma, desde el proyecto hasta la entrega de llaves.",
+    "items": {
+      "reforma-integral": {
+        "title": "Reforma integral",
+        "desc": "Transformamos tu hogar al completo con presupuesto cerrado, proyecto y dirección de obra."
+      },
+      "reforma-cocinas": {
+        "title": "Reforma de cocinas",
+        "desc": "Diseño, derribo, instalaciones y mobiliario. Cocinas funcionales y con estilo."
+      },
+      "reforma-banos": {
+        "title": "Reforma de baños",
+        "desc": "Cambio de distribución, sanitarios nuevos, grifería y revestimientos de calidad."
+      },
+      "pintura-acabados": {
+        "title": "Pintura y acabados",
+        "desc": "Alisado de paredes, pintura interior y exterior, papeles pintados y microcemento."
+      },
+      "comunidades": {
+        "title": "Reforma de comunidades",
+        "desc": "Portales, fachadas, cubiertas, ascensores y zonas comunes con permisos al día."
+      },
+      "empresas": {
+        "title": "Reforma de empresas",
+        "desc": "Oficinas, locales comerciales y naves con planificación adaptada a tu negocio."
+      }
+    }
   },
   "stats": {
     "title": "Nuestra trayectoria",
@@ -60,13 +105,122 @@
     "equipo_en_plantilla": "profesionales"
   },
   "proceso": {
-    "title": "Cómo trabajamos"
+    "title": "Cómo trabajamos",
+    "subtitle": "Un proceso claro, con plazos cerrados y comunicación constante en cada fase.",
+    "steps": {
+      "1": {
+        "title": "Contacto",
+        "desc": "Llámanos, escríbenos por WhatsApp o usa el formulario. Te respondemos en menos de 24h."
+      },
+      "2": {
+        "title": "Visita gratuita",
+        "desc": "Vamos a tu vivienda o local, tomamos medidas y evaluamos el estado actual."
+      },
+      "3": {
+        "title": "Presupuesto cerrado",
+        "desc": "Te entregamos un presupuesto detallado por escrito en 48-72h, sin sorpresas."
+      },
+      "4": {
+        "title": "Ejecución",
+        "desc": "Equipo propio ejecuta la obra con plazos cerrados y garantía por escrito."
+      }
+    }
   },
   "portfolio": {
-    "title": "Proyectos realizados"
+    "title": "Proyectos realizados",
+    "subtitle": "Una selección de reformas recientes en Barcelona y área metropolitana.",
+    "filtersAriaLabel": "Filtrar proyectos por categoría",
+    "filters": {
+      "todos": "Todos",
+      "particulares": "Particulares",
+      "comunidades": "Comunidades",
+      "cocinas": "Cocinas",
+      "banos": "Baños",
+      "empresas": "Empresas"
+    },
+    "types": {
+      "reforma-integral": "Reforma integral",
+      "reforma-cocinas": "Reforma cocinas",
+      "reforma-banos": "Reforma baños",
+      "pintura-acabados": "Pintura y acabados",
+      "comunidades": "Comunidades",
+      "empresas": "Empresas"
+    },
+    "items": {
+      "1": {
+        "title": "Reforma integral en el Eixample",
+        "desc": "Reforma completa de piso de 85m² con redistribución de la zona de día y actualización de instalaciones.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "8 semanas"
+      },
+      "2": {
+        "title": "Cocina abierta en Gràcia",
+        "desc": "Reforma de cocina con derribo de tabique, isla central y electrodomésticos integrados.",
+        "zona": "Gràcia, Barcelona",
+        "duracion": "6 semanas"
+      },
+      "3": {
+        "title": "Portal y escalera en Sant Martí",
+        "desc": "Renovación de portal, iluminación LED, buzones y acabados en comunidades de vecinos.",
+        "zona": "Sant Martí, Barcelona",
+        "duracion": "10 semanas"
+      },
+      "4": {
+        "title": "Baño principal en Sarrià",
+        "desc": "Reforma integral de baño con plato de ducha, sanitarios suspendidos y grifería termostática.",
+        "zona": "Sarrià, Barcelona",
+        "duracion": "5 semanas"
+      },
+      "5": {
+        "title": "Oficina creativa en Eixample",
+        "desc": "Reforma de oficina de 120m² con sala de reuniones, zona open-space y área de descanso.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "7 semanas"
+      },
+      "6": {
+        "title": "Fachada y cubierta en Sants",
+        "desc": "Rehabilitación de fachada, aislamiento de cubierta y mejora de accesibilidad en finca.",
+        "zona": "Sants, Barcelona",
+        "duracion": "14 semanas"
+      }
+    },
+    "empty": "No hay proyectos en esta categoría todavía."
   },
   "testimonios": {
-    "title": "Lo que dicen nuestros clientes"
+    "title": "Lo que dicen nuestros clientes",
+    "subtitle": "Opiniones reales de personas que ya han confiado en nosotros.",
+    "ratingAriaLabel": "5 estrellas sobre 5",
+    "items": {
+      "1": {
+        "name": "María G.",
+        "service": "Reforma integral · Eixample",
+        "quote": "Estamos muy contentos con la reforma. Cumplieron los plazos que nos dieron y el acabado final es exactamente lo que esperábamos."
+      },
+      "2": {
+        "name": "Jordi M.",
+        "service": "Reforma comunidades · Sant Martí",
+        "quote": "Hicieron el portal y la escalera de la finca con muy buena coordinación con los vecinos. Recomendados al 100%."
+      },
+      "3": {
+        "name": "Anna P.",
+        "service": "Reforma cocinas · Sarrià",
+        "quote": "La cocina quedó preciosa. El equipo fue muy limpio y respetuoso durante toda la obra."
+      },
+      "4": {
+        "name": "Carles F.",
+        "service": "Reforma baños · Gràcia",
+        "quote": "Reformaron el baño en cinco semanas y el resultado es moderno y muy funcional. Buen trato y seriedad."
+      },
+      "5": {
+        "name": "Laia S.",
+        "service": "Reforma oficinas · Eixample",
+        "quote": "Adaptaron la reforma a nuestros horarios para no parar la actividad del despacho. Todo perfecto."
+      }
+    }
+  },
+  "common": {
+    "ctaVerMas": "Ver más",
+    "ctaPedirPresupuesto": "Pedir presupuesto"
   },
   "faq": {
     "title": "Preguntas frecuentes",
