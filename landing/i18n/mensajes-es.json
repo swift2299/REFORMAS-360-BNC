@@ -254,9 +254,11 @@
       "errors": {
         "required": "Este campo es obligatorio",
         "email": "Introduce un email válido",
-        "telefono": "Introduce un teléfono válido (mín. 9 dígitos)"
+        "telefono": "Introduce un teléfono válido (mín. 9 dígitos)",
+        "privacidad": "Debes aceptar la política de privacidad"
       },
-      "success": "Te contactaremos en 24h.",
+      "submitSending": "Enviando...",
+      "success": "¡Solicitud enviada! Te contactaremos en menos de 24h.",
       "submitLabel": "Enviar solicitud",
       "privacidadLabel": "Acepto la {link}política de privacidad{closeLink} {asterisk}",
       "privacidadLabelPrefix": "Acepto la",

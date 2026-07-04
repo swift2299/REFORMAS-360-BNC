@@ -254,9 +254,11 @@
       "errors": {
         "required": "Aquest camp és obligatori",
         "email": "Introdueix un correu electrònic vàlid",
-        "telefono": "Introdueix un telèfon vàlid (mín. 9 dígits)"
+        "telefono": "Introdueix un telèfon vàlid (mín. 9 dígits)",
+        "privacidad": "Has d'acceptar la política de privacitat"
       },
-      "success": "Et contactarem en 24h.",
+      "submitSending": "Enviant...",
+      "success": "Sol·licitud enviada! Et contactarem en menys de 24h.",
       "submitLabel": "Enviar sol·licitud",
       "privacidadLabel": "Accepto la {link}política de privacitat{closeLink} {asterisk}",
       "privacidadLabelPrefix": "Accepto la",

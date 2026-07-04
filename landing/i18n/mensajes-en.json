@@ -254,9 +254,11 @@
       "errors": {
         "required": "This field is required",
         "email": "Please enter a valid email",
-        "telefono": "Please enter a valid phone (min. 9 digits)"
+        "telefono": "Please enter a valid phone (min. 9 digits)",
+        "privacidad": "You must accept the privacy policy"
       },
-      "success": "We'll contact you within 24 hours.",
+      "submitSending": "Sending...",
+      "success": "Request sent! We'll contact you within 24 hours.",
       "submitLabel": "Send request",
       "privacidadLabel": "I accept the {link}privacy policy{closeLink} {asterisk}",
       "privacidadLabelPrefix": "I accept the",

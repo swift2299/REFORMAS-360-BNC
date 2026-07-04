@@ -770,39 +770,79 @@
         <header class="section-header">
           <h2 id="faq-h" class="section-header__title" data-i18n="faq.title">Preguntas frecuentes</h2>
         </header>
-        <!-- 8 <details> HTML5 (accesible por defecto, sin JS) -->
+        <!-- 8 <details> HTML5 con ARIA + chevron animado (Sprint 04) -->
         <div class="faq-list">
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.0.question">¿Cuánto cuesta una reforma integral en Barcelona?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.0.answer">El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición.</p></div>
+          <details class="faq-item" id="faq-item-1">
+            <summary class="faq-item__q" id="faq-item-1-btn" role="button" aria-expanded="false" aria-controls="faq-item-1-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.0.question">¿Cuánto cuesta una reforma integral en Barcelona?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-1-panel" role="region" aria-labelledby="faq-item-1-btn" hidden>
+              <p data-i18n="faq.items.0.answer">El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.1.question">¿Cuánto tiempo tarda una reforma integral?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.1.answer">Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas.</p></div>
+          <details class="faq-item" id="faq-item-2">
+            <summary class="faq-item__q" id="faq-item-2-btn" role="button" aria-expanded="false" aria-controls="faq-item-2-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.1.question">¿Cuánto tiempo tarda una reforma integral?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-2-panel" role="region" aria-labelledby="faq-item-2-btn" hidden>
+              <p data-i18n="faq.items.1.answer">Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.2.question">¿Trabajáis con personal propio o subcontratáis?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.2.answer">Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad).</p></div>
+          <details class="faq-item" id="faq-item-3">
+            <summary class="faq-item__q" id="faq-item-3-btn" role="button" aria-expanded="false" aria-controls="faq-item-3-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.2.question">¿Trabajáis con personal propio o subcontratáis?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-3-panel" role="region" aria-labelledby="faq-item-3-btn" hidden>
+              <p data-i18n="faq.items.2.answer">Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad).</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.3.question">¿Ofrecéis garantía en los trabajos?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.3.answer">Sí, garantía por escrito de 2 años para baños/cocinas y 1 año para pintura.</p></div>
+          <details class="faq-item" id="faq-item-4">
+            <summary class="faq-item__q" id="faq-item-4-btn" role="button" aria-expanded="false" aria-controls="faq-item-4-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.3.question">¿Ofrecéis garantía en los trabajos?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-4-panel" role="region" aria-labelledby="faq-item-4-btn" hidden>
+              <p data-i18n="faq.items.3.answer">Sí, garantía por escrito de 2 años para baños/cocinas y 1 año para pintura.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.4.question">¿Hacéis reformas en Comunidades de vecinos?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.4.answer">Sí, somos especialistas en comunidades de vecinos: portales, fachadas, ascensores.</p></div>
+          <details class="faq-item" id="faq-item-5">
+            <summary class="faq-item__q" id="faq-item-5-btn" role="button" aria-expanded="false" aria-controls="faq-item-5-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.4.question">¿Hacéis reformas en Comunidades de vecinos?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-5-panel" role="region" aria-labelledby="faq-item-5-btn" hidden>
+              <p data-i18n="faq.items.4.answer">Sí, somos especialistas en comunidades de vecinos: portales, fachadas, ascensores.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.5.question">¿Qué zonas de Barcelona cubrís?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.5.answer">Toda Barcelona ciudad y área metropolitana.</p></div>
+          <details class="faq-item" id="faq-item-6">
+            <summary class="faq-item__q" id="faq-item-6-btn" role="button" aria-expanded="false" aria-controls="faq-item-6-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.5.question">¿Qué zonas de Barcelona cubrís?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-6-panel" role="region" aria-labelledby="faq-item-6-btn" hidden>
+              <p data-i18n="faq.items.5.answer">Toda Barcelona ciudad y área metropolitana.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.6.question">¿Cómo es el proceso para pedir un presupuesto?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.6.answer">1) Contacta · 2) Visita gratuita · 3) Presupuesto cerrado en 48-72h · 4) Firma y arranca.</p></div>
+          <details class="faq-item" id="faq-item-7">
+            <summary class="faq-item__q" id="faq-item-7-btn" role="button" aria-expanded="false" aria-controls="faq-item-7-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.6.question">¿Cómo es el proceso para pedir un presupuesto?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-7-panel" role="region" aria-labelledby="faq-item-7-btn" hidden>
+              <p data-i18n="faq.items.6.answer">1) Contacta · 2) Visita gratuita · 3) Presupuesto cerrado en 48-72h · 4) Firma y arranca.</p>
+            </div>
           </details>
-          <details class="faq-item">
-            <summary class="faq-item__q" data-i18n="faq.items.7.question">¿Puedo ver ejemplos de reformas que hayáis hecho?</summary>
-            <div class="faq-item__a"><p data-i18n="faq.items.7.answer">Sí, en nuestra sección de proyectos verás trabajos por barrios de Barcelona.</p></div>
+          <details class="faq-item" id="faq-item-8">
+            <summary class="faq-item__q" id="faq-item-8-btn" role="button" aria-expanded="false" aria-controls="faq-item-8-panel" tabindex="0">
+              <span class="faq-item__question-text" data-i18n="faq.items.7.question">¿Puedo ver ejemplos de reformas que hayáis hecho?</span>
+              <svg class="faq-item__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20"><polyline points="6 9 12 15 18 9"/></svg>
+            </summary>
+            <div class="faq-item__a" id="faq-item-8-panel" role="region" aria-labelledby="faq-item-8-btn" hidden>
+              <p data-i18n="faq.items.7.answer">Sí, en nuestra sección de proyectos verás trabajos por barrios de Barcelona.</p>
+            </div>
           </details>
         </div>
       </div>

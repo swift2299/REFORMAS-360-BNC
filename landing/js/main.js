@@ -1,7 +1,7 @@
 /**
- * main.js — Reformas 360 BNC Landing · Sprint 01
- * SPEC: SPEC-F5-SPRINT-01
- * PLAN: implementation-plan-F5-SPRINT-01-PART-B.md (Phase 5 / T-07)
+ * main.js — Reformas 360 BNC Landing · Sprint 01 + Sprint 04
+ * SPEC: SPEC-F5-SPRINT-01 / SPEC-F5-SPRINT-04
+ * PLAN: implementation-plan-F5-SPRINT-04.md (Phase 5 / T-04.3)
  * Autor: IA · 2026-07-04
  *
  * Funcionalidad:
@@ -10,6 +10,7 @@
  *   - Focus trap en drawer
  *   - Smooth scroll (respeta prefers-reduced-motion)
  *   - Back-to-top (data-state: hidden|visible, scroll > 400px)
+ *   - FAQ accordion: one-open + ARIA sync + keyboard nav (Sprint 04)
  *
  * Invariantes:
  *   - Sin frameworks JS
@@ -258,6 +259,80 @@
   }
 
   /* ============================================================
+   *  FAQ ACCORDION (Sprint 04)
+   *   - Solo un item abierto a la vez
+   *   - ARIA sync (aria-expanded + panel hidden)
+   *   - Keyboard nav: Arrow Up/Down navega entre summaries
+   * ============================================================ */
+
+  function initFaqAccordion() {
+    var faqItems = document.querySelectorAll('.faq-item');
+    if (!faqItems.length) return;
+
+    function closeFaqItem(details) {
+      var summary = details.querySelector('.faq-item__q');
+      var panel = details.querySelector('.faq-item__a');
+      details.removeAttribute('open');
+      if (summary) summary.setAttribute('aria-expanded', 'false');
+      if (panel) panel.setAttribute('hidden', '');
+    }
+
+    function openFaqItem(details) {
+      var summary = details.querySelector('.faq-item__q');
+      var panel = details.querySelector('.faq-item__a');
+      details.setAttribute('open', '');
+      if (summary) summary.setAttribute('aria-expanded', 'true');
+      if (panel) panel.removeAttribute('hidden');
+    }
+
+    faqItems.forEach(function (details) {
+      var summary = details.querySelector('.faq-item__q');
+      if (!summary) return;
+
+      summary.addEventListener('click', function (e) {
+        e.preventDefault();
+        var isOpen = details.hasAttribute('open');
+
+        if (!isOpen) {
+          // Cerrar todos los demás antes de abrir este
+          faqItems.forEach(function (other) {
+            if (other !== details && other.hasAttribute('open')) {
+              closeFaqItem(other);
+            }
+          });
+          openFaqItem(details);
+        } else {
+          closeFaqItem(details);
+        }
+      });
+    });
+
+    // Keyboard: Arrow Up/Down navega entre summaries
+    var faqList = document.querySelector('.faq-list');
+    if (faqList) {
+      faqList.addEventListener('keydown', function (e) {
+        var summaries = Array.prototype.slice.call(
+          faqList.querySelectorAll('.faq-item__q')
+        );
+        var idx = summaries.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown' && idx >= 0 && idx < summaries.length - 1) {
+          e.preventDefault();
+          summaries[idx + 1].focus();
+        } else if (e.key === 'ArrowUp' && idx > 0) {
+          e.preventDefault();
+          summaries[idx - 1].focus();
+        } else if (e.key === 'Home' && summaries.length) {
+          e.preventDefault();
+          summaries[0].focus();
+        } else if (e.key === 'End' && summaries.length) {
+          e.preventDefault();
+          summaries[summaries.length - 1].focus();
+        }
+      });
+    }
+  }
+
+  /* ============================================================
    *  INIT
    * ============================================================ */
 
@@ -267,6 +342,7 @@
     initSmoothScroll();
     initBackToTop();
     initLangSelector();
+    initFaqAccordion();
     // Sprint 02: re-sincronizar aria-label del hamburger tras el primer
     // cambio de locale (i18n.js dispara app:localechange en setLocale(),
     // NO en init() — por eso el setTimeout cubre el caso del primer load)

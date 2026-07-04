@@ -1,18 +1,19 @@
 /**
- * form-handler.js — Reformas 360 BNC Landing · Sprint 01
- * SPEC: SPEC-F5-SPRINT-01
- * PLAN: implementation-plan-F5-SPRINT-01-PART-B.md (Phase 5 / T-06)
+ * form-handler.js — Reformas 360 BNC Landing · Sprint 01 + Sprint 04
+ * SPEC: SPEC-F5-SPRINT-01 / SPEC-F5-SPRINT-04
+ * PLAN: implementation-plan-F5-SPRINT-04.md (Phase 5 / T-04.5)
  * Autor: IA · 2026-07-04
  *
  * Funcionalidad:
- *   - Validacion inline (required + email + tel)
- *   - Submit simulado con loading state + success
+ *   - Validacion inline (required + email + tel + checkbox privacidad)
+ *   - Submit simulado con loading state (spinner) + success fade-in
+ *   - Estados visuales: error (borde rojo + X) / valid (borde verde + check)
  *   - Mensajes de error accesibles (role="alert", aria-invalid)
+ *   - i18n: mensajes de error en es / ca / en desde mensajes-*.json
  *
  * Invariantes:
  *   - Sin frameworks JS
- *   - prefers-reduced-motion respetado (no hay animaciones propias aqui;
- *     la unica transicion es la del CSS del boton)
+ *   - prefers-reduced-motion respetado (animaciones en CSS, no aqui)
  */
 
 (function () {
@@ -43,28 +44,44 @@
       errorEl.textContent = '';
       field.removeAttribute('aria-invalid');
       field.removeAttribute('aria-describedby');
+      field.classList.remove('is-invalid');
+      field.classList.add('is-valid');
     } else {
       errorEl.hidden = false;
       errorEl.textContent = message;
       field.setAttribute('aria-invalid', 'true');
       field.setAttribute('aria-describedby', errorId);
+      field.classList.add('is-invalid');
+      field.classList.remove('is-valid');
     }
   }
 
   function validateField(field) {
-    var value = (field.value || '').trim();
+    var value;
     var isRequired = field.hasAttribute('required');
+
+    // Sprint 04: validación de checkbox
+    if (field.type === 'checkbox') {
+      if (isRequired && !field.checked) {
+        setFieldError(field, t('contacto.form.errors.privacidad', 'Debes aceptar la política de privacidad'));
+        return false;
+      }
+      setFieldError(field, '');
+      return true;
+    }
+
+    value = (field.value || '').trim();
 
     if (isRequired && !value) {
       setFieldError(field, t('contacto.form.errors.required', 'Este campo es obligatorio'));
       return false;
     }
     if (field.type === 'email' && value && !EMAIL_RE.test(value)) {
-      setFieldError(field, t('contacto.form.errors.email', 'Introduce un email valido'));
+      setFieldError(field, t('contacto.form.errors.email', 'Introduce un email válido'));
       return false;
     }
     if (field.type === 'tel' && value && !TEL_RE.test(value)) {
-      setFieldError(field, t('contacto.form.errors.telefono', 'Introduce un telefono valido (min. 9 digitos)'));
+      setFieldError(field, t('contacto.form.errors.telefono', 'Introduce un teléfono válido (mín. 9 dígitos)'));
       return false;
     }
     setFieldError(field, '');
@@ -137,23 +154,27 @@
         return;
       }
 
-      // Submit valido: loading state
+      // Submit válido: loading state (Sprint 04 — texto cambia + spinner)
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.classList.add('ds-btn--loading');
+        var originalLabel = submitBtn.textContent;
+        submitBtn.dataset.originalLabel = originalLabel;
+        submitBtn.setAttribute('aria-label', t('contacto.form.submitSending', 'Enviando...'));
       }
 
-      // Recopilar payload (mock — sin envio real)
+      // Recopilar payload (mock — sin envío real)
       var payload = {};
       fields.forEach(function (f) { payload[f.name] = f.value; });
 
       // Simular latencia 1.2s
       setTimeout(function () {
         trackSubmit(payload);
-        showSuccess(form, t('contacto.form.success', 'Te contactaremos en 24h.'));
+        showSuccess(form, t('contacto.form.success', '¡Solicitud enviada! Te contactaremos en menos de 24h.'));
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.classList.remove('ds-btn--loading');
+          submitBtn.removeAttribute('aria-label');
         }
         form.reset();
         fields.forEach(function (f) { setFieldError(f, ''); });
