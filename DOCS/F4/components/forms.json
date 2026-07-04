@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "slug": "form",
+  "name": "Form Inputs",
+  "category": "form",
+  "preview": "preview/component-forms.html",
+  "tokensConsumed": [
+    "--input-bg", "--input-border", "--input-border-focus",
+    "--input-placeholder", "--input-disabled-bg",
+    "--input-height-md", "--input-height-sm",
+    "--space-2", "--space-3", "--space-4", "--space-6",
+    "--text-base", "--text-sm", "--text-xs",
+    "--weight-medium",
+    "--text-default", "--text-secondary", "--text-disabled",
+    "--color-error", "--color-success",
+    "--radius-input",
+    "--duration-fast", "--ease-default"
+  ],
+  "domAnatomy": {
+    "root": { "tag": "div", "classes": ["ds-form__field"] },
+    "children": [
+      { "tag": "label", "classes": ["ds-form__label"] },
+      { "tag": "input", "classes": ["ds-form__input"] }
+    ]
+  },
+  "variants": [
+    { "name": "text", "inputType": "text", "modifiers": [], "example": "<input type='text' class='ds-form__input' placeholder='Tu nombre'>" },
+    { "name": "email", "inputType": "email", "modifiers": [], "example": "<input type='email' class='ds-form__input' placeholder='tu@email.com'>" },
+    { "name": "tel", "inputType": "tel", "modifiers": [], "example": "<input type='tel' class='ds-form__input' placeholder='+34 600 000 000'>" },
+    { "name": "textarea", "inputType": null, "modifiers": [], "tag": "textarea", "example": "<textarea class='ds-form__textarea' placeholder='Describe tu proyecto'></textarea>" },
+    { "name": "select", "inputType": null, "modifiers": [], "tag": "select", "example": "<select class='ds-form__select'>...</select>" },
+    { "name": "checkbox", "inputType": "checkbox", "modifiers": [], "example": "<div class='ds-form__checkbox-wrap'><input type='checkbox' class='ds-form__checkbox' id='priv'><label class='ds-form__checkbox-label' for='priv'>Acepto...</label></div>" },
+    { "name": "radio", "inputType": "radio", "modifiers": [] }
+  ],
+  "states": ["default", "filled", "error", "disabled", "focus"],
+  "doNotInvent": [
+    "No usar border-radius distinto a radius-input",
+    "No cambiar el color de focus (ya es accent con opacity)",
+    "No inventar states fuera de la lista"
+  ]
+}

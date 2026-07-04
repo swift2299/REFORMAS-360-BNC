@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "portfolio",
+  "name": "Portfolio",
+  "category": "display",
+  "preview": "preview/component-portfolio.html",
+  "tokensConsumed": ["--bg-base", "--bg-surface", "--bg-accent", "--border-neutral-l1", "--text-primary", "--text-secondary", "--text-tertiary", "--text-on-accent", "--shadow-hover", "--space-3", "--space-5", "--space-6", "--space-10", "--text-xs", "--text-base", "--text-sm", "--weight-bold", "--leading-relaxed", "--radius-xl", "--duration-slow", "--ease-out"],
+  "variants": [{ "name": "default", "modifiers": [], "description": "Grid 3 columnas con filtros y cards con badge" }],
+  "doNotInvent": ["Portfolio es 6 proyectos (2 particulares, 2 comunidades, 1 cocina, 1 empresa)"]
+}

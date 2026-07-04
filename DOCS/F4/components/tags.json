@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "slug": "tags",
+  "name": "Tags / Chips",
+  "category": "display",
+  "tokensConsumed": ["--space-1", "--space-3", "--text-xs", "--weight-semibold", "--tracking-wide", "--radius-chip", "--color-info", "--color-info-surface", "--color-success", "--color-success-surface", "--color-warning", "--color-warning-surface", "--color-error", "--color-error-surface", "--bg-base-secondary", "--bg-accent", "--text-on-accent", "--text-secondary"],
+  "variants": [{ "name": "status-colors", "modifiers": ["ds-tag--info", "ds-tag--success", "ds-tag--warning", "ds-tag--error", "ds-tag--neutral", "ds-tag--accent"], "description": "Tags de estado para badges" }],
+  "doNotInvent": []
+}

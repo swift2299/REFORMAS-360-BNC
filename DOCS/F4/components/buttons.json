@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 2,
+  "slug": "buttons",
+  "name": "Button",
+  "category": "action",
+  "preview": "preview/component-buttons.html",
+  "tokensConsumed": [
+    "--bg-accent", "--bg-accent-hover", "--bg-accent-active", "--bg-accent-disabled",
+    "--bg-brand", "--bg-brand-hover", "--bg-brand-active", "--bg-brand-disabled",
+    "--text-on-accent", "--text-on-brand", "--text-disabled",
+    "--border-neutral-l2", "--border-neutral-l3",
+    "--shadow-hover", "--radius-button",
+    "--space-2", "--space-3", "--space-4", "--space-6", "--space-8",
+    "--input-height-sm", "--input-height-md", "--input-height-lg",
+    "--duration-fast", "--ease-default"
+  ],
+  "domAnatomy": {
+    "root": { "tag": "button", "classes": ["ds-btn", "ds-btn--primary"], "attrs": { "type": "button" } },
+    "children": [
+      { "tag": "span", "classes": ["ds-btn__label"], "optional": true }
+    ]
+  },
+  "variants": [
+    { "name": "primary", "modifiers": ["ds-btn--primary"], "description": "CTA principal — accent naranja", "example": "<button class='ds-btn ds-btn--primary'>Pide presupuesto</button>" },
+    { "name": "secondary", "modifiers": ["ds-btn--secondary"], "description": "CTA secundario — primary azul", "example": "<button class='ds-btn ds-btn--secondary'>Ver proyectos</button>" },
+    { "name": "ghost", "modifiers": ["ds-btn--ghost"], "description": "Outline neutro para acciones secundarias", "example": "<button class='ds-btn ds-btn--ghost'>Más información</button>" },
+    { "name": "ghost-accent", "modifiers": ["ds-btn--ghost-accent"], "description": "Outline accent para secciones claras", "example": "<button class='ds-btn ds-btn--ghost-accent'>Ver detalles</button>" },
+    { "name": "link", "modifiers": ["ds-btn--link"], "description": "Texto sin borde, para inline", "example": "<a class='ds-btn ds-btn--link'>Saber más</a>" }
+  ],
+  "states": ["default", "hover", "active", "disabled", "loading"],
+  "sizes": ["sm", "md (default)", "lg"],
+  "doNotInvent": [
+    "No crear ds-btn--xl — usar ds-btn--lg con padding custom",
+    "No crear ds-btn--block salvo uso explícito en formulario",
+    "No usar bg-brand para CTA de conversión — siempre bg-accent"
+  ]
+}

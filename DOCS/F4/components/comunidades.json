@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "comunidades",
+  "name": "Comunidades Section (Destacada)",
+  "category": "layout",
+  "preview": "preview/component-comunidades.html",
+  "tokensConsumed": ["--bg-brand", "--text-on-brand", "--text-accent", "--color-accent-light", "--font-heading", "--font-body", "--space-4", "--space-6", "--space-8", "--space-12", "--text-sm", "--text-lg", "--text-4xl", "--weight-bold", "--leading-relaxed", "--tracking-wider", "--radius-xl"],
+  "variants": [{ "name": "featured", "modifiers": [], "description": "Sección con fondo brand oscuro y CTA accent" }],
+  "doNotInvent": ["Esta sección SOLO aparece una vez en la landing — es el diferenciador vs competencia"]
+}

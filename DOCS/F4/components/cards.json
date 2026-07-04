@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "slug": "cards",
+  "name": "Cards",
+  "category": "display",
+  "preview": "preview/component-cards.html",
+  "tokensConsumed": [
+    "--bg-surface", "--bg-base", "--bg-accent",
+    "--border-neutral-l1", "--border-neutral-l3", "--border-accent",
+    "--text-primary", "--text-secondary", "--text-tertiary",
+    "--shadow-card", "--shadow-hover",
+    "--radius-xl", "--radius-lg", "--radius-sm",
+    "--space-3", "--space-4", "--space-5", "--space-6", "--space-8",
+    "--text-xs", "--text-sm", "--text-base",
+    "--weight-semibold", "--weight-bold",
+    "--leading-snug", "--leading-relaxed",
+    "--duration-base", "--ease-default",
+    "--color-warning"
+  ],
+  "variants": [
+    { "name": "service-card", "modifiers": [], "component": "ds-service-card",
+      "description": "Card de servicio — icono + título + descripción + flecha",
+      "example": "<a href='#' class='ds-service-card'><svg class='ds-service-card__icon'>...</svg><h3 class='ds-service-card__title'>Reforma Integral</h3><p class='ds-service-card__desc'>...</p></a>" },
+    { "name": "portfolio-card", "modifiers": [], "component": "ds-portfolio-card",
+      "description": "Card de proyecto — imagen + badge tipo + título + meta",
+      "example": "<article class='ds-portfolio-card'><div class='ds-portfolio-card__image'>...</div><div class='ds-portfolio-card__body'><h3 class='ds-portfolio-card__title'>...</h3></div></article>" },
+    { "name": "testimonial-card", "modifiers": [], "component": "ds-testimonial-card",
+      "description": "Card de testimonio — avatar + nombre + estrellas + quote",
+      "example": "<article class='ds-testimonial-card'><div class='ds-testimonial-card__header'><div class='ds-testimonial-card__avatar'>MG</div>...</div><blockquote class='ds-testimonial-card__quote'>...</blockquote></article>" },
+    { "name": "stat-card", "modifiers": [], "component": "ds-stat-item",
+      "description": "Item de stats — número grande + label",
+      "example": "<div class='ds-stat-item'><span class='ds-stat-item__number'>150+</span><span class='ds-stat-item__label'>Reformas completadas</span></div>" },
+    { "name": "segmento-card", "modifiers": [], "component": "ds-segmento-card",
+      "description": "Card de segmento — icono + título + desc + CTA",
+      "example": "<div class='ds-segmento-card'><svg class='ds-segmento-card__icon'>...</svg><h3 class='ds-segmento-card__title'>Particulares</h3><p class='ds-segmento-card__desc'>...</p><a class='ds-segmento-card__cta ds-btn ds-btn--ghost-accent'>Ver más</a></div>" }
+  ],
+  "states": ["default", "hover"],
+  "doNotInvent": [
+    "No usar shadow en cards que no esté en shadow-card o shadow-hover",
+    "No crear card--featured fuera de segmento-card (ya existe con --featured modifier)"
+  ]
+}

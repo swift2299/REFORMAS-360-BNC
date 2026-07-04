@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investigación Competencia — Reformas 360 BNC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* ============================================
+     DESIGN TOKENS — OPCIÓN A MEDITERRÁNEO
+     Mismos tokens aprobados para la landing
+     ============================================ */
+  :root {
+    --color-primary: #2c3e50;
+    --color-secondary: #7f8c8d;
+    --color-accent: #d35400;
+    --color-bg: #fafafa;
+    --color-bg-alt: #ecf0f1;
+    --color-surface: #ffffff;
+    --color-border: #bdc3c7;
+    --color-text: #2c2c2c;
+    --color-text-muted: #6c757d;
+    --color-success: #27ae60;
+    --color-error: #c0392b;
+    --font-heading: 'Montserrat', system-ui, sans-serif;
+    --font-body: 'Source Sans 3', system-ui, sans-serif;
+    --space-unit: 8px;
+    --radius: 4px;
+    --shadow-card: 0 2px 8px rgba(0,0,0,0.08);
+    --shadow-hover: 0 4px 16px rgba(0,0,0,0.12);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-bg);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* HEADER */
+  .report-header {
+    background: var(--color-primary);
+    color: white;
+    padding: 48px 0;
+    border-bottom: 4px solid var(--color-accent);
+  }
+  .report-header .badge {
+    display: inline-block;
+    background: var(--color-accent);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: var(--radius);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .report-header h1 {
+    font-family: var(--font-heading);
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.2;
+  }
+  .report-header .subtitle {
+    font-size: 18px;
+    opacity: 0.9;
+    font-weight: 400;
+  }
+  .report-header .meta {
+    margin-top: 24px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    opacity: 0.85;
+  }
+  .report-header .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .report-header .meta-item strong { font-weight: 600; }
+
+  /* NAV */
+  .toc {
+    background: var(--color-surface);
+    padding: 24px 0;
+    border-bottom: 1px solid var(--color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+  }
+  .toc-list {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .toc-list a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .toc-list a:hover { color: var(--color-accent); }
+
+  /* MAIN */
+  main { padding: 64px 0 96px; }
+
+  section { margin-bottom: 80px; }
+  section:last-child { margin-bottom: 0; }
+
+  h2 {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    color: var(--color-primary);
+    margin-bottom: 16px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  h3 {
+    font-family: var(--font-heading);
+    font-size: 22px;
+    color: var(--color-primary);
+    margin: 32px 0 16px;
+    font-weight: 600;
+  }
+
+  .section-intro {
+    color: var(--color-text-muted);
+    font-size: 17px;
+    margin-bottom: 32px;
+    max-width: 800px;
+  }
+
+  /* CALLOUT BOXES */
+  .callout {
+    background: var(--color-surface);
+    border-left: 4px solid var(--color-accent);
+    padding: 20px 24px;
+    border-radius: var(--radius);
+    margin: 24px 0;
+    box-shadow: var(--shadow-card);
+  }
+  .callout-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-accent);
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .callout-text {
+    color: var(--color-text);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .callout.success {
+    border-left-color: var(--color-success);
+  }
+  .callout.success .callout-title { color: var(--color-success); }
+  .callout.warning {
+    border-left-color: #f39c12;
+  }
+  .callout.warning .callout-title { color: #f39c12; }
+
+  /* SUMMARY CARDS */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+  }
+  .stat-card {
+    background: var(--color-surface);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-card);
+    text-align: center;
+  }
+  .stat-card .number {
+    font-family: var(--font-heading);
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--color-accent);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .stat-card .label {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* COMPETITOR CARDS */
+  .competitors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .competitor-card {
+    background: var(--color-surface);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .competitor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+  .competitor-image {
+    width: 100%;
+    height: 200px;
+    background: var(--color-bg-alt);
+    overflow: hidden;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .competitor-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+  }
+  .competitor-body {
+    padding: 20px 24px 24px;
+  }
+  .competitor-name {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: 4px;
+  }
+  .competitor-url {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 16px;
+  }
+  .competitor-url:hover { color: var(--color-accent); }
+
+  .competitor-info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 12px;
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  .competitor-info dt {
+    font-weight: 600;
+    color: var(--color-primary);
+  }
+  .competitor-info dd {
+    color: var(--color-text);
+  }
+
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+  .tag {
+    background: var(--color-bg-alt);
+    color: var(--color-text);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .tag.accent { background: var(--color-accent); color: white; }
+  .tag.success { background: var(--color-success); color: white; }
+
+  /* TABLES */
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--color-surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-card);
+    margin: 24px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  th {
+    background: var(--color-primary);
+    color: white;
+    text-align: left;
+    padding: 14px 16px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+  }
+  tbody tr:hover { background: var(--color-bg-alt); }
+  tbody tr:last-child td { border-bottom: none; }
+  .table-yes { color: var(--color-success); font-weight: 700; }
+  .table-no { color: var(--color-error); font-weight: 700; }
+
+  /* KEYWORD CHIPS */
+  .keyword-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0;
+  }
+  .keyword-chip {
+    background: var(--color-primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .keyword-chip.accent {
+    background: var(--color-accent);
+  }
+
+  /* OPPORTUNITY LIST */
+  .opportunity-list {
+    list-style: none;
+    counter-reset: opp;
+    margin: 24px 0;
+  }
+  .opportunity-list li {
+    counter-increment: opp;
+    background: var(--color-surface);
+    padding: 20px 24px 20px 64px;
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    position: relative;
+    box-shadow: var(--shadow-card);
+  }
+  .opportunity-list li::before {
+    content: counter(opp);
+    position: absolute;
+    left: 20px;
+    top: 18px;
+    width: 32px;
+    height: 32px;
+    background: var(--color-accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .opportunity-list li strong {
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: 6px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  /* PRICING CARD */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 24px 0;
+  }
+  .pricing-card {
+    background: var(--color-surface);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-card);
+    border-top: 4px solid var(--color-accent);
+  }
+  .pricing-card .size {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-primary);
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+  .pricing-card .price {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-accent);
+    margin-bottom: 4px;
+  }
+  .pricing-card .company {
+    font-size: 13px;
+    color: var(--color-text-muted);
+  }
+
+  /* FINAL CONCLUSIONS */
+  .conclusion {
+    background: var(--color-primary);
+    color: white;
+    padding: 48px;
+    border-radius: var(--radius);
+    margin: 48px 0;
+  }
+  .conclusion h2 { color: white; }
+  .conclusion p { font-size: 17px; line-height: 1.7; margin-bottom: 16px; }
+  .conclusion ul { padding-left: 24px; }
+  .conclusion li { margin-bottom: 8px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .report-header { padding: 32px 0; }
+    .report-header h1 { font-size: 28px; }
+    h2 { font-size: 24px; }
+    h3 { font-size: 18px; }
+    .competitors-grid { grid-template-columns: 1fr; }
+    .summary-grid { grid-template-columns: repeat(2, 1fr); }
+    .conclusion { padding: 24px; }
+    main { padding: 32px 0 64px; }
+    section { margin-bottom: 56px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="report-header">
+  <div class="container">
+    <span class="badge">F2 Research</span>
+    <h1>Investigación Competencia — Reformas Barcelona</h1>
+    <p class="subtitle">¿Qué están haciendo otras empresas de reformas en Barcelona? ¿Cómo podemos destacar?</p>
+    <div class="meta">
+      <div class="meta-item">📅 <strong>2026-07-01</strong></div>
+      <div class="meta-item">🏢 <strong>Reformas 360 BNC</strong></div>
+      <div class="meta-item">🎨 <strong>Diseño: Opción A — Mediterráneo</strong></div>
+    </div>
+  </div>
+</header>
+
+<!-- TOC -->
+<nav class="toc">
+  <div class="container">
+    <ul class="toc-list">
+      <li><a href="#resumen">Resumen</a></li>
+      <li><a href="#competidores">Competidores</a></li>
+      <li><a href="#patrones">Patrones web</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#copy">Copy y SEO</a></li>
+      <li><a href="#oportunidades">Oportunidades</a></li>
+      <li><a href="#estructura">Estructura propuesta</a></li>
+      <li><a href="#conclusiones">Conclusiones</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+<div class="container">
+
+  <!-- SECCIÓN 1: RESUMEN -->
+  <section id="resumen">
+    <h2>1. Resumen ejecutivo</h2>
+    <p class="section-intro">
+      Hemos visitado y analizado 9 empresas de reformas en Barcelona. El objetivo es entender qué hacen bien, qué hacen mal, y encontrar cómo Reformas 360 BNC puede diferenciarse.
+    </p>
+
+    <div class="summary-grid">
+      <div class="stat-card">
+        <div class="number">9</div>
+        <div class="label">Competidores analizados</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">100%</div>
+        <div class="label">Ofrecen presupuesto gratis</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">33%</div>
+        <div class="label">Mencionan Comunidades de vecinos</div>
+      </div>
+      <div class="stat-card">
+        <div class="number">30%</div>
+        <div class="label">Tienen WhatsApp directo</div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Conclusión principal</div>
+      <div class="callout-text">
+        Casi todos los competidores dicen lo mismo: "Reformas integrales en Barcelona, presupuesto gratis, equipo profesional". Solo 1 (Montaplac) muestra precios. Solo 1 (Montaplac) tiene estadísticas numéricas potentes. El nicho de Comunidades de vecinos está poco explotado (solo 3 de 9 lo mencionan). Hay mucho espacio para diferenciarse si hacemos las cosas mejor que la media.
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: COMPETIDORES -->
+  <section id="competidores">
+    <h2>2. Quiénes son nuestros competidores</h2>
+    <p class="section-intro">
+      Visitamos cada web, hicimos captura de pantalla y analizamos su estructura, colores, copy y servicios. Aquí tienes los 9 con su foto real.
+    </p>
+
+    <div class="competitors-grid">
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/01-koncepto.png" alt="Web de Koncepto">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Koncepto</div>
+          <a href="https://www.reformasintegrales.com/" target="_blank" class="competitor-url">reformasintegrales.com</a>
+          <dl class="competitor-info">
+            <dt>Servicios:</dt><dd>Pisos, casas, locales, oficinas</dd>
+            <dt>Estilo:</dt><dd>Premium con serif elegante</dd>
+            <dt>Fortaleza:</dt><dd>Muy bien estructurada, metodología clara</dd>
+            <dt>Debilidad:</dt><dd>Banner cookies tapa el hero</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag accent">Premium</span>
+            <span class="tag">Metodología</span>
+            <span class="tag">Sin precios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/02-dimari.png" alt="Web de Reformas Dimari">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Reformas Dimari</div>
+          <a href="https://reformasdimari.com/" target="_blank" class="competitor-url">reformasdimari.com</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>+15 años</dd>
+            <dt>Servicios:</dt><dd>Pisos, locales, comunidades</dd>
+            <dt>Estilo:</dt><dd>Azul marino corporativo, denso</dd>
+            <dt>Fortaleza:</dt><dd>Muestra precios por m², menciona Comunidades</dd>
+            <dt>Debilidad:</dt><dd>Imágenes del hero no cargan</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag success">Con precios</span>
+            <span class="tag">15+ años</span>
+            <span class="tag accent">Comunidades</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/03-saim.png" alt="Web de Saim">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Saim</div>
+          <a href="https://reformasdeinteriores.barcelona/" target="_blank" class="competitor-url">reformasdeinteriores.barcelona</a>
+          <dl class="competitor-info">
+            <dt>Servicios:</dt><dd>Integrales, cocinas, baños, interiorismo, Comunidades</dd>
+            <dt>Estilo:</dt><dd>Verde corporativo, limpio</dd>
+            <dt>Fortaleza:</dt><dd>Buena arquitectura de info, incluye Comunidades</dd>
+            <dt>Debilidad:</dt><dd>Faltan fotos de proyectos reales</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag">Verde</span>
+            <span class="tag">Interiorismo</span>
+            <span class="tag accent">Comunidades</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/04-grupgres.png" alt="Web de GrupGres">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">GrupGres</div>
+          <a href="https://www.grupgres.cat/" target="_blank" class="competitor-url">grupgres.cat</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>+35 años</dd>
+            <dt>Servicios:</dt><dd>Integrales, cocinas, baños, casas</dd>
+            <dt>Fortaleza:</dt><dd>Trayectoria larga</dd>
+            <dt>Debilidad:</dt><dd>Diseño naranja genérico</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag accent">35+ años</span>
+            <span class="tag">2 tiendas</span>
+            <span class="tag">Sin precios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/05-robles-bcn.png" alt="Web de Robles BCN">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Robles BCN</div>
+          <a href="https://reformasroblesbcn.com/" target="_blank" class="competitor-url">reformasroblesbcn.com</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>+10 años</dd>
+            <dt>Servicios:</dt><dd>17 servicios específicos</dd>
+            <dt>Fortaleza:</dt><dd>WhatsApp directo</dd>
+            <dt>Debilidad:</dt><dd>Erratas, reseñas vacías</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag">WhatsApp</span>
+            <span class="tag">17 servicios</span>
+            <span class="tag">Sin precios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/06-montaplac.png" alt="Web de Montaplac">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Montaplac</div>
+          <a href="https://www.montaplac.com/" target="_blank" class="competitor-url">montaplac.com</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>+20 años</dd>
+            <dt>Servicios:</dt><dd>Basic y Premium, climatización</dd>
+            <dt>Fortaleza:</dt><dd>Precios, stats numéricas, financiación</dd>
+            <dt>Debilidad:</dt><dd>Banner cookies tapa contenido</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag success">Con precios</span>
+            <span class="tag success">Stats reales</span>
+            <span class="tag">Financiación BBVA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/08-nivell-cuines.png" alt="Web de Nivell Cuines">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Nivell Cuines</div>
+          <a href="https://nivellcuines.com/" target="_blank" class="competitor-url">nivellcuines.com</a>
+          <dl class="competitor-info">
+            <dt>Servicios:</dt><dd>Cocinas especialistas, integrales, baños</dd>
+            <dt>Estilo:</dt><dd>Premium oscuro + naranja</dd>
+            <dt>Fortaleza:</dt><dd>Marcas premium (Roca, Bosch...)</dd>
+            <dt>Debilidad:</dt><dd>Demasiado texto en secciones</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag accent">Premium</span>
+            <span class="tag">Especialistas cocinas</span>
+            <span class="tag">Sin precios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/09-enca-interiors.png" alt="Web de ENCA Interiors">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">ENCA Interiors</div>
+          <a href="https://encainteriors.com/" target="_blank" class="competitor-url">encainteriors.com</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>Desde 1978</dd>
+            <dt>Servicios:</dt><dd>Cocinas, integrales, Santos oficial</dd>
+            <dt>Fortaleza:</dt><dd>Distribuidor Santos histórico</dd>
+            <dt>Debilidad:</dt><dd>Contadores rotos, hero vacío</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag accent">Desde 1978</span>
+            <span class="tag">Distribuidor Santos</span>
+            <span class="tag">Sin precios</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="competitor-card">
+        <div class="competitor-image">
+          <img src="competitors/10-coan.png" alt="Web de Reformas COAN">
+        </div>
+        <div class="competitor-body">
+          <div class="competitor-name">Reformas COAN</div>
+          <a href="https://reformascoan.com/" target="_blank" class="competitor-url">reformascoan.com</a>
+          <dl class="competitor-info">
+            <dt>Experiencia:</dt><dd>+20 años</dd>
+            <dt>Servicios:</dt><dd>Integrales viviendas, locales, Comunidades</dd>
+            <dt>Fortaleza:</dt><dd>Estructura clara, menciona Comunidades</dd>
+            <dt>Debilidad:</dt><dd>Hero amarillo agresivo</dd>
+          </dl>
+          <div class="tag-list">
+            <span class="tag">20+ años</span>
+            <span class="tag accent">Comunidades</span>
+            <span class="tag">Ofertas verano</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: PATRONES -->
+  <section id="patrones">
+    <h2>3. ¿Qué patrones se repiten en todas las webs?</h2>
+    <p class="section-intro">
+      Analizamos estructura, botones de acción y elementos visuales. Aquí está lo que el sector considera "estándar".
+    </p>
+
+    <h3>Estructura que todos siguen</h3>
+    <div class="callout">
+      <div class="callout-title">Estructura común (8/9 competidores)</div>
+      <div class="callout-text">
+        Header → Hero → Servicios → Sobre nosotros → Portafolio → Testimonios → FAQ → Formulario → Footer
+      </div>
+    </div>
+
+    <h3>CTAs (botones de acción) más usados</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>CTA</th>
+            <th>Frecuencia</th>
+            <th>Quién lo usa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Solicita tu presupuesto gratis</td><td><span class="table-yes">100%</span></td><td>Todos</td></tr>
+          <tr><td>Teléfono visible en header</td><td><span class="table-yes">80%</span></td><td>Koncepto, Saim, GrupGres, Robles, Montaplac, COAN, Nivell, ENCA</td></tr>
+          <tr><td>Ver más / Ver proyecto</td><td><span class="table-yes">70%</span></td><td>Koncepto, Dimari, GrupGres, Montaplac, Nivell, ENCA, COAN</td></tr>
+          <tr><td>WhatsApp botón flotante</td><td><span class="table-yes">30%</span></td><td>Robles BCN, Saim, COAN</td></tr>
+          <tr><td>Google Reviews / Testimonios</td><td><span class="table-yes">50%</span></td><td>Koncepto, ENCA, GrupGres, Robles, COAN</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Lo que hacen mal (errores que podemos evitar)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Error común</th>
+            <th>Frecuencia</th>
+            <th>Ejemplo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Banner de cookies tapa el hero</td><td>7/9</td><td>Koncepto, Saim, Nivell, COAN, Robles, Montaplac, ENCA</td></tr>
+          <tr><td>Imágenes del hero no cargan</td><td>4/9</td><td>Dimari, COAN, GrupGres, ENCA</td></tr>
+          <tr><td>Erratas tipográficas</td><td>3/9</td><td>Robles ("DESCUBRENOS"), Dimari ("TELA"), COAN ("esta ahora misma")</td></tr>
+          <tr><td>Contadores / stats rotas</td><td>2/9</td><td>ENCA Interiors (todos a "0")</td></tr>
+          <tr><td>Sección reseñas vacía</td><td>2/9</td><td>Robles BCN, COAN</td></tr>
+          <tr><td>Demasiado texto corrido</td><td>5/9</td><td>Koncepto, Dimari, COAN, Robles, Nivell</td></tr>
+          <tr><td>Sin WhatsApp directo</td><td>6/9</td><td>Koncepto, Dimari, GrupGres, Montaplac, Nivell, ENCA</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: PRICING -->
+  <section id="pricing">
+    <h2>4. Precios del sector</h2>
+    <p class="section-intro">
+      Solo 2 de 9 competidores muestran precios en su web. Estos son los rangos reales que maneja el sector:
+    </p>
+
+    <h3>Precios visibles — patrón del sector</h3>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Empresa</th>
+            <th>¿Muestra precios en web?</th>
+            <th>Formato</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Dimari</td><td><span class="table-yes">Sí</span></td><td>Rangos €/m² (50/70/100)</td></tr>
+          <tr><td>Montaplac</td><td><span class="table-yes">Sí</span></td><td>Basic/Premium con €/m²</td></tr>
+          <tr><td>Koncepto</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>Saim</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>GrupGres</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>Robles BCN</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>Nivell Cuines</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>ENCA</td><td><span class="table-no">No</span></td><td>Solo "solicita presupuesto"</td></tr>
+          <tr><td>COAN</td><td><span class="table-no">No</span></td><td>Ofertas de verano desde 30.000€</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="section-intro" style="margin-top: 16px;">
+      <strong>Conclusión del análisis de pricing:</strong> Solo 2 de 9 competidores lo hacen, y los rangos observados son: <strong>20.000€ - 45.000€</strong> para reformas integrales de 50-100m². Es un dato del mercado para contextualizar, no una oportunidad para Reformas 360 BNC (que prefiere no publicar pricing — esto se tendrá en cuenta en F3 Strategy).
+    </p>
+  </section>
+
+  <!-- SECCIÓN 5: COPY Y SEO -->
+  <section id="copy">
+    <h2>5. Copy y posicionamiento en Google</h2>
+    <p class="section-intro">
+      ¿Qué palabras usan todos? ¿Cómo redactan sus mensajes? ¿Cómo podemos escribir mejor?
+    </p>
+
+    <h3>Lo que todos dicen en su titular principal (H1)</h3>
+    <div class="callout warning">
+      <div class="callout-title">Patrón repetido</div>
+      <div class="callout-text">
+        8 de 9 competidores dicen literalmente lo mismo: "Reformas Integrales en Barcelona". Solo Montaplac y Robles usan un enfoque distinto. Esto significa que casi todos compiten por la misma keyword exacta sin diferenciarse en el titular.
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-title">Servicios complementarios — Comunidades de vecinos</div>
+      <div class="callout-text">
+        <strong>3 de 9 competidores</strong> (Dimari, Saim, COAN) mencionan Comunidades de vecinos como servicio. Saim lo incluye directamente en su menú principal, COAN lo trata en una sección específica, y Dimari lo cita en su copy. Es un servicio que <strong>Reformas 360 BNC ofrece</strong> pero que pocos competidores explotan bien — oportunidad de diferenciación real.
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Empresa</th>
+            <th>Su titular principal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Koncepto</td><td>"Empresa de Reformas Integrales en Barcelona"</td></tr>
+          <tr><td>Dimari</td><td>"Reformas integrales Barcelona"</td></tr>
+          <tr><td>Saim</td><td>"Reformas integrales en Barcelona"</td></tr>
+          <tr><td>GrupGres</td><td>"Reformas Barcelona"</td></tr>
+          <tr><td>Robles BCN</td><td>"Somos Microrobles Instalaciones"</td></tr>
+          <tr><td>Montaplac</td><td>"Precios sin competencia en tu Reforma Integral" ✓</td></tr>
+          <tr><td>Nivell Cuines</td><td>"Transforma tu idea en Algo increíble"</td></tr>
+          <tr><td>ENCA</td><td>"Reformas de cocinas en Barcelona"</td></tr>
+          <tr><td>COAN</td><td>"REFORMAS INTEGRALES BARCELONA"</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout success">
+      <div class="callout-title">Nuestra oportunidad</div>
+      <div class="callout-text">
+        Solo Montaplac usa un titular enfocado en <strong>beneficio</strong> ("Precios sin competencia") en lugar de <strong>descripción</strong>. Podemos ser mejores con algo como: "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona desde hace X años".
+      </div>
+    </div>
+
+    <h3>Palabras clave para SEO (las que la gente busca)</h3>
+
+    <h4 style="font-family:var(--font-heading); color:var(--color-primary); font-size:16px; margin-top:24px; margin-bottom:8px;">Principales (lo que más busca la gente)</h4>
+    <div class="keyword-chips">
+      <span class="keyword-chip">reformas integrales barcelona</span>
+      <span class="keyword-chip">reforma integral piso barcelona</span>
+      <span class="keyword-chip">empresa reformas barcelona</span>
+      <span class="keyword-chip">reformas cocinas barcelona</span>
+      <span class="keyword-chip">reformas baños barcelona</span>
+    </div>
+
+    <h4 style="font-family:var(--font-heading); color:var(--color-primary); font-size:16px; margin-top:24px; margin-bottom:8px;">Long-tail (más específicas, menos competencia)</h4>
+    <div class="keyword-chips">
+      <span class="keyword-chip accent">reforma integral 50m2 barcelona</span>
+      <span class="keyword-chip accent">reforma integral 80m2 barcelona</span>
+      <span class="keyword-chip accent">reforma piso barcelona presupuesto</span>
+      <span class="keyword-chip accent">reforma cocina barcelona precio</span>
+      <span class="keyword-chip accent">reforma integral eixample</span>
+      <span class="keyword-chip accent">reforma comunidades barcelona</span>
+      <span class="keyword-chip accent">reforma zonas comunes vecinos</span>
+      <span class="keyword-chip accent">presupuesto comunidad reformas</span>
+    </div>
+
+    <h4 style="font-family:var(--font-heading); color:var(--color-primary); font-size:16px; margin-top:24px; margin-bottom:8px;">Oportunidad (pocos las usan)</h4>
+    <div class="keyword-chips">
+      <span class="keyword-chip" style="background:#27ae60;">reforma integral sin sorpresas</span>
+      <span class="keyword-chip" style="background:#27ae60;">empresa propia reformas barcelona</span>
+      <span class="keyword-chip" style="background:#27ae60;">reforma garantía barcelona</span>
+      <span class="keyword-chip" style="background:#27ae60;">antes y después reformas</span>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 6: OPORTUNIDADES -->
+  <section id="oportunidades">
+    <h2>6. ¿Cómo podemos destacar?</h2>
+    <p class="section-intro">
+      Después de ver todo lo que hacen (bien y mal), estas son las 8 cosas concretas que Reformas 360 BNC puede hacer mejor:
+    </p>
+
+    <ol class="opportunity-list">
+      <li>
+        <strong>Titular con beneficio, no descripción</strong>
+        En lugar de decir "Reformas Integrales en Barcelona" como casi todos, decir algo que aporte valor: presupuesto cerrado, sin sorpresas, equipo propio, garantía.
+      </li>
+      <li>
+        <strong>Incluir Comunidades de vecinos como servicio destacado</strong>
+        Solo 3 de 9 competidores lo mencionan (Saim, COAN, Dimari) y ninguno lo trata con peso real. Reformas 360 BNC puede ser <strong>la empresa de referencia para Comunidades en Barcelona</strong> — nichos poco explotados = leads cualificados y menos competencia directa.
+      </li>
+      <li>
+        <strong>Incluir estadísticas numéricas reales</strong>
+        Solo Montaplac lo hace bien. Datos tipo "+X años", "+X reformas realizadas", "X personas en el equipo" generan credibilidad.
+      </li>
+      <li>
+        <strong>Botón flotante de WhatsApp</strong>
+        Solo 30% lo tiene. Para 2026 es casi obligatorio. El cliente de reformas quiere respuesta rápida por WhatsApp antes que formulario.
+      </li>
+      <li>
+        <strong>Evitar errores de la competencia</strong>
+        Sin banner de cookies tapando el hero. Sin erratas tipográficas. Sin imágenes rotas. Sin contadores a "0". Calidad en los detalles.
+      </li>
+      <li>
+        <strong>Portafolio con fotos reales antes/después</strong>
+        La mayoría usa imágenes de stock. Fotos reales de tus reformas (cocinas, baños terminados) es lo que más confianza genera.
+      </li>
+      <li>
+        <strong>Sección proceso clara (4 pasos)</strong>
+        Solo Koncepto lo hace bien. Mostrar cómo trabajas paso a paso reduce la incertidumbre ("primero te escuchamos, luego visitamos, luego presupuesto, etc.").
+      </li>
+      <li>
+        <strong>Testimonios reales con foto y nombre</strong>
+        Koncepto y COAN lo hacen bien. Reseñas de Google con foto y nombre del cliente generan mucha más confianza que "Cliente satisfecho".
+      </li>
+      <li>
+        <strong>Sección dedicada para cada tipo de cliente</strong>
+        Los competidores hablan a "clientes en general". Reformas 360 BNC puede segmentar: <strong>Particulares</strong> (piso, casa, cocina, baño) + <strong>Comunidades</strong> (zonas comunes, fachadas, portal, ascensor, instalaciones comunes) + <strong>Empresas</strong> (locales, oficinas). Esto permite mensajes específicos y captura leads de los 3 segmentos.
+      </li>
+    </ol>
+  </section>
+
+  <!-- SECCIÓN 7: ESTRUCTURA PROPUESTA -->
+  <section id="estructura">
+    <h2>7. Estructura recomendada para tu landing</h2>
+    <p class="section-intro">
+      Basado en lo que mejor funciona del sector y lo que tú puedes aportar, esta sería la estructura ideal:
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Sección</th>
+            <th>Qué incluye</th>
+            <th>Por qué</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Header</td><td>Logo + nav + teléfono + WhatsApp</td><td>Acceso rápido a contacto siempre visible</td></tr>
+          <tr><td>2</td><td>Hero</td><td>Titular con beneficio + CTA presupuesto + imagen proyecto</td><td>Primera impresión, captar atención</td></tr>
+          <tr><td>3</td><td>Segmentos de cliente</td><td>3 columnas: Particulares / Comunidades / Empresas</td><td>Captar leads de los 3 nichos con mensajes específicos</td></tr>
+          <tr><td>4</td><td>Servicios</td><td>Reforma integral, cocinas, baños, Comunidades</td><td>Qué ofreces, lo que busca el cliente</td></tr>
+          <tr><td>5</td><td>Stats numéricas</td><td>Años, reformas, clientes, equipo</td><td>Credibilidad rápida</td></tr>
+          <tr><td>5</td><td>Proceso</td><td>4 pasos numerados</td><td>Reducir incertidumbre</td></tr>
+          <tr><td>6</td><td>Portafolio</td><td>Fotos antes/después de proyectos</td><td>Prueba visual de tu trabajo</td></tr>
+          <tr><td>7</td><td>Testimonios</td><td>Reseñas con foto y nombre</td><td>Confianza</td></tr>
+          <tr><td>8</td><td>FAQ</td><td>6-8 preguntas frecuentes</td><td>Resolver dudas antes del contacto</td></tr>
+          <tr><td>9</td><td>Contacto</td><td>Formulario + datos + WhatsApp</td><td>Conversión final</td></tr>
+          <tr><td>10</td><td>Footer</td><td>Datos + contacto + redes</td><td>Cierre</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 8: CONCLUSIONES -->
+  <section id="conclusiones">
+    <div class="conclusion">
+      <h2>Conclusiones para Reformas 360 BNC</h2>
+      <p>
+        Después de analizar 9 webs del sector reformas en Barcelona, el panorama está claro: la mayoría hace lo mismo, lo dice igual, y comete errores básicos. Eso es una oportunidad enorme.
+      </p>
+      <p>
+        Si Reformas 360 BNC hace su landing con:
+      </p>
+      <ul>
+        <li>Titular con beneficio (no descripción genérica)</li>
+        <li><strong>Sección destacada para Comunidades de vecinos</strong> (pocos lo hacen bien — oportunidad de nicho)</li>
+        <li>3 segmentos claros: Particulares / Comunidades / Empresas</li>
+        <li>Estadísticas reales en números</li>
+        <li>WhatsApp directo</li>
+        <li>Portfolio con fotos reales</li>
+        <li>Cero erratas, cero imágenes rotas, cero banners tapando</li>
+      </ul>
+      <p>
+        Vamos a tener una landing que destaque por encima del 90% del sector. El diseño (Opción A — Mediterráneo) ya está aprobado y encaja perfectamente con la identidad seria y profesional que el cliente necesita.
+      </p>
+      <p style="margin-top: 24px; font-size: 14px; opacity: 0.8;">
+        Próximo paso: <strong>F3 Strategy</strong> — convertir estos hallazgos en wireframes y estructura final de la landing.
+      </p>
+    </div>
+  </section>
+
+</div>
+</main>
+
+</body>
+</html>

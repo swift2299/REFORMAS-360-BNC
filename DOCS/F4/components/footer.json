@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "slug": "footer",
+  "name": "Footer",
+  "category": "layout",
+  "approval": "APPROVED 2026-07-01",
+  "logoConventions": "approved",
+  "preview": "preview/component-footer.html",
+  "assets": [
+    "graphic/logo/logo-symbol.svg",
+    "graphic/logo/logo-symbol--inverted.svg",
+    "graphic/logo/logo-symbol--white.svg",
+    "graphic/logo/logo-symbol--orange.svg",
+    "graphic/logo/logo-symbol--negative.svg"
+  ],
+  "tokensConsumed": [
+    "--bg-brand", "--text-on-brand",
+    "--font-heading", "--font-body",
+    "--space-4", "--space-6", "--space-8", "--space-10", "--space-12", "--space-16",
+    "--text-sm", "--text-xs", "--text-xl",
+    "--weight-bold", "--weight-semibold",
+    "--tracking-wider",
+    "--leading-relaxed",
+    "--border-neutral-l1",
+    "--radius-full",
+    "--duration-fast", "--ease-default"
+  ],
+  "logoUsage": {
+    "footer": "symbol Only (sin texto)",
+    "variants": {
+      "default": "graphic/logo/logo-symbol.svg",
+      "inverted": "graphic/logo/logo-symbol--inverted.svg",
+      "white": "graphic/logo/logo-symbol--white.svg",
+      "orange": "graphic/logo/logo-symbol--orange.svg",
+      "negative": "graphic/logo/logo-symbol--negative.svg"
+    },
+    "selectionRule": "el footer usa fondo --bg-brand → usar --inverted.svg para máximo contraste",
+    "svgAsset": "graphic/logo/logo-symbol.svg",
+    "altText": "Reformas 360 BNC"
+  },
+  "variants": [
+    { "name": "default", "modifiers": [], "description": "Footer 4 columnas: brand + servicios + contacto + redes" }
+  ],
+  "doNotInvent": [
+    "No cambiar bg-brand por otro color",
+    "Los iconos de redes son SVG locales en graphic/icons/",
+    "En footer usar solo el símbolo (sin texto 'Reformas 360 BNC')"
+  ]
+}

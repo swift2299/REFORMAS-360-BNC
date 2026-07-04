@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "name": "Reformas 360 BNC — Component Inventory",
+  "generated": "2026-07-01",
+  "components": [
+    { "slug": "buttons", "name": "Button", "category": "action", "file": "buttons.json" },
+    { "slug": "header", "name": "Header", "category": "layout", "file": "header.json" },
+    { "slug": "hero", "name": "Hero", "category": "layout", "file": "hero.json" },
+    { "slug": "segmentos", "name": "Segmentos / Customer Segments", "category": "layout", "file": "segmentos.json" },
+    { "slug": "services", "name": "Services", "category": "display", "file": "services.json" },
+    { "slug": "stats", "name": "Stats", "category": "display", "file": "stats.json" },
+    { "slug": "process", "name": "Process / Proceso", "category": "display", "file": "process.json" },
+    { "slug": "portfolio", "name": "Portfolio", "category": "display", "file": "portfolio.json" },
+    { "slug": "testimonials", "name": "Testimonials", "category": "display", "file": "testimonials.json" },
+    { "slug": "faq", "name": "FAQ", "category": "interactive", "file": "faq.json" },
+    { "slug": "forms", "name": "Form Inputs", "category": "form", "file": "forms.json" },
+    { "slug": "form-section", "name": "Form Contacto Section", "category": "form", "file": "form-section.json" },
+    { "slug": "footer", "name": "Footer", "category": "layout", "file": "footer.json" },
+    { "slug": "whatsapp", "name": "WhatsApp Float", "category": "action", "file": "whatsapp.json" },
+    { "slug": "tags", "name": "Tags / Chips", "category": "display", "file": "tags.json" },
+    { "slug": "alerts", "name": "Alerts / Banners", "category": "display", "file": "alerts.json" },
+    { "slug": "breadcrumb", "name": "Breadcrumb", "category": "navigation", "file": "breadcrumb.json" },
+    { "slug": "comunidades", "name": "Comunidades Section", "category": "layout", "file": "comunidades.json" }
+  ]
+}

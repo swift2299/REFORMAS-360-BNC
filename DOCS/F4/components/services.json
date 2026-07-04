@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "services",
+  "name": "Services",
+  "category": "display",
+  "preview": "preview/component-services.html",
+  "tokensConsumed": ["--bg-surface", "--border-neutral-l1", "--text-primary", "--text-secondary", "--icon-default", "--icon-accent", "--space-6", "--space-4", "--text-base", "--text-sm", "--weight-semibold", "--leading-snug", "--leading-relaxed", "--radius-xl", "--shadow-card", "--shadow-hover", "--duration-base", "--ease-default"],
+  "variants": [{ "name": "default", "modifiers": [], "description": "Grid 4 columnas de cards de servicio" }],
+  "doNotInvent": ["No añadir más de 6 servicios (el 6º es comunidades destacado)"]
+}
