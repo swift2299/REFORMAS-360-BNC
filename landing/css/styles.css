@@ -253,7 +253,76 @@
 }
 
 /* ============================================================
-   .back-to-top + .whatsapp-float â€” fixed bottom-right
+   .drawer-nav — contenido del drawer mobile (Sprint 02)
+   ============================================================ */
+.drawer-nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.drawer-nav__link {
+  display: block;
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  text-decoration: none;
+  border-radius: var(--radius-input);
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+.drawer-nav__link:hover {
+  background: var(--bg-overlay-l1);
+}
+.drawer-nav__link:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: -2px;
+  background: var(--bg-overlay-l1);
+}
+.drawer-cta {
+  width: 100%;
+  margin-top: var(--space-6);
+}
+.drawer-lang {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-neutral-l1);
+}
+.drawer-lang .lang-toggle {
+  width: 100%;
+  justify-content: space-between;
+}
+.drawer-lang .lang-menu {
+  right: auto;
+  left: 0;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .drawer-lang { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawer-nav__link { transition: none; }
+}
+
+/* ============================================================
+   Hero responsive (Sprint 02) — apilar a 1 col en mobile
+   ============================================================ */
+.ds-hero__inner {
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .ds-hero__inner { grid-template-columns: 1fr 1fr; }
+}
+
+/* ============================================================
+   Lang-selector en mobile → solo visible dentro del drawer
+   ============================================================ */
+@media (max-width: 767px) {
+  .site-header__lang { display: none; }
+}
+
+/* ============================================================
+   .back-to-top + .whatsapp-float — fixed bottom-right
    ============================================================ */
 .back-to-top {
   position: fixed;

@@ -266,8 +266,46 @@
         </svg>
       </button>
 
-      <div id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" data-i18n-attr="aria-label:header.drawerLabel" aria-label="Menú de navegación">
-        <p class="section-empty" data-i18n="header.drawerEmpty">Sprint 02: drawer poblado</p>
+      <div id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" data-i18n-attr="aria-label:header.drawerMenuLabel" aria-label="Menú principal">
+        <nav class="drawer-nav" aria-label="Navegación móvil">
+          <a href="#segmentos" class="drawer-nav__link" data-i18n="header.nav.segmentos">Soluciones</a>
+          <a href="#servicios"  class="drawer-nav__link" data-i18n="header.nav.servicios">Servicios</a>
+          <a href="#portfolio"  class="drawer-nav__link" data-i18n="header.nav.portfolio">Proyectos</a>
+          <a href="#proceso"    class="drawer-nav__link" data-i18n="header.nav.proceso">Proceso</a>
+          <a href="#faq"        class="drawer-nav__link" data-i18n="header.nav.faq">FAQ</a>
+          <a href="#contacto"   class="drawer-nav__link" data-i18n="header.nav.contacto">Contacto</a>
+        </nav>
+        <a href="#contacto" class="ds-btn ds-btn--primary ds-btn--lg drawer-cta" data-i18n="header.ctaLabel">Presupuesto gratis</a>
+        <div class="drawer-lang">
+          <div data-component="lang-selector">
+            <button type="button"
+                    class="lang-toggle"
+                    aria-haspopup="listbox"
+                    aria-expanded="false"
+                    aria-controls="lang-menu-drawer"
+                    data-i18n-attr="aria-label:header.langSelectorLabel">
+              <span class="lang-toggle__current" aria-hidden="true">ES</span>
+              <svg class="lang-toggle__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" aria-hidden="true" width="16" height="16">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </button>
+            <ul class="lang-menu" id="lang-menu-drawer" role="listbox" aria-label="Idiomas disponibles" hidden>
+              <li role="presentation">
+                <button type="button" class="lang-option" role="option"
+                        data-locale="es" data-i18n="header.langOptionEs" aria-selected="true">Castellano</button>
+              </li>
+              <li role="presentation">
+                <button type="button" class="lang-option" role="option"
+                        data-locale="ca" data-i18n="header.langOptionCa" aria-selected="false">Català</button>
+              </li>
+              <li role="presentation">
+                <button type="button" class="lang-option" role="option"
+                        data-locale="en" data-i18n="header.langOptionEn" aria-selected="false">English</button>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
 
       <div class="nav-backdrop" aria-hidden="true"></div>
@@ -277,12 +315,30 @@
   <main id="main">
     <!-- 11 secciones (R14: cada una con aria-labelledby) -->
 
-    <section id="hero" class="section section--hero" aria-labelledby="hero-h">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="hero-h" class="section-header__title" data-i18n="hero.title">Hero</h2>
-        </header>
-        <p class="section-empty" data-i18n="hero.empty">Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9</p>
+    <section id="hero" class="section section--hero ds-hero" aria-labelledby="hero-h">
+      <div class="ds-hero__inner">
+        <div class="ds-hero__content">
+          <p class="ds-hero__eyebrow">
+            <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" aria-hidden="true" width="14" height="14">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            <span data-i18n="hero.eyebrow">Equipo propio en Barcelona desde 2014</span>
+          </p>
+          <h1 id="hero-h" class="ds-hero__title" data-i18n="hero.title">Reforma tu hogar sin sorpresas</h1>
+          <p class="ds-hero__subtitle" data-i18n="hero.subtitle">
+            Más de 12 años y 347 reformas en Barcelona. Presupuesto cerrado, garantía escrita y equipo propio.
+          </p>
+          <div class="ds-hero__actions">
+            <a href="#contacto" class="ds-btn ds-btn--primary ds-btn--lg" data-i18n="hero.ctaPrimary">Pedir presupuesto gratis</a>
+            <a href="#portfolio" class="ds-btn ds-btn--ghost ds-btn--lg" data-i18n="hero.ctaSecondary">Ver proyectos realizados</a>
+          </div>
+        </div>
+        <div class="ds-hero__image" data-i18n-attr="aria-label:hero.imageAlt" aria-label="Imagen de proyecto de reforma">
+          <div class="ds-hero__image-placeholder">
+            <span>Imagen 16/9 · pendiente de foto real del cliente</span>
+          </div>
+        </div>
       </div>
     </section>
 

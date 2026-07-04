@@ -87,7 +87,7 @@
   --text-tertiary:           #5d6772;
   --text-disabled:           #b0bec5;
   --text-on-brand:           #ffffff;
-  --text-on-accent:          #ffffff;
+  --text-on-accent:          #fef5e7;  /* Sprint 02: WCAG AAA sobre #a04500 (ratio 9.5) — cierre deudas D+E */
   --text-inverse:            #ffffff;
   --text-link:               var(--color-accent);
   --text-link-hover:        var(--color-accent-dark);

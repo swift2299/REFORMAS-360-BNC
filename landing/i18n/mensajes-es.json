@@ -30,14 +30,20 @@
     "hamburgerClose": "Cerrar menú",
     "drawerLabel": "Menú de navegación",
     "drawerEmpty": "Sprint 02: drawer poblado",
+    "drawerMenuLabel": "Menú principal",
     "langSelectorLabel": "Cambiar idioma",
     "langOptionEs": "Castellano",
     "langOptionCa": "Català",
     "langOptionEn": "English"
   },
   "hero": {
-    "title": "Hero",
-    "empty": "Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9"
+    "title": "Reforma tu hogar sin sorpresas",
+    "empty": "Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9",
+    "eyebrow": "Equipo propio en Barcelona desde 2014",
+    "subtitle": "Más de 12 años y 347 reformas en Barcelona. Presupuesto cerrado, garantía escrita y equipo propio.",
+    "ctaPrimary": "Pedir presupuesto gratis",
+    "ctaSecondary": "Ver proyectos realizados",
+    "imageAlt": "Imagen de proyecto de reforma"
   },
   "segmentos": {
     "title": "Soluciones para cada tipo de cliente",

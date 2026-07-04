@@ -55,24 +55,26 @@
     ));
   }
 
-  function setDrawerState(header, open) {
+  function setDrawerState(header, open, opts) {
     var drawer = header.querySelector('.nav-drawer');
     var hamburger = header.querySelector('.hamburger');
     var main = document.getElementById('main');
     if (!drawer || !hamburger) return;
 
+    var silent = opts && opts.silent === true;
+
     if (open) {
       header.dataset.drawerOpen = 'true';
       hamburger.setAttribute('aria-expanded', 'true');
       if (main) main.setAttribute('inert', '');
-      syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
+      if (!silent) syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
       var focusables = getFocusable(drawer);
       if (focusables[0]) focusables[0].focus();
     } else {
       header.dataset.drawerOpen = 'false';
       hamburger.setAttribute('aria-expanded', 'false');
       if (main) main.removeAttribute('inert');
-      syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
+      if (!silent) syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
       hamburger.focus();
     }
   }
@@ -81,16 +83,24 @@
    * Sprint i18n 002 — Sincroniza el aria-label del hamburger entre
    * "Abrir menú" (cerrado) y "Cerrar menú" (abierto), en el idioma activo.
    * Se llama también en app:localechange para mantener la coherencia tras cambiar idioma.
+   *
+   * Sprint 02 — Si AppI18n no está listo (race con fetch de i18n.js en init),
+   * usar fallback hardcoded para evitar warning en consola. Se re-sincroniza
+   * con el primer `app:localechange` (suscrito en init()).
    */
   function syncHamburgerAriaLabel(header) {
     if (!header) header = document.getElementById('site-header');
     if (!header) return;
     var hamburger = header.querySelector('.hamburger');
     if (!hamburger) return;
-    if (!window.AppI18n || typeof window.AppI18n.t !== 'function') return;
     var isOpen = header.dataset.drawerOpen === 'true';
     var key = isOpen ? 'header.hamburgerClose' : 'header.hamburgerOpen';
-    hamburger.setAttribute('aria-label', window.AppI18n.t(key));
+    if (window.AppI18n && typeof window.AppI18n.t === 'function') {
+      hamburger.setAttribute('aria-label', window.AppI18n.t(key));
+    } else {
+      // Fallback hardcoded hasta que i18n.js termine el fetch
+      hamburger.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    }
   }
 
   function initDrawer() {
@@ -100,7 +110,7 @@
     var backdrop = header.querySelector('.nav-backdrop');
     if (!hamburger) return;
 
-    setDrawerState(header, false);
+    setDrawerState(header, false, { silent: true });  // Sprint 02: silent para evitar warning en init (AppI18n aún no está listo)
 
     hamburger.addEventListener('click', function () {
       var isOpen = header.dataset.drawerOpen === 'true';
@@ -192,58 +202,59 @@
    * ============================================================ */
 
   function initLangSelector() {
-    var container = document.querySelector('[data-component="lang-selector"]');
-    if (!container) return;
-    var toggle = container.querySelector('.lang-toggle');
-    var menu = container.querySelector('.lang-menu');
-    if (!toggle || !menu) return;
+    var containers = document.querySelectorAll('[data-component="lang-selector"]');
+    if (!containers.length) return;
 
-    function openMenu() {
-      toggle.setAttribute('aria-expanded', 'true');
-      menu.removeAttribute('hidden');
-    }
-    function closeMenu(returnFocus) {
-      toggle.setAttribute('aria-expanded', 'false');
-      menu.setAttribute('hidden', '');
-      if (returnFocus) toggle.focus();
-    }
-    function isOpen() { return toggle.getAttribute('aria-expanded') === 'true'; }
+    function bindOne(container) {
+      var toggle = container.querySelector('.lang-toggle');
+      var menu = container.querySelector('.lang-menu');
+      if (!toggle || !menu) return;
 
-    toggle.addEventListener('click', function (e) {
-      e.stopPropagation();
-      if (isOpen()) closeMenu(); else openMenu();
-    });
+      function openMenu() {
+        toggle.setAttribute('aria-expanded', 'true');
+        menu.removeAttribute('hidden');
+      }
+      function closeMenu(returnFocus) {
+        toggle.setAttribute('aria-expanded', 'false');
+        menu.setAttribute('hidden', '');
+        if (returnFocus) toggle.focus();
+      }
+      function isOpen() { return toggle.getAttribute('aria-expanded') === 'true'; }
 
-    var options = container.querySelectorAll('.lang-option[data-locale]');
-    for (var i = 0; i < options.length; i++) {
-      options[i].addEventListener('click', function (e) {
-        var locale = e.currentTarget.getAttribute('data-locale');
-        if (window.AppI18n) {
-          Promise.resolve(window.AppI18n.setLocale(locale)).then(function () {
+      toggle.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (isOpen()) closeMenu(); else openMenu();
+      });
+
+      var options = container.querySelectorAll('.lang-option[data-locale]');
+      for (var i = 0; i < options.length; i++) {
+        options[i].addEventListener('click', function (e) {
+          var locale = e.currentTarget.getAttribute('data-locale');
+          if (window.AppI18n) {
+            Promise.resolve(window.AppI18n.setLocale(locale)).then(function () {
+              closeMenu(true);
+            });
+          } else {
             closeMenu(true);
-          });
-        } else {
-          closeMenu(true);
-        }
+          }
+        });
+      }
+
+      document.addEventListener('click', function (e) {
+        if (isOpen() && !container.contains(e.target)) closeMenu();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && isOpen()) closeMenu(true);
+      });
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 1024 && isOpen()) closeMenu();
       });
     }
 
-    document.addEventListener('click', function (e) {
-      if (isOpen() && !container.contains(e.target)) closeMenu();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && isOpen()) closeMenu(true);
-    });
-    window.addEventListener('resize', function () {
-      if (window.innerWidth >= 1024 && isOpen()) closeMenu();
-    });
-
-    // Hook de re-aplicación post-i18n: actualiza aria-label del drawer
-    document.addEventListener('app:localechange', function () {
-      // Tras un cambio de locale, AppI18n.applyToDOM() ya actualiza textContent.
-      // Aquí solo nos aseguramos de que aria-label del drawer sigue correcto
-      // (los valores del drawer vienen del JSON en runtime via data-i18n-attr).
-    });
+    // Sprint 02: itera sobre todos los lang-selectors (header desktop + drawer mobile)
+    for (var c = 0; c < containers.length; c++) {
+      bindOne(containers[c]);
+    }
   }
 
   /* ============================================================
@@ -256,6 +267,14 @@
     initSmoothScroll();
     initBackToTop();
     initLangSelector();
+    // Sprint 02: re-sincronizar aria-label del hamburger tras el primer
+    // cambio de locale (i18n.js dispara app:localechange en setLocale(),
+    // NO en init() — por eso el setTimeout cubre el caso del primer load)
+    document.addEventListener('app:localechange', function () {
+      syncHamburgerAriaLabel();
+    });
+    // Tras ~100ms i18n.js ya cargó los JSONs; sincronizar aria-label
+    setTimeout(syncHamburgerAriaLabel, 100);
   }
 
   if (document.readyState === 'loading') {
