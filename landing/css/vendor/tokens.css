@@ -19,11 +19,13 @@
   --color-primary-dark:      #1a252f;
   --color-primary-rgb:       44, 62, 80;
 
-  /* Accent (CTA, highlights) */
-  --color-accent:            #d35400;
-  --color-accent-light:      #e67e22;
-  --color-accent-dark:       #a04500;
-  --color-accent-rgb:        211, 84, 0;
+  /* Accent (CTA, highlights) — Sprint i18n 002:
+     --color-accent cambiado de #d35400 a #a04500 para WCAG AA sobre #ffffff (ratio 6.28).
+     Era 4.17, insuficiente para texto. Las variantes mantienen la identidad naranja. */
+  --color-accent:            #a04500;
+  --color-accent-light:      #c25e00;
+  --color-accent-dark:       #7a3300;
+  --color-accent-rgb:        160, 69, 0;
 
   /* ============================================
      COLOR — BACKGROUND SURFACE
@@ -82,7 +84,7 @@
   --text-default:            #1a252f;
   --text-primary:            var(--color-primary);
   --text-secondary:          #5d6d7e;
-  --text-tertiary:           #8c99a4;
+  --text-tertiary:           #5d6772;
   --text-disabled:           #b0bec5;
   --text-on-brand:           #ffffff;
   --text-on-accent:          #ffffff;

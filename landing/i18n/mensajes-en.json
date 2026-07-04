@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "idioma": "en",
+    "version": "1.0",
+    "nota": "MOCK Sprint i18n — pending professional translator in F7. Replace before publishing."
+  },
+  "meta": {
+    "siteTitle": "Reformas 360 BNC",
+    "siteSubtitle": "Full renovation company in Barcelona",
+    "metaDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty. Specialists in Homeowners Associations. Free quote.",
+    "ogTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "ogDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty.",
+    "twitterTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "twitterDescription": "Full renovation company in Barcelona. In-house team and written warranty."
+  },
+  "header": {
+    "skipLink": "Skip to main content",
+    "logoName": "Reformas 360 BNC",
+    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "nav": {
+      "segmentos": "Solutions",
+      "servicios": "Services",
+      "portfolio": "Projects",
+      "proceso": "Process",
+      "faq": "FAQ",
+      "contacto": "Contact"
+    },
+    "ctaLabel": "Free quote",
+    "hamburgerOpen": "Open menu",
+    "hamburgerClose": "Close menu",
+    "drawerLabel": "Navigation menu",
+    "drawerEmpty": "Sprint 02: drawer populated",
+    "langSelectorLabel": "Change language",
+    "langOptionEs": "Castellano",
+    "langOptionCa": "Català",
+    "langOptionEn": "English"
+  },
+  "hero": {
+    "title": "Hero",
+    "empty": "Sprint 02: H1 + subclaim + 2 CTAs + 16/9 placeholder image"
+  },
+  "segmentos": {
+    "title": "Solutions for every type of client",
+    "subtitle": "Sprint 03: 3 cards (Individuals / Featured Homeowners Associations / Businesses)"
+  },
+  "servicios": {
+    "title": "Our services"
+  },
+  "stats": {
+    "title": "Our track record",
+    "anos_experiencia": "years of experience",
+    "reformas_completadas": "completed renovations",
+    "clientes_satisfechos": "satisfied clients",
+    "equipo_en_plantilla": "professionals"
+  },
+  "proceso": {
+    "title": "How we work"
+  },
+  "portfolio": {
+    "title": "Completed projects"
+  },
+  "testimonios": {
+    "title": "What our clients say"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      { "question": "How much does a full renovation cost in Barcelona?", "answer": "The cost depends on the square metres, the current state of the home and the chosen finish quality. For an accurate quote we need a free measuring visit." },
+      { "question": "How long does a full renovation take?", "answer": "A full renovation of an 80m² apartment usually takes between 6 and 10 weeks, depending on the complexity." },
+      { "question": "Do you use your own staff or subcontractors?", "answer": "We use our own in-house team for the main trades (masonry, plumbing, electricity)." },
+      { "question": "Do you offer a warranty on the work?", "answer": "Yes. Written warranty of 2 years for bathroom and kitchen renovations, and 1 year for painting and finishing." },
+      { "question": "Do you work on Homeowners Associations?", "answer": "Yes, we are specialists in homeowners' association renovations: portals, facades, lift installations and common areas." },
+      { "question": "Which areas of Barcelona do you cover?", "answer": "The whole city of Barcelona and its metropolitan area: Eixample, Gràcia, Sarrià, Horta, Sant Martí, Sants." },
+      { "question": "What is the process to request a quote?", "answer": "1) Contact us by phone, WhatsApp or the form. 2) Free visit. 3) Fixed quote in 48-72h." },
+      { "question": "Can I see examples of renovations you have done?", "answer": "Yes. In our projects section you can see work done in different neighbourhoods of Barcelona." }
+    ]
+  },
+  "contacto": {
+    "title": "Request your free quote",
+    "subtitle": "We'll contact you in less than 24 hours. No commitment.",
+    "form": {
+      "help": "Fields marked with",
+      "helpSuffix": "are required.",
+      "labels": {
+        "nombre": "Name",
+        "telefono": "Phone",
+        "email": "Email",
+        "tipo": "Project type",
+        "mensaje": "Message"
+      },
+      "placeholders": {
+        "mensaje": "Tell us briefly about your project (optional)"
+      },
+      "errors": {
+        "required": "This field is required",
+        "email": "Please enter a valid email",
+        "telefono": "Please enter a valid phone (min. 9 digits)"
+      },
+      "success": "We'll contact you within 24 hours.",
+      "submitLabel": "Send request",
+      "privacidadLabel": "I accept the {link}privacy policy{closeLink} {asterisk}",
+      "privacidadLabelPrefix": "I accept the",
+      "privacidadLabelLink": "privacy policy",
+      "tipoOptions": [
+        { "value": "", "label": "Select..." },
+        { "value": "integral", "label": "Full renovation" },
+        { "value": "cocina", "label": "Kitchen renovation" },
+        { "value": "bano", "label": "Bathroom renovation" },
+        { "value": "comunidad", "label": "Homeowners' Association renovation" },
+        { "value": "empresa", "label": "Commercial / office renovation" },
+        { "value": "otro", "label": "Other" }
+      ]
+    },
+    "privacidadHref": "/privacy-policy.html"
+  },
+  "footer": {
+    "copyright": "© 2026 Reformas 360 BNC. All rights reserved."
+  },
+  "floating": {
+    "backToTop": "Back to top",
+    "whatsappLabel": "Contact via WhatsApp",
+    "whatsappDefaultMessage": "Hello, I would like to request information about renovations in Barcelona. Can you help me?"
+  },
+  "404": {
+    "title": "404",
+    "subtitle": "Page not found. The URL you are looking for does not exist or has been moved.",
+    "back": "Back to home",
+    "contact": "Or contact us"
+  },
+  "tracking": {
+    "formSubmit": "form_submit (mock)",
+    "whatsappClick": "whatsapp_click"
+  }
+}

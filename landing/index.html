@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-ES">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -13,6 +13,12 @@
 
   <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
   <link rel="canonical" href="https://reformas360bcn.com/">
+
+  <!-- Multiidioma SEO (Sprint i18n 001) -->
+  <link rel="alternate" hreflang="es" href="https://reformas360bcn.com/">
+  <link rel="alternate" hreflang="ca" href="https://reformas360bcn.com/">
+  <link rel="alternate" hreflang="en" href="https://reformas360bcn.com/">
+  <link rel="alternate" hreflang="x-default" href="https://reformas360bcn.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -44,14 +50,15 @@
   <!-- Google Fonts -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;600;700&display=swap">
 
-  <!-- CSS principal (importa los 3 de F4 + section-level) -->
-  <link rel="stylesheet" href="/css/styles.css">
+  <!-- CSS principal (importa los 3 de F4 + section-level) — Sprint i18n 002 tokens: build 2026-07-04T17:00 -->
+  <link rel="stylesheet" href="/css/styles.css?v=002-tokens">
 
   <!-- Schema JSON-LD: Organization -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "inLanguage": "es",
     "name": "Reformas 360 BNC",
     "url": "https://reformas360bcn.com",
     "logo": "https://reformas360bcn.com/graphic/logo/logo-symbol.svg",
@@ -72,6 +79,7 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": "https://reformas360bcn.com/#business",
+    "inLanguage": "es",
     "name": "Reformas 360 BNC",
     "image": "https://reformas360bcn.com/graphic/og-image.png",
     "url": "https://reformas360bcn.com",
@@ -126,6 +134,7 @@
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
+    "inLanguage": "es",
     "mainEntity": [
       {
         "@type": "Question",
@@ -197,29 +206,59 @@
 </head>
 <body>
   <!-- R15: PRIMER hijo de body, antes de TODO -->
-  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+  <a class="skip-link" href="#main" data-i18n="header.skipLink">Saltar al contenido principal</a>
 
   <!-- HEADER -->
   <header id="site-header" class="site-header" data-state="top">
     <div class="site-header__inner">
       <!-- R4: Logo con símbolo + nombre como <span> HTML -->
-      <a href="/" class="logo" aria-label="Reformas 360 BNC — Inicio">
+      <a href="/" class="logo" data-i18n-attr="aria-label:header.logoAriaLabel" aria-label="Reformas 360 BNC — Inicio">
         <img src="/graphic/logo/logo-symbol.svg" alt="" class="logo__symbol" aria-hidden="true" width="32" height="32">
-        <span class="logo__name">Reformas 360 BNC</span>
+        <span class="logo__name" data-i18n="header.logoName">Reformas 360 BNC</span>
       </a>
 
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="#segmentos" class="site-nav__link">Soluciones</a>
-        <a href="#servicios" class="site-nav__link">Servicios</a>
-        <a href="#portfolio" class="site-nav__link">Proyectos</a>
-        <a href="#proceso" class="site-nav__link">Proceso</a>
-        <a href="#faq" class="site-nav__link">FAQ</a>
-        <a href="#contacto" class="site-nav__link">Contacto</a>
+        <a href="#segmentos" class="site-nav__link" data-i18n="header.nav.segmentos">Soluciones</a>
+        <a href="#servicios" class="site-nav__link" data-i18n="header.nav.servicios">Servicios</a>
+        <a href="#portfolio" class="site-nav__link" data-i18n="header.nav.portfolio">Proyectos</a>
+        <a href="#proceso" class="site-nav__link" data-i18n="header.nav.proceso">Proceso</a>
+        <a href="#faq" class="site-nav__link" data-i18n="header.nav.faq">FAQ</a>
+        <a href="#contacto" class="site-nav__link" data-i18n="header.nav.contacto">Contacto</a>
       </nav>
 
-      <a href="#contacto" class="ds-btn ds-btn--primary site-header__cta">Presupuesto gratis</a>
+      <a href="#contacto" class="ds-btn ds-btn--primary site-header__cta" data-i18n="header.ctaLabel">Presupuesto gratis</a>
 
-      <button type="button" class="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-drawer">
+      <!-- Selector de idioma (Sprint i18n 001) -->
+      <div class="site-header__lang" data-component="lang-selector">
+        <button type="button"
+                class="lang-toggle"
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                aria-controls="lang-menu"
+                data-i18n-attr="aria-label:header.langSelectorLabel">
+          <span class="lang-toggle__current" aria-hidden="true">ES</span>
+          <svg class="lang-toggle__caret" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="2" aria-hidden="true" width="16" height="16">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </button>
+        <ul class="lang-menu" id="lang-menu" role="listbox" aria-label="Idiomas disponibles" hidden>
+          <li role="presentation">
+            <button type="button" class="lang-option" role="option"
+                    data-locale="es" data-i18n="header.langOptionEs" aria-selected="true">Castellano</button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="lang-option" role="option"
+                    data-locale="ca" data-i18n="header.langOptionCa" aria-selected="false">Català</button>
+          </li>
+          <li role="presentation">
+            <button type="button" class="lang-option" role="option"
+                    data-locale="en" data-i18n="header.langOptionEn" aria-selected="false">English</button>
+          </li>
+        </ul>
+      </div>
+
+      <button type="button" class="hamburger" data-i18n-attr="aria-label:header.hamburgerOpen" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-drawer">
         <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="24" height="24">
           <line x1="3" y1="6" x2="21" y2="6"/>
           <line x1="3" y1="12" x2="21" y2="12"/>
@@ -227,8 +266,8 @@
         </svg>
       </button>
 
-      <div id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" aria-label="Menú de navegación">
-        <p class="section-empty">Sprint 02: drawer poblado</p>
+      <div id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" data-i18n-attr="aria-label:header.drawerLabel" aria-label="Menú de navegación">
+        <p class="section-empty" data-i18n="header.drawerEmpty">Sprint 02: drawer poblado</p>
       </div>
 
       <div class="nav-backdrop" aria-hidden="true"></div>
@@ -241,17 +280,17 @@
     <section id="hero" class="section section--hero" aria-labelledby="hero-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="hero-h" class="section-header__title">Hero</h2>
+          <h2 id="hero-h" class="section-header__title" data-i18n="hero.title">Hero</h2>
         </header>
-        <p class="section-empty">Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9</p>
+        <p class="section-empty" data-i18n="hero.empty">Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9</p>
       </div>
     </section>
 
     <section id="segmentos" class="section" aria-labelledby="segmentos-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="segmentos-h" class="section-header__title">Soluciones para cada tipo de cliente</h2>
-          <p class="section-header__subtitle">Sprint 03: 3 cards (Particulares / Comunidades destacado / Empresas)</p>
+          <h2 id="segmentos-h" class="section-header__title" data-i18n="segmentos.title">Soluciones para cada tipo de cliente</h2>
+          <p class="section-header__subtitle" data-i18n="segmentos.subtitle">Sprint 03: 3 cards (Particulares / Comunidades destacado / Empresas)</p>
         </header>
       </div>
     </section>
@@ -259,7 +298,7 @@
     <section id="servicios" class="section" aria-labelledby="servicios-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="servicios-h" class="section-header__title">Nuestros servicios</h2>
+          <h2 id="servicios-h" class="section-header__title" data-i18n="servicios.title">Nuestros servicios</h2>
         </header>
       </div>
     </section>
@@ -267,25 +306,25 @@
     <section id="stats" class="section section--alt" aria-labelledby="stats-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="stats-h" class="section-header__title">Nuestra trayectoria</h2>
+          <h2 id="stats-h" class="section-header__title" data-i18n="stats.title">Nuestra trayectoria</h2>
         </header>
         <!-- Valores del JSON enriquecido Sprint 01 (mocks redactados) -->
         <ul class="stats-grid" role="list">
           <li class="stat">
             <span class="stat__value">12</span>
-            <span class="stat__label">años de experiencia</span>
+            <span class="stat__label" data-i18n="stats.anos_experiencia">años de experiencia</span>
           </li>
           <li class="stat">
             <span class="stat__value">347</span>
-            <span class="stat__label">reformas completadas</span>
+            <span class="stat__label" data-i18n="stats.reformas_completadas">reformas completadas</span>
           </li>
           <li class="stat">
             <span class="stat__value">98%</span>
-            <span class="stat__label">clientes satisfechos</span>
+            <span class="stat__label" data-i18n="stats.clientes_satisfechos">clientes satisfechos</span>
           </li>
           <li class="stat">
             <span class="stat__value">18</span>
-            <span class="stat__label">profesionales</span>
+            <span class="stat__label" data-i18n="stats.equipo_en_plantilla">profesionales</span>
           </li>
         </ul>
       </div>
@@ -294,7 +333,7 @@
     <section id="proceso" class="section" aria-labelledby="proceso-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="proceso-h" class="section-header__title">Cómo trabajamos</h2>
+          <h2 id="proceso-h" class="section-header__title" data-i18n="proceso.title">Cómo trabajamos</h2>
         </header>
       </div>
     </section>
@@ -302,7 +341,7 @@
     <section id="portfolio" class="section" aria-labelledby="portfolio-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="portfolio-h" class="section-header__title">Proyectos realizados</h2>
+          <h2 id="portfolio-h" class="section-header__title" data-i18n="portfolio.title">Proyectos realizados</h2>
         </header>
       </div>
     </section>
@@ -310,7 +349,7 @@
     <section id="testimonios" class="section section--alt" aria-labelledby="testimonios-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="testimonios-h" class="section-header__title">Lo que dicen nuestros clientes</h2>
+          <h2 id="testimonios-h" class="section-header__title" data-i18n="testimonios.title">Lo que dicen nuestros clientes</h2>
         </header>
       </div>
     </section>
@@ -318,41 +357,41 @@
     <section id="faq" class="section" aria-labelledby="faq-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="faq-h" class="section-header__title">Preguntas frecuentes</h2>
+          <h2 id="faq-h" class="section-header__title" data-i18n="faq.title">Preguntas frecuentes</h2>
         </header>
         <!-- 8 <details> HTML5 (accesible por defecto, sin JS) -->
         <div class="faq-list">
           <details class="faq-item">
-            <summary class="faq-item__q">¿Cuánto cuesta una reforma integral en Barcelona?</summary>
-            <div class="faq-item__a"><p>El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.0.question">¿Cuánto cuesta una reforma integral en Barcelona?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.0.answer">El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Cuánto tiempo tarda una reforma integral?</summary>
-            <div class="faq-item__a"><p>Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.1.question">¿Cuánto tiempo tarda una reforma integral?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.1.answer">Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Trabajáis con personal propio o subcontratáis?</summary>
-            <div class="faq-item__a"><p>Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad).</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.2.question">¿Trabajáis con personal propio o subcontratáis?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.2.answer">Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad).</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Ofrecéis garantía en los trabajos?</summary>
-            <div class="faq-item__a"><p>Sí, garantía por escrito de 2 años para baños/cocinas y 1 año para pintura.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.3.question">¿Ofrecéis garantía en los trabajos?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.3.answer">Sí, garantía por escrito de 2 años para baños/cocinas y 1 año para pintura.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Hacéis reformas en Comunidades de vecinos?</summary>
-            <div class="faq-item__a"><p>Sí, somos especialistas en comunidades de vecinos: portales, fachadas, ascensores.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.4.question">¿Hacéis reformas en Comunidades de vecinos?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.4.answer">Sí, somos especialistas en comunidades de vecinos: portales, fachadas, ascensores.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Qué zonas de Barcelona cubrís?</summary>
-            <div class="faq-item__a"><p>Toda Barcelona ciudad y área metropolitana.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.5.question">¿Qué zonas de Barcelona cubrís?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.5.answer">Toda Barcelona ciudad y área metropolitana.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Cómo es el proceso para pedir un presupuesto?</summary>
-            <div class="faq-item__a"><p>1) Contacta · 2) Visita gratuita · 3) Presupuesto cerrado en 48-72h · 4) Firma y arranca.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.6.question">¿Cómo es el proceso para pedir un presupuesto?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.6.answer">1) Contacta · 2) Visita gratuita · 3) Presupuesto cerrado en 48-72h · 4) Firma y arranca.</p></div>
           </details>
           <details class="faq-item">
-            <summary class="faq-item__q">¿Puedo ver ejemplos de reformas que hayáis hecho?</summary>
-            <div class="faq-item__a"><p>Sí, en nuestra sección de proyectos verás trabajos por barrios de Barcelona.</p></div>
+            <summary class="faq-item__q" data-i18n="faq.items.7.question">¿Puedo ver ejemplos de reformas que hayáis hecho?</summary>
+            <div class="faq-item__a"><p data-i18n="faq.items.7.answer">Sí, en nuestra sección de proyectos verás trabajos por barrios de Barcelona.</p></div>
           </details>
         </div>
       </div>
@@ -361,21 +400,21 @@
     <section id="contacto" class="section" aria-labelledby="contacto-h">
       <div class="container">
         <header class="section-header">
-          <h2 id="contacto-h" class="section-header__title">Solicita tu presupuesto gratis</h2>
-          <p class="section-header__subtitle">Te contactamos en menos de 24h. Sin compromiso.</p>
+          <h2 id="contacto-h" class="section-header__title" data-i18n="contacto.title">Solicita tu presupuesto gratis</h2>
+          <p class="section-header__subtitle" data-i18n="contacto.subtitle">Te contactamos en menos de 24h. Sin compromiso.</p>
         </header>
 
         <form class="contact-form" novalidate aria-describedby="form-help">
-          <p id="form-help" class="form-help">Los campos marcados con <span aria-hidden="true">*</span> son obligatorios.</p>
+          <p id="form-help" class="form-help"><span data-i18n="contacto.form.help">Los campos marcados con</span> <span aria-hidden="true">*</span> <span data-i18n="contacto.form.helpSuffix">son obligatorios.</span></p>
 
           <div class="form-row">
             <div class="form-field">
-              <label for="nombre">Nombre <span aria-hidden="true">*</span></label>
+              <label for="nombre"><span data-i18n="contacto.form.labels.nombre">Nombre</span> <span aria-hidden="true">*</span></label>
               <input type="text" id="nombre" name="nombre" required autocomplete="name" aria-required="true" aria-describedby="nombre-error">
               <span class="form-error" id="nombre-error" role="alert" hidden></span>
             </div>
             <div class="form-field">
-              <label for="telefono">Teléfono <span aria-hidden="true">*</span></label>
+              <label for="telefono"><span data-i18n="contacto.form.labels.telefono">Teléfono</span> <span aria-hidden="true">*</span></label>
               <input type="tel" id="telefono" name="telefono" required autocomplete="tel" aria-required="true" inputmode="tel" aria-describedby="telefono-error">
               <span class="form-error" id="telefono-error" role="alert" hidden></span>
             </div>
@@ -383,39 +422,39 @@
 
           <div class="form-row">
             <div class="form-field">
-              <label for="email">Email <span aria-hidden="true">*</span></label>
+              <label for="email"><span data-i18n="contacto.form.labels.email">Email</span> <span aria-hidden="true">*</span></label>
               <input type="email" id="email" name="email" required autocomplete="email" aria-required="true" inputmode="email" aria-describedby="email-error">
               <span class="form-error" id="email-error" role="alert" hidden></span>
             </div>
             <div class="form-field">
-              <label for="tipo">Tipo de proyecto <span aria-hidden="true">*</span></label>
+              <label for="tipo"><span data-i18n="contacto.form.labels.tipo">Tipo de proyecto</span> <span aria-hidden="true">*</span></label>
               <select id="tipo" name="tipo" required aria-required="true">
-                <option value="">Selecciona...</option>
-                <option value="integral">Reforma integral</option>
-                <option value="cocina">Reforma de cocina</option>
-                <option value="bano">Reforma de baño</option>
-                <option value="comunidad">Reforma de comunidad</option>
-                <option value="empresa">Reforma de local / oficina</option>
-                <option value="otro">Otro</option>
+                <option value="" data-i18n="contacto.form.tipoOptions.0.label">Selecciona...</option>
+                <option value="integral" data-i18n="contacto.form.tipoOptions.1.label">Reforma integral</option>
+                <option value="cocina" data-i18n="contacto.form.tipoOptions.2.label">Reforma de cocina</option>
+                <option value="bano" data-i18n="contacto.form.tipoOptions.3.label">Reforma de baño</option>
+                <option value="comunidad" data-i18n="contacto.form.tipoOptions.4.label">Reforma de comunidad</option>
+                <option value="empresa" data-i18n="contacto.form.tipoOptions.5.label">Reforma de local / oficina</option>
+                <option value="otro" data-i18n="contacto.form.tipoOptions.6.label">Otro</option>
               </select>
               <span class="form-error" id="tipo-error" role="alert" hidden></span>
             </div>
           </div>
 
           <div class="form-field">
-            <label for="mensaje">Mensaje</label>
-            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos brevemente sobre tu proyecto (opcional)"></textarea>
+            <label for="mensaje"><span data-i18n="contacto.form.labels.mensaje">Mensaje</span></label>
+            <textarea id="mensaje" name="mensaje" rows="4" data-i18n-attr="placeholder:contacto.form.placeholders.mensaje" placeholder="Cuéntanos brevemente sobre tu proyecto (opcional)"></textarea>
           </div>
 
           <div class="form-field form-field--checkbox">
             <label class="checkbox-label">
               <input type="checkbox" id="privacidad" name="privacidad" required aria-required="true">
-              <span>Acepto la <a href="/politica-privacidad.html">política de privacidad</a> <span aria-hidden="true">*</span></span>
+              <span><span data-i18n="contacto.form.privacidadLabelPrefix">Acepto la</span> <a href="/politica-privacidad.html" data-i18n="contacto.form.privacidadLabelLink">política de privacidad</a> <span aria-hidden="true">*</span></span>
             </label>
             <span class="form-error" id="privacidad-error" role="alert" hidden></span>
           </div>
 
-          <button type="submit" class="ds-btn ds-btn--primary ds-btn--lg">Enviar solicitud</button>
+          <button type="submit" class="ds-btn ds-btn--primary ds-btn--lg" data-i18n="contacto.form.submitLabel">Enviar solicitud</button>
 
           <div class="form-success" role="status" aria-live="polite" hidden></div>
         </form>
@@ -425,23 +464,24 @@
 
   <footer id="site-footer" class="site-footer">
     <div class="container">
-      <p class="site-footer__copyright">© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+      <p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
     </div>
   </footer>
 
-  <a href="#hero" class="back-to-top" data-state="hidden" aria-label="Volver arriba">
+  <a href="#hero" class="back-to-top" data-state="hidden" data-i18n-attr="aria-label:floating.backToTop" aria-label="Volver arriba">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="24" height="24">
       <polyline points="18 15 12 9 6 15"/>
     </svg>
   </a>
 
-  <a href="#" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+  <a href="#" class="whatsapp-float" target="_blank" rel="noopener noreferrer" data-i18n-attr="aria-label:floating.whatsappLabel" aria-label="Contactar por WhatsApp">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="32" height="32">
       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
     </svg>
   </a>
 
-  <!-- JS al final del body, defer (orden: whatsapp, form, main) -->
+  <!-- JS al final del body, defer (orden: i18n primero expone window.AppI18n) -->
+  <script src="/js/i18n.js" defer></script>
   <script src="/js/whatsapp.js" defer></script>
   <script src="/js/form-handler.js" defer></script>
   <script src="/js/main.js" defer></script>

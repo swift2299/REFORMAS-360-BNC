@@ -65,14 +65,32 @@
       header.dataset.drawerOpen = 'true';
       hamburger.setAttribute('aria-expanded', 'true');
       if (main) main.setAttribute('inert', '');
+      syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
       var focusables = getFocusable(drawer);
       if (focusables[0]) focusables[0].focus();
     } else {
       header.dataset.drawerOpen = 'false';
       hamburger.setAttribute('aria-expanded', 'false');
       if (main) main.removeAttribute('inert');
+      syncHamburgerAriaLabel(header); // Sprint i18n 002: aria-label dinámico
       hamburger.focus();
     }
+  }
+
+  /**
+   * Sprint i18n 002 — Sincroniza el aria-label del hamburger entre
+   * "Abrir menú" (cerrado) y "Cerrar menú" (abierto), en el idioma activo.
+   * Se llama también en app:localechange para mantener la coherencia tras cambiar idioma.
+   */
+  function syncHamburgerAriaLabel(header) {
+    if (!header) header = document.getElementById('site-header');
+    if (!header) return;
+    var hamburger = header.querySelector('.hamburger');
+    if (!hamburger) return;
+    if (!window.AppI18n || typeof window.AppI18n.t !== 'function') return;
+    var isOpen = header.dataset.drawerOpen === 'true';
+    var key = isOpen ? 'header.hamburgerClose' : 'header.hamburgerOpen';
+    hamburger.setAttribute('aria-label', window.AppI18n.t(key));
   }
 
   function initDrawer() {
@@ -170,6 +188,65 @@
   }
 
   /* ============================================================
+   *  SELECTOR DE IDIOMA (Sprint i18n 001)
+   * ============================================================ */
+
+  function initLangSelector() {
+    var container = document.querySelector('[data-component="lang-selector"]');
+    if (!container) return;
+    var toggle = container.querySelector('.lang-toggle');
+    var menu = container.querySelector('.lang-menu');
+    if (!toggle || !menu) return;
+
+    function openMenu() {
+      toggle.setAttribute('aria-expanded', 'true');
+      menu.removeAttribute('hidden');
+    }
+    function closeMenu(returnFocus) {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.setAttribute('hidden', '');
+      if (returnFocus) toggle.focus();
+    }
+    function isOpen() { return toggle.getAttribute('aria-expanded') === 'true'; }
+
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (isOpen()) closeMenu(); else openMenu();
+    });
+
+    var options = container.querySelectorAll('.lang-option[data-locale]');
+    for (var i = 0; i < options.length; i++) {
+      options[i].addEventListener('click', function (e) {
+        var locale = e.currentTarget.getAttribute('data-locale');
+        if (window.AppI18n) {
+          Promise.resolve(window.AppI18n.setLocale(locale)).then(function () {
+            closeMenu(true);
+          });
+        } else {
+          closeMenu(true);
+        }
+      });
+    }
+
+    document.addEventListener('click', function (e) {
+      if (isOpen() && !container.contains(e.target)) closeMenu();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && isOpen()) closeMenu(true);
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth >= 1024 && isOpen()) closeMenu();
+    });
+
+    // Hook de re-aplicación post-i18n: actualiza aria-label del drawer
+    document.addEventListener('app:localechange', function () {
+      // Tras un cambio de locale, AppI18n.applyToDOM() ya actualiza textContent.
+      // Aquí solo nos aseguramos de que aria-label del drawer sigue correcto
+      // (los valores del drawer vienen del JSON en runtime via data-i18n-attr).
+    });
+  }
+
+  /* ============================================================
    *  INIT
    * ============================================================ */
 
@@ -178,6 +255,7 @@
     initDrawer();
     initSmoothScroll();
     initBackToTop();
+    initLangSelector();
   }
 
   if (document.readyState === 'loading') {

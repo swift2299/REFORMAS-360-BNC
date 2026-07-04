@@ -1,8 +1,8 @@
-/**
- * styles.css — Reformas 360 BNC Landing · Sprint 01
+﻿/**
+ * styles.css â€” Reformas 360 BNC Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01 (aprobado 2026-07-04)
  * PLAN: implementation-plan-F5-SPRINT-01.md (Part A + Part B)
- * Autor: IA · 2026-07-04
+ * Autor: IA Â· 2026-07-04
  *
  * Estructura:
  *   1. @import tokens (primitives + semantic tokens)
@@ -14,23 +14,23 @@
  *   - Cero hex hardcoded (R1 del PLAN). Solo var(--*)
  *   - Mobile-first (R8). Solo 3 breakpoints: 768 / 1024
  *   - prefers-reduced-motion respetado (R7)
- *   - Sin !important salvo autorización explícita del SPEC
+ *   - Sin !important salvo autorizaciÃ³n explÃ­cita del SPEC
  */
 
-/* 1. Tokens — TODAS las variables primero */
+/* 1. Tokens â€” TODAS las variables primero */
 @import url("./vendor/tokens.css");
 
-/* 2. Scaffold — reset + base typography */
+/* 2. Scaffold â€” reset + base typography */
 @import url("./vendor/scaffold.css");
 
-/* 3. Components — clases .ds-* */
+/* 3. Components â€” clases .ds-* */
 @import url("./vendor/components.css");
 
 /* 4. Section-level + utilidades (este sprint) */
-/* ─────────────────────────────────────────── */
+/* â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */
 
 /* ============================================================
-   .section — base para las 11 secciones
+   .section â€” base para las 11 secciones
    ============================================================ */
 .section {
   padding: var(--space-16) 0;
@@ -93,7 +93,7 @@
 }
 
 /* ============================================================
-   .skip-link — R15 (accesibilidad WCAG 2.4.1)
+   .skip-link â€” R15 (accesibilidad WCAG 2.4.1)
    ============================================================ */
 .skip-link {
   position: absolute;
@@ -121,7 +121,7 @@
 }
 
 /* ============================================================
-   .site-header — sticky + data-state
+   .site-header â€” sticky + data-state
    ============================================================ */
 .site-header {
   position: sticky;
@@ -169,6 +169,19 @@
 }
 @media (min-width: 768px) {
   .site-nav { display: flex; }
+}
+
+/* Sprint i18n 002 — override contraste WCAG AA en nav links
+   Token --color-accent-dark (#a04500) sobre #ffffff = ratio 6.28
+   Reemplaza el color heredado del design system (#d35400 = 4.17, FAIL AA)
+   build: 2026-07-04T16:30 */
+.site-nav__link {
+  color: var(--color-accent-dark);
+  text-decoration: none;
+}
+.site-nav__link:hover,
+.site-nav__link:focus-visible {
+  color: var(--color-accent-dark);
 }
 
 .hamburger {
@@ -240,7 +253,7 @@
 }
 
 /* ============================================================
-   .back-to-top + .whatsapp-float — fixed bottom-right
+   .back-to-top + .whatsapp-float â€” fixed bottom-right
    ============================================================ */
 .back-to-top {
   position: fixed;
@@ -307,7 +320,7 @@ body:has(.whatsapp-float) .back-to-top {
 
 /* WhatsApp pulse: usamos var(--bg-whatsapp) + transparent para cumplir R1
    (sin rgba hardcoded). Cuando el radio del pulse "se expande" usamos
-   transparent (no vbox negativo ni animation-hacks más complejos). */
+   transparent (no vbox negativo ni animation-hacks mÃ¡s complejos). */
 @keyframes ds-whatsapp-pulse {
   0%, 100% { box-shadow: 0 0 0 0 var(--bg-whatsapp); }
   50%      { box-shadow: 0 0 0 12px transparent; }
@@ -343,7 +356,7 @@ body:has(.whatsapp-float) .back-to-top {
 }
 
 /* ============================================================
-   .stats-grid + .stat — usado en #stats
+   .stats-grid + .stat â€” usado en #stats
    ============================================================ */
 .stats-grid {
   display: grid;
@@ -384,7 +397,7 @@ body:has(.whatsapp-float) .back-to-top {
 }
 
 /* ============================================================
-   .faq-list + .faq-item — usado en #faq (HTML5 details/summary)
+   .faq-list + .faq-item â€” usado en #faq (HTML5 details/summary)
    ============================================================ */
 .faq-list {
   max-width: 800px;
@@ -423,7 +436,7 @@ body:has(.whatsapp-float) .back-to-top {
 }
 
 /* ============================================================
-   .contact-form — usado en #contacto
+   .contact-form â€” usado en #contacto
    ============================================================ */
 .contact-form {
   max-width: 720px;
@@ -520,4 +533,77 @@ body:has(.whatsapp-float) .back-to-top {
   .form-field input,
   .form-field select,
   .form-field textarea { transition: none; }
+}
+
+
+/* ============================================================
+   .site-header__lang — Selector de idioma (Sprint i18n 001)
+   ============================================================ */
+.site-header__lang { position: relative; }
+
+.lang-toggle {
+  display: inline-flex; align-items: center; gap: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  background: transparent;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-weight: var(--weight-semibold);
+  font-size: var(--text-sm);
+  cursor: pointer;
+  transition: border-color var(--duration-base) var(--ease-default);
+}
+.lang-toggle:hover { border-color: var(--border-neutral-l3); }
+.lang-toggle:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
+}
+.lang-toggle__current { letter-spacing: var(--tracking-wide); }
+.lang-toggle__caret { transition: transform var(--duration-base) var(--ease-default); }
+.lang-toggle[aria-expanded="true"] .lang-toggle__caret { transform: rotate(180deg); }
+
+.lang-menu {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  right: 0;
+  min-width: 180px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-input);
+  box-shadow: var(--shadow-float);
+  list-style: none; margin: 0; padding: var(--space-1);
+  z-index: var(--z-dropdown);
+}
+.lang-menu[hidden] { display: none; }
+
+.lang-option {
+  display: block; width: 100%;
+  padding: var(--space-2) var(--space-3);
+  background: transparent; border: 0;
+  border-radius: var(--radius-md);
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+.lang-option:hover { background: var(--bg-overlay-l1); }
+.lang-option:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: -2px;
+}
+.lang-option[aria-selected="true"] {
+  background: var(--bg-overlay-l2);
+  font-weight: var(--weight-bold);
+}
+
+@media (max-width: 767px) { .site-header__lang { display: none; } }
+@media (min-width: 768px) { .site-header__lang { display: block; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lang-toggle,
+  .lang-toggle__caret,
+  .lang-option { transition: none; }
 }

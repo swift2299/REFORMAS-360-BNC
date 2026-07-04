@@ -1,0 +1,134 @@
+{
+  "_meta": {
+    "idioma": "es",
+    "version": "1.0",
+    "nota": "MOCK Sprint i18n — pendiente de traductor profesional en F7. Reemplazar antes de publicar."
+  },
+  "meta": {
+    "siteTitle": "Reformas 360 BNC",
+    "siteSubtitle": "Empresa de reformas integrales en Barcelona",
+    "metaDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. Expertos en Comunidades. Presupuesto gratis.",
+    "ogTitle": "Reformas Integrales en Barcelona | Reformas 360 BNC",
+    "ogDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
+    "twitterTitle": "Reformas Integrales en Barcelona | Reformas 360 BNC",
+    "twitterDescription": "Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita."
+  },
+  "header": {
+    "skipLink": "Saltar al contenido principal",
+    "logoName": "Reformas 360 BNC",
+    "logoAriaLabel": "Reformas 360 BNC — Inicio",
+    "nav": {
+      "segmentos": "Soluciones",
+      "servicios": "Servicios",
+      "portfolio": "Proyectos",
+      "proceso": "Proceso",
+      "faq": "FAQ",
+      "contacto": "Contacto"
+    },
+    "ctaLabel": "Presupuesto gratis",
+    "hamburgerOpen": "Abrir menú",
+    "hamburgerClose": "Cerrar menú",
+    "drawerLabel": "Menú de navegación",
+    "drawerEmpty": "Sprint 02: drawer poblado",
+    "langSelectorLabel": "Cambiar idioma",
+    "langOptionEs": "Castellano",
+    "langOptionCa": "Català",
+    "langOptionEn": "English"
+  },
+  "hero": {
+    "title": "Hero",
+    "empty": "Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9"
+  },
+  "segmentos": {
+    "title": "Soluciones para cada tipo de cliente",
+    "subtitle": "Sprint 03: 3 cards (Particulares / Comunidades destacado / Empresas)"
+  },
+  "servicios": {
+    "title": "Nuestros servicios"
+  },
+  "stats": {
+    "title": "Nuestra trayectoria",
+    "anos_experiencia": "años de experiencia",
+    "reformas_completadas": "reformas completadas",
+    "clientes_satisfechos": "clientes satisfechos",
+    "equipo_en_plantilla": "profesionales"
+  },
+  "proceso": {
+    "title": "Cómo trabajamos"
+  },
+  "portfolio": {
+    "title": "Proyectos realizados"
+  },
+  "testimonios": {
+    "title": "Lo que dicen nuestros clientes"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      { "question": "¿Cuánto cuesta una reforma integral en Barcelona?", "answer": "El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición." },
+      { "question": "¿Cuánto tiempo tarda una reforma integral?", "answer": "Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas, dependiendo de la complejidad." },
+      { "question": "¿Trabajáis con personal propio o subcontratáis?", "answer": "Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad)." },
+      { "question": "¿Ofrecéis garantía en los trabajos?", "answer": "Sí. Garantía por escrito de 2 años para reformas de baños y cocinas, y de 1 año para pintura y acabados." },
+      { "question": "¿Hacéis reformas en Comunidades de vecinos?", "answer": "Sí, somos especialistas en comunidades de vecinos: portales, fachadas, instalaciones de ascensores y zonas comunes." },
+      { "question": "¿Qué zonas de Barcelona cubrís?", "answer": "Toda Barcelona ciudad y área metropolitana: Eixample, Gràcia, Sarrià, Horta, Sant Martí, Sants." },
+      { "question": "¿Cómo es el proceso para pedir un presupuesto?", "answer": "1) Contacta por teléfono, WhatsApp o el formulario. 2) Visita gratuita. 3) Presupuesto cerrado en 48-72h." },
+      { "question": "¿Puedo ver ejemplos de reformas que hayáis hecho?", "answer": "Sí. En nuestra sección de proyectos verás trabajos por barrios de Barcelona." }
+    ]
+  },
+  "contacto": {
+    "title": "Solicita tu presupuesto gratis",
+    "subtitle": "Te contactamos en menos de 24h. Sin compromiso.",
+    "form": {
+      "help": "Los campos marcados con",
+      "helpSuffix": "son obligatorios.",
+      "labels": {
+        "nombre": "Nombre",
+        "telefono": "Teléfono",
+        "email": "Email",
+        "tipo": "Tipo de proyecto",
+        "mensaje": "Mensaje"
+      },
+      "placeholders": {
+        "mensaje": "Cuéntanos brevemente sobre tu proyecto (opcional)"
+      },
+      "errors": {
+        "required": "Este campo es obligatorio",
+        "email": "Introduce un email válido",
+        "telefono": "Introduce un teléfono válido (mín. 9 dígitos)"
+      },
+      "success": "Te contactaremos en 24h.",
+      "submitLabel": "Enviar solicitud",
+      "privacidadLabel": "Acepto la {link}política de privacidad{closeLink} {asterisk}",
+      "privacidadLabelPrefix": "Acepto la",
+      "privacidadLabelLink": "política de privacidad",
+      "tipoOptions": [
+        { "value": "", "label": "Selecciona..." },
+        { "value": "integral", "label": "Reforma integral" },
+        { "value": "cocina", "label": "Reforma de cocina" },
+        { "value": "bano", "label": "Reforma de baño" },
+        { "value": "comunidad", "label": "Reforma de comunidad" },
+        { "value": "empresa", "label": "Reforma de local / oficina" },
+        { "value": "otro", "label": "Otro" }
+      ]
+    },
+    "privacidadHref": "/politica-privacidad.html"
+  },
+  "footer": {
+    "copyright": "© 2026 Reformas 360 BNC. Todos los derechos reservados."
+  },
+  "floating": {
+    "backToTop": "Volver arriba",
+    "whatsappLabel": "Contactar por WhatsApp",
+    "whatsappDefaultMessage": "Hola, me gustaría pedir información sobre reformas en Barcelona. ¿Podéis ayudarme?"
+  },
+  "404": {
+    "title": "404",
+    "subtitle": "Página no encontrada. La URL que buscas no existe o ha sido movida.",
+    "back": "Volver al inicio",
+    "contact": "O contáctanos"
+  },
+  "tracking": {
+    "formSubmit": "form_submit (mock)",
+    "whatsappClick": "whatsapp_click"
+  }
+}

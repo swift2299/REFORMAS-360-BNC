@@ -23,6 +23,17 @@
 
   function $(sel, root) { return (root || document).querySelector(sel); }
 
+  // Sprint i18n 001: helper para traducir con fallback a strings estáticos.
+  // Si AppI18n está disponible (i18n.js cargado primero), traduce; si no,
+  // usa el string castellano como fallback para que el form siga funcional
+  // antes de que i18n termine de hidratarse.
+  function t(key, fallback) {
+    if (window.AppI18n && typeof window.AppI18n.t === 'function') {
+      try { return window.AppI18n.t(key); } catch (e) { /* ignore */ }
+    }
+    return fallback;
+  }
+
   function setFieldError(field, message) {
     var errorId = field.id + '-error';
     var errorEl = document.getElementById(errorId);
@@ -45,15 +56,15 @@
     var isRequired = field.hasAttribute('required');
 
     if (isRequired && !value) {
-      setFieldError(field, 'Este campo es obligatorio');
+      setFieldError(field, t('contacto.form.errors.required', 'Este campo es obligatorio'));
       return false;
     }
     if (field.type === 'email' && value && !EMAIL_RE.test(value)) {
-      setFieldError(field, 'Introduce un email valido');
+      setFieldError(field, t('contacto.form.errors.email', 'Introduce un email valido'));
       return false;
     }
     if (field.type === 'tel' && value && !TEL_RE.test(value)) {
-      setFieldError(field, 'Introduce un telefono valido (min. 9 digitos)');
+      setFieldError(field, t('contacto.form.errors.telefono', 'Introduce un telefono valido (min. 9 digitos)'));
       return false;
     }
     setFieldError(field, '');
@@ -139,7 +150,7 @@
       // Simular latencia 1.2s
       setTimeout(function () {
         trackSubmit(payload);
-        showSuccess(form, 'Te contactaremos en 24h.');
+        showSuccess(form, t('contacto.form.success', 'Te contactaremos en 24h.'));
         if (submitBtn) {
           submitBtn.disabled = false;
           submitBtn.classList.remove('ds-btn--loading');
