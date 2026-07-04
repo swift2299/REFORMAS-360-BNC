@@ -1,4 +1,7 @@
 {
+  "empresa": {
+    "tagline": "Renovate your home with no surprises — In-house team in Barcelona"
+  },
   "_meta": {
     "idioma": "en",
     "version": "1.0",
@@ -276,7 +279,45 @@
     "privacidadHref": "/privacy-policy.html"
   },
   "footer": {
-    "copyright": "© 2026 Reformas 360 BNC. All rights reserved."
+    "copyright": "© 2026 Reformas 360 BNC. All rights reserved.",
+    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "cols": {
+      "servicios": {
+        "title": "Services",
+        "items": {
+          "reforma-integral": "Full renovation",
+          "reforma-cocinas": "Kitchen renovation",
+          "reforma-banos": "Bathroom renovation",
+          "pintura-acabados": "Painting & finishes",
+          "comunidades": "HOA renovation",
+          "empresas": "Commercial renovation"
+        }
+      },
+      "empresa": {
+        "title": "Company",
+        "items": {
+          "proceso": "How we work",
+          "portfolio": "Projects",
+          "testimonios": "Testimonials",
+          "faq": "FAQ"
+        }
+      },
+      "contacto": {
+        "title": "Contact",
+        "telefono": "+34 93 123 45 67",
+        "email": "info@reformas360bcn.com",
+        "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
+        "horario": "Mon-Fri 9:00-18:00, Sat 10:00-14:00"
+      }
+    },
+    "social": {
+      "ariaLabel": "Social media"
+    },
+    "legal": {
+      "avisoLegal": "Legal notice",
+      "privacidad": "Privacy policy",
+      "cookies": "Cookies policy"
+    }
   },
   "floating": {
     "backToTop": "Back to top",

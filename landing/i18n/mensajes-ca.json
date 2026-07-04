@@ -1,4 +1,7 @@
 {
+  "empresa": {
+    "tagline": "Reforma la teva llar sense sorpreses — Equip propi a Barcelona"
+  },
   "_meta": {
     "idioma": "ca",
     "version": "1.0",
@@ -276,7 +279,45 @@
     "privacidadHref": "/politica-privacitat.html"
   },
   "footer": {
-    "copyright": "© 2026 Reformes 360 BNC. Tots els drets reservats."
+    "copyright": "© 2026 Reformes 360 BNC. Tots els drets reservats.",
+    "logoAriaLabel": "Reformes 360 BNC — Inici",
+    "cols": {
+      "servicios": {
+        "title": "Serveis",
+        "items": {
+          "reforma-integral": "Reforma integral",
+          "reforma-cocinas": "Reforma de cuines",
+          "reforma-banos": "Reforma de banys",
+          "pintura-acabados": "Pintura i acabats",
+          "comunidades": "Reforma de comunitats",
+          "empresas": "Reforma d'empreses"
+        }
+      },
+      "empresa": {
+        "title": "Empresa",
+        "items": {
+          "proceso": "Com treballem",
+          "portfolio": "Projectes",
+          "testimonios": "Testimonis",
+          "faq": "Preguntes freqüents"
+        }
+      },
+      "contacto": {
+        "title": "Contacte",
+        "telefono": "+34 93 123 45 67",
+        "email": "info@reformes360bcn.com",
+        "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
+        "horario": "Dl-Dv 9:00-18:00, Ds 10:00-14:00"
+      }
+    },
+    "social": {
+      "ariaLabel": "Xarxes socials"
+    },
+    "legal": {
+      "avisoLegal": "Avís legal",
+      "privacidad": "Política de privacitat",
+      "cookies": "Política de cookies"
+    }
   },
   "floating": {
     "backToTop": "Tornar a dalt",

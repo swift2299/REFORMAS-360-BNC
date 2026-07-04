@@ -269,41 +269,45 @@
     var faqItems = document.querySelectorAll('.faq-item');
     if (!faqItems.length) return;
 
-    function closeFaqItem(details) {
+    function syncFaqItem(details, isOpen) {
       var summary = details.querySelector('.faq-item__q');
       var panel = details.querySelector('.faq-item__a');
-      details.removeAttribute('open');
-      if (summary) summary.setAttribute('aria-expanded', 'false');
-      if (panel) panel.setAttribute('hidden', '');
+      if (summary) summary.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      if (panel) {
+        if (isOpen) panel.removeAttribute('hidden');
+        else panel.setAttribute('hidden', '');
+      }
     }
 
-    function openFaqItem(details) {
-      var summary = details.querySelector('.faq-item__q');
-      var panel = details.querySelector('.faq-item__a');
-      details.setAttribute('open', '');
-      if (summary) summary.setAttribute('aria-expanded', 'true');
-      if (panel) panel.removeAttribute('hidden');
-    }
+    // Estado inicial: sincronizar aria-expanded y hidden con [open] actual
+    faqItems.forEach(function (details) {
+      syncFaqItem(details, details.hasAttribute('open'));
+    });
 
+    // Click en summary: gestiona open/close manualmente + one-open
     faqItems.forEach(function (details) {
       var summary = details.querySelector('.faq-item__q');
       if (!summary) return;
 
       summary.addEventListener('click', function (e) {
         e.preventDefault();
-        var isOpen = details.hasAttribute('open');
+        // Toggle del estado actual
+        var willBeOpen = !details.hasAttribute('open');
 
-        if (!isOpen) {
-          // Cerrar todos los demás antes de abrir este
+        if (willBeOpen) {
+          // Cerrar todos los demás primero
           faqItems.forEach(function (other) {
             if (other !== details && other.hasAttribute('open')) {
-              closeFaqItem(other);
+              other.removeAttribute('open');
+              syncFaqItem(other, false);
             }
           });
-          openFaqItem(details);
-        } else {
-          closeFaqItem(details);
         }
+
+        // Aplicar el estado nuevo
+        if (willBeOpen) details.setAttribute('open', '');
+        else details.removeAttribute('open');
+        syncFaqItem(details, willBeOpen);
       });
     });
 

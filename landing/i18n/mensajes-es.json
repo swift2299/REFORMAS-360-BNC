@@ -1,4 +1,7 @@
 {
+  "empresa": {
+    "tagline": "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona"
+  },
   "_meta": {
     "idioma": "es",
     "version": "1.0",
@@ -276,7 +279,45 @@
     "privacidadHref": "/politica-privacidad.html"
   },
   "footer": {
-    "copyright": "© 2026 Reformas 360 BNC. Todos los derechos reservados."
+    "copyright": "© 2026 Reformas 360 BNC. Todos los derechos reservados.",
+    "logoAriaLabel": "Reformas 360 BNC — Inicio",
+    "cols": {
+      "servicios": {
+        "title": "Servicios",
+        "items": {
+          "reforma-integral": "Reforma integral",
+          "reforma-cocinas": "Reforma cocinas",
+          "reforma-banos": "Reforma baños",
+          "pintura-acabados": "Pintura y acabados",
+          "comunidades": "Reforma comunidades",
+          "empresas": "Reforma empresas"
+        }
+      },
+      "empresa": {
+        "title": "Empresa",
+        "items": {
+          "proceso": "Cómo trabajamos",
+          "portfolio": "Proyectos",
+          "testimonios": "Testimonios",
+          "faq": "Preguntas frecuentes"
+        }
+      },
+      "contacto": {
+        "title": "Contacto",
+        "telefono": "+34 93 123 45 67",
+        "email": "info@reformas360bcn.com",
+        "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
+        "horario": "L-V 9:00-18:00, S 10:00-14:00"
+      }
+    },
+    "social": {
+      "ariaLabel": "Redes sociales"
+    },
+    "legal": {
+      "avisoLegal": "Aviso legal",
+      "privacidad": "Política de privacidad",
+      "cookies": "Política de cookies"
+    }
   },
   "floating": {
     "backToTop": "Volver arriba",
