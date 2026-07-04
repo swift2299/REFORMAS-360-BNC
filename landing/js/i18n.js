@@ -29,6 +29,8 @@
   var DEFAULT_LOCALE = 'es';
   var STORAGE_KEY = 'reformas360bcn.locale';
   var BASE_PATH = './i18n/';
+  // Sprint 06: BCP-47 mapping para <html lang>
+  var HTML_LANG_MAP = { es: 'es-ES', ca: 'ca-ES', en: 'en' };
 
   // ============= Estado =============
   var currentLocale = DEFAULT_LOCALE;
@@ -150,7 +152,8 @@
       activeMessages._loaded = locale;
       currentLocale = locale;
       try { window.localStorage.setItem(STORAGE_KEY, locale); } catch (e) { /* ignore */ }
-      document.documentElement.lang = locale;
+      // Sprint 06: lang BCP-47 (es-ES, ca-ES, en)
+      document.documentElement.lang = HTML_LANG_MAP[locale] || locale;
       applyToDOM();
       // aria-selected en opciones del selector
       var options = document.querySelectorAll('.lang-option[data-locale]');
@@ -187,7 +190,8 @@
         activeMessages = m;
         activeMessages._loaded = initial;
         try { window.localStorage.setItem(STORAGE_KEY, initial); } catch (e) { /* ignore */ }
-        document.documentElement.lang = initial;
+        // Sprint 06: lang BCP-47
+        document.documentElement.lang = HTML_LANG_MAP[initial] || initial;
       })
     ]).then(function () { applyToDOM(); });
   }

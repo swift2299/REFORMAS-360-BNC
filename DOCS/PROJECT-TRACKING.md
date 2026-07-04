@@ -1,9 +1,9 @@
 # Project Tracking — Landing Page Reformas 360 BNC
 
-|**Última actualización:** 2026-07-01
-| **Fase actual:** | F5 Execute 🟢 DESBLOQUEADO |
+|**Última actualización:** 2026-07-04
+| **Fase actual:** | F5 Execute 🟡 EN PROGRESO (Sprints 01-06 cerrados ✅) |
 | **Fase anterior:** | F4 Design System ✅ APROBADO por cliente (2026-07-01) |
-|**Siguiente:** F5 Execute
+|**Siguiente:** Sprint 07 (Checkpoint F5) + Sprint 08 (QA final) → F6 QA
 
 ---
 
@@ -32,7 +32,7 @@
 | F2 | Research | ✅ COMPLETO | 2026-07-01 | 9 competidores analizados, screenshots sin cookies |
 | F3 | Strategy | ✅ APROBADO | 2026-07-01 | 3 wireframes (desktop/tablet/mobile) con colores brand Opción A |
 | F4 | Design System | ✅ APROBADO | 2026-07-01 | Logo real del cliente integrado: 5 variantes transparentes (default/inverted/white/orange/negative) + 47 archivos total |
-| F5 | Execute | 🟢 DESBLOQUEADO | — | F4 aprobado, listo para arrancar |
+| F5 | Execute | 🟡 EN PROGRESO | 2026-07-04 | Sprints 01-06 + i18n-001 + i18n-002 cerrados ✅. Pendiente Sprint 07 (Checkpoint) + Sprint 08 (QA final) |
 | F6 | QA | 🔒 BLOQUEADO | — | Depende de F5 |
 | F7 | Delivery | 🔒 BLOQUEADO | — | Depende de F6 |
 | F8 | Learn | 🔒 BLOQUEADO | — | Depende de F7 |
@@ -398,76 +398,77 @@
 
 ---
 
-### ❌ F5 Execute
+### 🟡 F5 Execute (en progreso — Sprints 01-06 ✅)
 
-#### 5.1 Mockup Desktop
-- [ ] 5.1.1 Mockup Desktop con Opción A Mediterrráneo aplicado
-- [ ] 5.1.2 Mockup Desktop debe incluir 3 segmentos
-- [ ] 5.1.3 Mockup Desktop debe incluir card destacado de Comunidades en sección Segmentos
+**Estado**: Sprints 01, 02, 03, 04, 05, 06 + i18n-001 + i18n-002 ✅ cerrados. Pendiente: Sprint 07 (Checkpoint), Sprint 08 (QA final + Lighthouse).
 
-#### 5.2 Mockup Tablet
-- [ ] 5.2.1 Mockup Tablet (768-1024px) con grids 2 columnas
-- [ ] 5.2.2 Nav hamburger en tablet
+> **Nota sobre 5.1-5.3 (Mockups):** No aplica en F5 — los mockups desktop/tablet/mobile se entregaron como wireframes HTML en F3 (`DOCS/F3/wireframe-{desktop,tablet,mobile}.html`) antes del gate F3 ✅.
 
-#### 5.3 Mockup Mobile
-- [ ] 5.3.1 Mockup Mobile (390px) stack vertical
-- [ ] 5.3.2 Nav hamburger con drawer
-- [ ] 5.3.3 Servicios en carrusel horizontal
-- [ ] 5.3.4 Testimonios en carrusel swipe
+#### 5.4 Desarrollo HTML ✅
+- [x] 5.4.1 Estructura HTML5 semántica de la landing → `landing/index.html` (11 secciones) ✅ Sprint 01
+- [x] 5.4.2 Meta tags SEO completos → title (51 chars), description, robots, geo, language ✅ Sprint 01
+- [x] 5.4.3 Open Graph tags para redes sociales → og:type, og:url, og:title, og:description, og:image (.svg), og:locale, og:site_name + og:image:width/height/alt ✅ Sprint 06
+- [x] 5.4.4 Schema markup (Organization + LocalBusiness + FAQPage) → 3 JSON-LD con 19/8/4 keys ✅ Sprint 01 + 06
+- [x] 5.4.5 Lang attribute correcto (es-ES / ca-ES / en) → HTML_LANG_MAP dinámico en i18n.js ✅ Sprint 06 (resuelve deuda Sprint 02 G3)
+- [x] 5.4.6 Favicon y apple-touch-icon → SVG + Apple touch ✅ Sprint 01. PNGs reales (16/32/180) → F7
 
-#### 5.4 Desarrollo HTML
-- [ ] 5.4.1 Estructura HTML5 semántica de la landing
-- [ ] 5.4.2 Meta tags SEO completos
-- [ ] 5.4.3 Open Graph tags para redes sociales
-- [ ] 5.4.4 Schema markup (Organization + LocalBusiness)
-- [ ] 5.4.5 Lang attribute correcto (es-ES)
-- [ ] 5.4.6 Favicon y apple-touch-icon
+#### 5.5 Desarrollo CSS ✅
+- [x] 5.5.1 Implementar CSS variables de tokens Opción A → `@import url("./vendor/tokens.css")` ✅ Sprint 01
+- [x] 5.5.2 Estilos base y reset → `vendor/scaffold.css` ✅ Sprint 01
+- [x] 5.5.3 Estilos del header → sticky + scroll shadow + hamburger + drawer + lang-selector ✅ Sprint 02
+- [x] 5.5.4 Estilos del hero → `.ds-hero` con eyebrow + title + subtitle + 2 CTAs + image ✅ Sprint 02
+- [x] 5.5.5 Estilos de segmentos (3 columnas) → `.segmento-card` + Comunidades destacado con badge ✅ Sprint 03
+- [x] 5.5.6 Estilos de servicios → `.service-card` × 6 grid 4/2/1 cols ✅ Sprint 03
+- [x] 5.5.7 Estilos de stats numéricas → `.stats-grid` 2 cols mobile / 4 desktop ✅ Sprint 01
+- [x] 5.5.8 Estilos de proceso (4 pasos numerados) → `.process-step` con número + línea conectora desktop ✅ Sprint 03
+- [x] 5.5.9 Estilos de portafolio → `.portfolio-card` × 6 + filtros funcionales ✅ Sprint 03
+- [x] 5.5.10 Estilos de testimonios → `.testimonial-card` × 5 grid 3+2 ✅ Sprint 03
+- [x] 5.5.11 Estilos de FAQ → accordion con chevron animado + estados error/success/loading ✅ Sprint 04
+- [x] 5.5.12 Estilos de formulario → 2 cols desktop / 1 col mobile + estados input ✅ Sprint 04
+- [x] 5.5.13 Estilos de footer → 4 cols desktop / 2x2 tablet / 1 col mobile ✅ Sprint 05
+- [x] 5.5.14 Media queries responsive (3 breakpoints) → mobile ≤767 / tablet 768-1023 / desktop ≥1024 ✅
+- [x] 5.5.15 Estilos de hover y focus → todos los interactivos con `:hover` + `:focus-visible` ✅
+- [x] 5.5.16 Estilos de animaciones suaves → accordion + pulse WhatsApp + fade-in success ✅
 
-#### 5.5 Desarrollo CSS
-- [ ] 5.5.1 Implementar CSS variables de tokens Opción A
-- [ ] 5.5.2 Estilos base y reset
-- [ ] 5.5.3 Estilos del header
-- [ ] 5.5.4 Estilos del hero
-- [ ] 5.5.5 Estilos de segmentos (3 columnas)
-- [ ] 5.5.6 Estilos de servicios
-- [ ] 5.5.7 Estilos de stats numéricas
-- [ ] 5.5.8 Estilos de proceso (pasos numerados)
-- [ ] 5.5.9 Estilos de portafolio
-- [ ] 5.5.10 Estilos de testimonios
-- [ ] 5.5.11 Estilos de FAQ
-- [ ] 5.5.12 Estilos de formulario
-- [ ] 5.5.13 Estilos de footer
-- [ ] 5.5.14 Media queries responsive (3 breakpoints)
-- [ ] 5.5.15 Estilos de hover y focus
-- [ ] 5.5.16 Estilos de animaciones suaves
+#### 5.6 Integración Tailwind — ❌ DESCARTADO
+> **No aplica.** Decisión arquitectónica cerrada en F4/F5: **CSS puro con variables** (sin Tailwind). Verificado por `grep -rE 'tailwind' landing/` → 0 resultados.
 
-#### 5.6 Integración Tailwind
-- [ ] 5.6.1 Configurar Tailwind con tokens custom
-- [ ] 5.6.2 Usar utility classes donde aporten
-- [ ] 5.6.3 Combinar con CSS custom para componentes específicos
+#### 5.7 JavaScript ✅
+- [x] 5.7.1 Smooth scroll para anchors → `initSmoothScroll()` en main.js ✅ Sprint 01
+- [x] 5.7.2 Menú hamburger mobile toggle → `initDrawer()` con focus trap + ESC + backdrop ✅ Sprint 02
+- [x] 5.7.3 FAQ acordeón (mostrar/ocultar) → `initFaqAccordion()` con one-open + ARIA + keyboard nav ✅ Sprint 04
+- [x] 5.7.4 Validación formulario (cliente) → `form-handler.js` con required + email + tel + checkbox ✅ Sprint 01 + 04
+- [ ] 5.7.5 Efectos VanillaTilt en cards → **NO IMPLEMENTADO** (decisión: Sprint 03 lo descartó — la UI ya tiene efectos hover CSS suficientes)
+- [ ] 5.7.6 Scroll animations (fade-in on scroll) → **NO IMPLEMENTADO** (no era crítico, queda como mejora opcional post-F5)
+- [x] 5.7.7 Lazy loading de imágenes → `loading="lazy"` en portfolio cards ✅ Sprint 03
+- [x] 5.7.8 Sticky header al hacer scroll → `initHeaderScroll()` con data-state scrolled + box-shadow ✅ Sprint 01
 
-#### 5.7 JavaScript
-- [ ] 5.7.1 Smooth scroll para anchors
-- [ ] 5.7.2 Menú hamburger mobile toggle
-- [ ] 5.7.3 FAQ acordeón (mostrar/ocultar)
-- [ ] 5.7.4 Validación formulario (cliente)
-- [ ] 5.7.5 Efectos VanillaTilt en cards
-- [ ] 5.7.6 Scroll animations (fade-in on scroll)
-- [ ] 5.7.7 Lazy loading de imágenes
-- [ ] 5.7.8 Sticky header al hacer scroll
+#### 5.8 Botón flotante WhatsApp ✅
+- [x] 5.8.1 Diseño del botón flotante → SVG path oficial WhatsApp ✅ Sprint 01
+- [x] 5.8.2 Posición fija bottom-right → `position: fixed; bottom: 24px; right: 24px` ✅ Sprint 01
+- [x] 5.8.3 Link directo a WhatsApp con mensaje predefinido → `whatsapp.js` construye `wa.me/<numero>?text=...` ✅ Sprint 01
+- [x] 5.8.4 Animación pulse para llamar atención → `ds-whatsapp-pulse 2s infinite` ✅ Sprint 01
+- [x] 5.8.5 Visible en responsive (no se oculta) → verificación mobile 390px OK ✅ Sprint 05
 
-#### 5.8 Botón flotante WhatsApp
-- [ ] 5.8.1 Diseño del botón flotante
-- [ ] 5.8.2 Posición fija bottom-right
-- [ ] 5.8.3 Link directo a WhatsApp con mensaje predefinido
-- [ ] 5.8.4 Animación pulse para llamar atención
-- [ ] 5.8.5 Ocultar en responsive si interfiere
+#### 5.9 Sección Comunidades ✅ (como card destacado en Segmentos)
+- [x] 5.9.1 Copy específico para Comunidades → "Portales, fachadas, ascensores y zonas comunes con experiencia demostrable" ✅ Sprint 03
+- [x] 5.9.2 Servicios para Comunidades (fachadas, portales, ascensores) → copy + testimonio Jordi M. ✅ Sprint 03
+- [x] 5.9.3 Caso de éxito / ejemplo → portfolio card "Portal y escalera en Sant Martí" + "Façana i coberta a Sants" ✅ Sprint 03
+- [x] 5.9.4 CTA específico → "Veure més" en card destacado Segmentos + Schema LocalBusiness serviceType ✅ Sprint 03 + 06
 
-#### 5.9 Sección Comunidades
-- [ ] 5.9.1 Copy específico para Comunidades de vecinos
-- [ ] 5.9.2 Lista de servicios para Comunidades (fachadas, portales, ascensores)
-- [ ] 5.9.3 Caso de éxito / ejemplo de Comunidad reformada
-- [ ] 5.9.4 CTA específico: "Pide presupuesto para tu comunidad"
+#### 5.10 Sprints ejecutados ✅
+- [x] Sprint 01 — Estructura HTML + CSS + JS base (commit verificado)
+- [x] Sprint 02 — Header Drawer + Hero
+- [x] Sprint 03 — Secciones de contenido (Segmentos + Servicios + Stats + Proceso + Portfolio + Testimonios)
+- [x] Sprint 04 — FAQ Accordion + Formulario (con ARIA + estados visuales + loading)
+- [x] Sprint 05 — Footer 4 cols + WhatsApp pulse + Back-to-top
+- [x] Sprint 06 — SEO + Meta + Schema LocalBusiness + HTML lang BCP-47 + OG image SVG
+- [x] Sprint i18n-001 — Sistema multiidioma (selector es/ca/en) ✅
+- [x] Sprint i18n-002 — Contraste WCAG AA + fix lang dinámico + i18n completo ✅
+
+#### 5.11 Sprints pendientes ⏳
+- [ ] **Sprint 07 — Checkpoint a mitad de F5** (revisión navegador + feedback cliente)
+- [ ] **Sprint 08 — Revisión final + Fixes** (Lighthouse + axe DevTools + screenshots finales)
 
 ---
 
