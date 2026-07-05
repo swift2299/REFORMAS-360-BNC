@@ -335,5 +335,10 @@
   "tracking": {
     "formSubmit": "form_submit (mock)",
     "whatsappClick": "whatsapp_click"
+  },
+  "legalLinks": {
+    "avisoLegal": "/legal/es/aviso-legal.html",
+    "privacidad": "/legal/es/politica-privacidad.html",
+    "cookies": "/legal/es/politica-cookies.html"
   }
 }
