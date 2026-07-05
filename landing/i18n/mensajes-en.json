@@ -34,6 +34,8 @@
     "drawerLabel": "Navigation menu",
     "drawerEmpty": "Sprint 02: drawer populated",
     "drawerMenuLabel": "Main menu",
+    "drawerCloseAriaLabel": "Close menu",
+    "drawerCloseLabel": "Menu",
     "langSelectorLabel": "Change language",
     "langOptionEs": "Castellano",
     "langOptionCa": "Català",

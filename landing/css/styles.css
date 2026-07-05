@@ -203,6 +203,15 @@
 
 .site-header__cta { margin-left: auto; }
 
+/* Sprint 08: CTA compacto en mobile (no desaparece, se reduce) */
+@media (max-width: 767px) {
+  .site-header__cta {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+    white-space: nowrap;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .site-header { transition: none; }
   .logo__name { transition: none; }
@@ -224,6 +233,32 @@
   z-index: var(--z-overlay);
   overflow-y: auto;
   padding: var(--space-16) var(--space-6) var(--space-6);
+}
+/* Sprint 08 v2: boton cerrar drawer (solo flecha, mas compacto) */
+.nav-drawer__close {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;             /* tap target minimo WCAG */
+  height: 44px;
+  padding: 0;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease-default);
+  z-index: 1;
+}
+.nav-drawer__close:hover {
+  background: var(--bg-overlay-l1);
+}
+.nav-drawer__close:focus-visible {
+  outline: 2px solid var(--border-focus);
+  outline-offset: 2px;
 }
 @media (min-width: 1024px) {
   .nav-drawer { display: none; }
@@ -287,15 +322,60 @@
   margin-top: var(--space-6);
   padding-top: var(--space-4);
   border-top: 1px solid var(--border-neutral-l1);
+  position: relative;  /* Sprint 08 v2: ancla para popover de idiomas */
 }
+/* Sprint 08 fix: toggle mas visible - parece boton desplegable */
 .drawer-lang .lang-toggle {
   width: 100%;
   justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-base-secondary);
+  border: 1px solid var(--border-neutral-l2);
+  border-radius: var(--radius-input);
+  font-size: var(--text-base);
+  cursor: pointer;
+  position: relative;  /* Sprint 08 v2: ancla para popover */
 }
+.drawer-lang .lang-toggle:hover {
+  background: var(--bg-overlay-l2);
+  border-color: var(--border-neutral-l3);
+}
+/* Sprint 08 v2: popover del selector de idioma (sobreposicion esquina sup der) */
 .drawer-lang .lang-menu {
-  right: auto;
-  left: 0;
+  position: absolute;       /* popover flotante */
+  top: 100%;                /* justo debajo del toggle */
+  right: 0;
+  left: auto;
+  z-index: var(--z-overlay);
+  min-width: 180px;
+  max-width: calc(100vw - var(--space-8));
+  margin-top: var(--space-2);
+  padding: var(--space-1);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-input);
+  box-shadow: var(--shadow-modal);
+  box-sizing: border-box;
+}
+/* Opciones del popover: ancho completo del menu */
+.drawer-lang .lang-option {
+  display: block;
   width: 100%;
+  padding: var(--space-3);
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-default);
+}
+.drawer-lang .lang-option:hover { background: var(--bg-overlay-l1); }
+.drawer-lang .lang-option[aria-selected="true"] {
+  background: var(--bg-overlay-l2);
+  font-weight: var(--weight-bold);
 }
 @media (min-width: 768px) {
   .drawer-lang { display: none; }
@@ -451,7 +531,7 @@ body:has(.whatsapp-float) .back-to-top {
   font-size: var(--text-sm);
   line-height: var(--leading-relaxed);
   margin: 0 0 var(--space-4);
-  opacity: 0.85;
+  color: var(--text-on-brand);  /* Sprint 08: WCAG AA — opacidad quitada (ratio 1.86 → 8.59) */
 }
 .site-footer__social {
   display: flex;

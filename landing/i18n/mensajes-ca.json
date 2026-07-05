@@ -34,6 +34,8 @@
     "drawerLabel": "Menú de navegació",
     "drawerEmpty": "Sprint 02: drawer poblat",
     "drawerMenuLabel": "Menú principal",
+    "drawerCloseAriaLabel": "Tancar menú",
+    "drawerCloseLabel": "Menú",
     "langSelectorLabel": "Canviar idioma",
     "langOptionEs": "Castellano",
     "langOptionCa": "Català",

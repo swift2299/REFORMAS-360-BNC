@@ -124,6 +124,14 @@
       });
     }
 
+    // Sprint 08: boton cerrar dentro del drawer
+    var drawerClose = header.querySelector('.nav-drawer__close');
+    if (drawerClose) {
+      drawerClose.addEventListener('click', function () {
+        setDrawerState(header, false);
+      });
+    }
+
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && header.dataset.drawerOpen === 'true') {
         setDrawerState(header, false);
