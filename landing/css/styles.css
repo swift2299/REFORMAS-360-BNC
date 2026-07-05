@@ -232,7 +232,10 @@
   transition: transform var(--duration-base) var(--ease-default);
   z-index: var(--z-overlay);
   overflow-y: auto;
-  padding: var(--space-16) var(--space-6) var(--space-6);
+  /* Sprint i18n 003: reducido el padding-top de space-16 (64px) a space-4 (16px).
+     Antes compensaba el chevron absoluto; ahora el chevron esta dentro de
+     .nav-drawer__top con su propio padding, no necesita aire extra. */
+  padding: var(--space-4) var(--space-6) var(--space-6);
 }
 /* Sprint 08 v2: boton cerrar drawer (solo flecha, mas compacto) */
 .nav-drawer__close {
@@ -318,38 +321,48 @@
   width: 100%;
   margin-top: var(--space-6);
 }
-.drawer-lang {
-  margin-top: var(--space-6);
-  padding-top: var(--space-4);
-  border-top: 1px solid var(--border-neutral-l1);
-  position: relative;  /* Sprint 08 v2: ancla para popover de idiomas */
-}
-/* Sprint 08 fix: toggle mas visible - parece boton desplegable */
-.drawer-lang .lang-toggle {
-  width: 100%;
+/* Sprint i18n 003: fila superior del drawer con chevron izq + selector der.
+   El selector (toggle + menu) hereda los estilos globales definidos en el
+   bloque .site-header__lang / .lang-toggle / .lang-menu (~linea 886+).
+   Aqui solo posicionamos la fila y anclamos el dropdown flotante. */
+.nav-drawer__top {
+  display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: var(--space-2);
   padding: var(--space-3) var(--space-4);
-  background: var(--bg-base-secondary);
-  border: 1px solid var(--border-neutral-l2);
-  border-radius: var(--radius-input);
-  font-size: var(--text-base);
-  cursor: pointer;
-  position: relative;  /* Sprint 08 v2: ancla para popover */
+  border-bottom: 1px solid var(--border-default);
 }
-.drawer-lang .lang-toggle:hover {
-  background: var(--bg-overlay-l2);
-  border-color: var(--border-neutral-l3);
+
+/* Dentro del top, el chevron debe ser flex item (no absolute).
+   Override de la regla global .nav-drawer__close { position: absolute } */
+.nav-drawer__top .nav-drawer__close {
+  position: static;
+  width: 44px;
+  height: 44px;
+  flex: none;
 }
-/* Sprint 08 v2: popover del selector de idioma (sobreposicion esquina sup der) */
-.drawer-lang .lang-menu {
-  position: absolute;       /* popover flotante */
-  top: 100%;                /* justo debajo del toggle */
+
+/* Anclaje del dropdown absoluto al toggle dentro del drawer.
+   Override: la regla global oculta .site-header__lang en <768px (display:none),
+   pero dentro del drawer debe ser visible. */
+.nav-drawer .site-header__lang {
+  position: relative;
+  display: inline-flex;
+}
+
+/* Dropdown del selector dentro del drawer: popover flotante sobrepuesto
+   al nav y al CTA. NO desplaza el resto del drawer al abrirse. */
+.nav-drawer .lang-menu {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  /* Anclar al borde DERECHO del toggle (no del contenedor padre) */
   right: 0;
   left: auto;
-  z-index: var(--z-overlay);
+  z-index: var(--z-dropdown);
   min-width: 180px;
   max-width: calc(100vw - var(--space-8));
-  margin-top: var(--space-2);
+  margin-top: 0;
   padding: var(--space-1);
   background: var(--bg-surface);
   border: 1px solid var(--border-default);
@@ -357,29 +370,7 @@
   box-shadow: var(--shadow-modal);
   box-sizing: border-box;
 }
-/* Opciones del popover: ancho completo del menu */
-.drawer-lang .lang-option {
-  display: block;
-  width: 100%;
-  padding: var(--space-3);
-  text-align: left;
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  color: var(--text-primary);
-  background: transparent;
-  border: 0;
-  border-radius: var(--radius-md);
-  cursor: pointer;
-  transition: background-color var(--duration-fast) var(--ease-default);
-}
-.drawer-lang .lang-option:hover { background: var(--bg-overlay-l1); }
-.drawer-lang .lang-option[aria-selected="true"] {
-  background: var(--bg-overlay-l2);
-  font-weight: var(--weight-bold);
-}
-@media (min-width: 768px) {
-  .drawer-lang { display: none; }
-}
+
 @media (prefers-reduced-motion: reduce) {
   .drawer-nav__link { transition: none; }
 }

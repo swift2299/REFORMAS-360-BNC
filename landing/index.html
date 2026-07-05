@@ -274,23 +274,14 @@
       </button>
 
       <div id="nav-drawer" class="nav-drawer" role="dialog" aria-modal="true" data-i18n-attr="aria-label:header.drawerMenuLabel" aria-label="Menú principal">
-        <!-- Sprint 08 v2: boton cerrar drawer (solo flecha, sin texto) -->
-        <button type="button" class="nav-drawer__close" data-i18n-attr="aria-label:header.drawerCloseAriaLabel" aria-label="Cerrar menú">
-          <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24">
-            <polyline points="15 18 9 12 15 6"/>
-          </svg>
-        </button>
-        <nav class="drawer-nav" aria-label="Navegación móvil">
-          <a href="#segmentos" class="drawer-nav__link" data-i18n="header.nav.segmentos">Soluciones</a>
-          <a href="#servicios"  class="drawer-nav__link" data-i18n="header.nav.servicios">Servicios</a>
-          <a href="#portfolio"  class="drawer-nav__link" data-i18n="header.nav.portfolio">Proyectos</a>
-          <a href="#proceso"    class="drawer-nav__link" data-i18n="header.nav.proceso">Proceso</a>
-          <a href="#faq"        class="drawer-nav__link" data-i18n="header.nav.faq">FAQ</a>
-          <a href="#contacto"   class="drawer-nav__link" data-i18n="header.nav.contacto">Contacto</a>
-        </nav>
-        <a href="#contacto" class="ds-btn ds-btn--primary ds-btn--lg drawer-cta" data-i18n="header.ctaLabel">Presupuesto gratis</a>
-        <div class="drawer-lang">
-          <div data-component="lang-selector">
+        <!-- Sprint i18n 003: fila superior con chevron (izq) + selector idioma (der) -->
+        <div class="nav-drawer__top">
+          <button type="button" class="nav-drawer__close" data-i18n-attr="aria-label:header.drawerCloseAriaLabel" aria-label="Cerrar menú">
+            <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <div class="site-header__lang" data-component="lang-selector">
             <button type="button"
                     class="lang-toggle"
                     aria-haspopup="listbox"
@@ -319,6 +310,15 @@
             </ul>
           </div>
         </div>
+        <nav class="drawer-nav" aria-label="Navegación móvil">
+          <a href="#segmentos" class="drawer-nav__link" data-i18n="header.nav.segmentos">Soluciones</a>
+          <a href="#servicios"  class="drawer-nav__link" data-i18n="header.nav.servicios">Servicios</a>
+          <a href="#portfolio"  class="drawer-nav__link" data-i18n="header.nav.portfolio">Proyectos</a>
+          <a href="#proceso"    class="drawer-nav__link" data-i18n="header.nav.proceso">Proceso</a>
+          <a href="#faq"        class="drawer-nav__link" data-i18n="header.nav.faq">FAQ</a>
+          <a href="#contacto"   class="drawer-nav__link" data-i18n="header.nav.contacto">Contacto</a>
+        </nav>
+        <a href="#contacto" class="ds-btn ds-btn--primary ds-btn--lg drawer-cta" data-i18n="header.ctaLabel">Presupuesto gratis</a>
       </div>
 
       <div class="nav-backdrop" aria-hidden="true"></div>
