@@ -202,8 +202,8 @@ EOF
 |-----|--------|-------|-------|
 | Autor | IA | 2026-07-05 | ✅ |
 | QA técnico | IA + Chrome DevTools MCP | 2026-07-05 | ✅ |
-| QA visual | PENDIENTE | — | Manuel |
-| Approver F5 | PENDIENTE | — | Manuel |
+| QA visual | Manuel | 2026-07-05 | ✅ |
+| Approver F5 | Manuel | 2026-07-05 | ✅ |
 
 ---
 

@@ -242,9 +242,9 @@ Ejecutar en la landing renderizada:
 
 | Rol | Nombre | Fecha | Firma |
 |-----|--------|-------|-------|
-| Autor | IA | 2026-07-05 | — |
-| Revisor | Manuel | PENDIENTE | |
-| Approver | Manuel | PENDIENTE | |
+| Autor | IA | 2026-07-05 | ✅ |
+| Revisor | Manuel | 2026-07-05 | ✅ |
+| Approver | Manuel | 2026-07-05 | ✅ |
 
 ---
 

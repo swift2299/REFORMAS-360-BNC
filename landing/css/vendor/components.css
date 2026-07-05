@@ -52,12 +52,14 @@
 .ds-btn--primary:hover {
   background-color: var(--bg-accent-hover);
   border-color: var(--bg-accent-hover);
+  color: var(--text-on-accent);
   box-shadow: var(--shadow-hover);
 }
 
 .ds-btn--primary:active {
   background-color: var(--bg-accent-active);
   border-color: var(--bg-accent-active);
+  color: var(--text-on-accent);
 }
 
 .ds-btn--primary:focus-visible {
@@ -74,12 +76,14 @@
 .ds-btn--secondary:hover {
   background-color: var(--bg-brand-hover);
   border-color: var(--bg-brand-hover);
+  color: var(--text-on-brand);
   box-shadow: var(--shadow-hover);
 }
 
 .ds-btn--secondary:active {
   background-color: var(--bg-brand-active);
   border-color: var(--bg-brand-active);
+  color: var(--text-on-brand);
 }
 
 /* Ghost (outline primary) */

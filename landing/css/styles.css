@@ -1,4 +1,4 @@
-﻿/**
+/**
  * styles.css â€” Reformas 360 BNC Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01 (aprobado 2026-07-04)
  * PLAN: implementation-plan-F5-SPRINT-01.md (Part A + Part B)
@@ -141,25 +141,45 @@
   width: 100%;
   max-width: var(--container-max);
   margin-inline: auto;
-  padding: var(--space-3) var(--container-padding);
+  padding: 0 calc(var(--space-4) - 2px);
+}
+@media (min-width: 1024px) {
+  .site-header__inner {
+    padding-inline: var(--container-padding);
+    padding-block: 0;
+  }
 }
 
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-1);
   text-decoration: none;
   color: var(--text-primary);
+  min-width: 0;
 }
-.logo__symbol { width: 32px; height: 32px; flex-shrink: 0; }
+.logo__symbol { width: calc(var(--space-24) - var(--space-1)); height: calc(var(--space-24) - var(--space-1)); flex-shrink: 0; }
+@media (min-width: 1024px) {
+  .logo__symbol { width: calc(var(--space-24) + var(--space-4) - var(--space-1)); height: calc(var(--space-24) + var(--space-4) - var(--space-1)); }
+}
 .logo__name {
   font-family: var(--font-heading);
   font-weight: var(--weight-bold);
-  font-size: var(--text-lg);
+  font-size: var(--text-sm);
+  line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
+  display: block;
+  max-width: 18ch;
 }
-@media (max-width: 767px) {
-  .logo__name { display: none; }
+.logo:hover .logo__name,
+.logo:focus-visible .logo__name {
+  color: var(--color-accent-dark);
+  text-shadow:
+    0 0 14px rgba(var(--color-accent-rgb), 0.35),
+    0 1px 0 rgba(var(--color-primary-rgb), 0.10);
+  filter:
+    drop-shadow(0 10px 15px rgba(var(--color-primary-rgb), 0.10))
+    drop-shadow(0 4px 6px rgba(var(--color-primary-rgb), 0.05));
 }
 
 .site-nav {
@@ -168,7 +188,24 @@
   gap: var(--space-6);
 }
 @media (min-width: 768px) {
+  .logo__name {
+    font-size: var(--text-lg);
+    max-width: none;
+  }
   .site-nav { display: flex; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .site-header__inner {
+    padding-inline: var(--space-4);
+    gap: var(--space-3);
+  }
+  .site-nav { gap: var(--space-4); }
+  .site-nav__link { font-size: var(--text-sm); }
+  .site-header__cta {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-sm);
+  }
+  .logo__name { font-size: var(--text-base); }
 }
 
 /* Sprint i18n 002 — override contraste WCAG AA en nav links
@@ -176,12 +213,39 @@
    Reemplaza el color heredado del design system (#d35400 = 4.17, FAIL AA)
    build: 2026-07-04T16:30 */
 .site-nav__link {
+  position: relative;
   color: var(--color-accent-dark);
   text-decoration: none;
+  padding-bottom: 4px;
+  transition:
+    color var(--duration-fast) var(--ease-default),
+    text-shadow var(--duration-fast) var(--ease-default),
+    filter var(--duration-fast) var(--ease-default);
+}
+.site-nav__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--bg-accent);
+  transition: width var(--duration-fast) var(--ease-out);
 }
 .site-nav__link:hover,
 .site-nav__link:focus-visible {
   color: var(--color-accent-dark);
+  text-shadow:
+    0 0 14px rgba(var(--color-accent-rgb), 0.35),
+    0 1px 0 rgba(var(--color-primary-rgb), 0.10);
+  filter:
+    drop-shadow(0 10px 15px rgba(var(--color-primary-rgb), 0.10))
+    drop-shadow(0 4px 6px rgba(var(--color-primary-rgb), 0.05));
+}
+.site-nav__link:hover::after,
+.site-nav__link:focus-visible::after {
+  width: 100%;
+  background-color: var(--bg-accent-hover);
 }
 
 .hamburger {
@@ -201,20 +265,34 @@
   outline-offset: 2px;
 }
 
-.site-header__cta { margin-left: auto; }
-
-/* Sprint 08: CTA compacto en mobile (no desaparece, se reduce) */
-@media (max-width: 767px) {
+.site-header__cta {
+  padding: var(--space-2) var(--space-3);
+  font-size: var(--text-sm);
+  white-space: nowrap;
+  transition: background-color var(--duration-fast) var(--ease-default),
+              border-color var(--duration-fast) var(--ease-default),
+              box-shadow var(--duration-fast) var(--ease-default);
+}
+.site-header__cta:hover {
+  background-color: var(--bg-accent-hover);
+  border-color: var(--bg-accent-hover);
+  box-shadow: var(--shadow-hover);
+}
+@media (min-width: 1024px) {
   .site-header__cta {
-    padding: var(--space-2) var(--space-3);
-    font-size: var(--text-sm);
-    white-space: nowrap;
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-base);
   }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-header__cta { transition: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .site-header { transition: none; }
   .logo__name { transition: none; }
+  .site-nav__link { transition: none; }
+  .site-nav__link::after { transition: none; }
 }
 
 /* ============================================================
@@ -320,6 +398,17 @@
 .drawer-cta {
   width: 100%;
   margin-top: var(--space-6);
+  transition: background-color var(--duration-fast) var(--ease-default),
+              border-color var(--duration-fast) var(--ease-default),
+              box-shadow var(--duration-fast) var(--ease-default);
+}
+.drawer-cta:hover {
+  background-color: var(--bg-accent-hover);
+  border-color: var(--bg-accent-hover);
+  box-shadow: var(--shadow-hover);
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawer-cta { transition: none; }
 }
 /* Sprint i18n 003: fila superior del drawer con chevron izq + selector der.
    El selector (toggle + menu) hereda los estilos globales definidos en el
@@ -469,6 +558,15 @@ body:has(.whatsapp-float) .back-to-top {
 @media (prefers-reduced-motion: reduce) {
   .whatsapp-float {
     animation: none;
+  }
+}
+
+@media (max-width: 767px) {
+  #site-header[data-drawer-open="true"] ~ .whatsapp-float {
+    display: none;
+  }
+  #site-header[data-drawer-open="true"] ~ .back-to-top {
+    display: none;
   }
 }
 
