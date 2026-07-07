@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -12,20 +12,20 @@
   <meta name="language" content="es-ES">
 
   <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bcn.com/">
+  <link rel="canonical" href="https://reformas360bnc.com/">
 
   <!-- Multiidioma SEO (Sprint i18n 001) -->
-  <link rel="alternate" hreflang="es" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="ca" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="en" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="x-default" href="https://reformas360bcn.com/">
+  <link rel="alternate" hreflang="es" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="en" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bcn.com/">
+  <meta property="og:url" content="https://reformas360bnc.com/">
   <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.">
-  <meta property="og:image" content="https://reformas360bcn.com/graphic/og-image.svg">
+  <meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Reformas 360 BNC — Empresa de reformas integrales en Barcelona">
@@ -36,7 +36,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
-  <meta name="twitter:image" content="https://reformas360bcn.com/graphic/og-image.svg">
+  <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.svg">
 
   <!-- Favicon + Apple touch -->
   <link rel="icon" type="image/svg+xml" href="/graphic/favicon.svg">
@@ -63,8 +63,8 @@
     "@type": "Organization",
     "inLanguage": "es",
     "name": "Reformas 360 BNC",
-    "url": "https://reformas360bcn.com",
-    "logo": "https://reformas360bcn.com/graphic/logo/logo-symbol.svg",
+    "url": "https://reformas360bnc.com",
+    "logo": "https://reformas360bnc.com/graphic/logo/logo-symbol.svg",
     "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
     "contactPoint": {
       "@type": "ContactPoint",
@@ -81,13 +81,13 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": "https://reformas360bcn.com/#business",
+    "@id": "https://reformas360bnc.com/#business",
     "inLanguage": "es",
     "name": "Reformas 360 BNC",
-    "image": "https://reformas360bcn.com/graphic/og-image.svg",
-    "url": "https://reformas360bcn.com",
+    "image": "https://reformas360bnc.com/graphic/og-image.svg",
+    "url": "https://reformas360bnc.com",
     "telephone": "+34-93-123-45-67",
-    "email": "info@reformas360bcn.com",
+    "email": "info@reformas360bnc.com",
     "priceRange": "€€",
     "currenciesAccepted": "EUR",
     "paymentAccepted": "Cash, Credit Card, Bank Transfer",
@@ -329,8 +329,18 @@
     <!-- 11 secciones (R14: cada una con aria-labelledby) -->
 
     <section id="hero" class="section section--hero ds-hero" aria-labelledby="hero-h">
+      <!-- Orbes flotantes decorativos (R8: apagados en reduced-motion via CSS) -->
+      <span class="hero-orb hero-orb--1" aria-hidden="true"></span>
+      <span class="hero-orb hero-orb--2" aria-hidden="true"></span>
+
       <div class="ds-hero__inner">
         <div class="ds-hero__content">
+          <!-- Kicker numérico: "347 reformas entregadas" como headline visual -->
+          <p class="ds-hero__kicker">
+            <span class="ds-hero__kicker-number">347</span>
+            <span class="ds-hero__kicker-label">reformas entregadas en Barcelona</span>
+          </p>
+
           <p class="ds-hero__eyebrow">
             <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="2" aria-hidden="true" width="14" height="14">
@@ -338,21 +348,67 @@
             </svg>
             <span data-i18n="hero.eyebrow">Equipo propio en Barcelona desde 2014</span>
           </p>
-          <h1 id="hero-h" class="ds-hero__title" data-i18n="hero.title">Reforma tu hogar sin sorpresas</h1>
+
+          <h1 id="hero-h" class="ds-hero__title" data-i18n="hero.title">
+            Reforma tu hogar <span class="ds-hero__title-accent">sin sorpresas</span>
+          </h1>
+          <span class="ds-hero__rule" aria-hidden="true"></span>
+
           <p class="ds-hero__subtitle" data-i18n="hero.subtitle">
             Más de 12 años y 347 reformas en Barcelona. Presupuesto cerrado, garantía escrita y equipo propio.
           </p>
+
+          <!-- Micro-badges de confianza: convierten promesas en checks visibles -->
+          <ul class="ds-hero__badges" role="list">
+            <li class="ds-hero__badge">
+              <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Presupuesto cerrado</span>
+            </li>
+            <li class="ds-hero__badge">
+              <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Garantía escrita</span>
+            </li>
+            <li class="ds-hero__badge">
+              <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Equipo propio</span>
+            </li>
+            <li class="ds-hero__badge">
+              <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Sin intermediarios</span>
+            </li>
+          </ul>
+
           <div class="ds-hero__actions">
             <a href="#contacto" class="ds-btn ds-btn--primary ds-btn--lg" data-i18n="hero.ctaPrimary">Pedir presupuesto gratis</a>
-            <a href="#portfolio" class="ds-btn ds-btn--ghost ds-btn--lg" data-i18n="hero.ctaSecondary">Ver proyectos realizados</a>
+            <a href="#portfolio" class="ds-hero__link" data-i18n="hero.ctaSecondary">
+              Ver proyectos realizados
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
           </div>
         </div>
         <div class="ds-hero__image" data-i18n-attr="aria-label:hero.imageAlt" aria-label="Imagen de proyecto de reforma">
-          <div class="ds-hero__image-placeholder">
-            <span>Imagen 16/9 · pendiente de foto real del cliente</span>
-          </div>
+          <span class="ds-hero__image-frame" aria-hidden="true"></span>
+          <img src="/graphic/hero/hero-main.png" alt="Salón-cocina reformado en el Eixample de Barcelona con vigas vistas y balcones a la calle" class="ds-hero__img" width="1600" height="900" loading="eager" decoding="async">
         </div>
       </div>
+
+      <!-- Indicador de scroll -->
+      <a href="#segmentos" class="ds-hero__scroll-cue" aria-label="Bajar a la siguiente sección">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="20" height="20">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </a>
     </section>
 
     <section id="segmentos" class="section" aria-labelledby="segmentos-h">
@@ -552,7 +608,7 @@
           <li class="portfolio-card" data-categories="reforma-integral reforma-cocinas reforma-banos particulares">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/portfolio/proyecto-1-despues.png" alt="Reforma integral en el Eixample — salón-cocina abierto con suelo espiga y baño visto" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-integral">Reforma integral</span>
               </div>
               <div class="portfolio-card__body">
@@ -568,7 +624,7 @@
           <li class="portfolio-card" data-categories="reforma-cocinas particulares">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/portfolio/proyecto-2-cocina.png" alt="Cocina abierta con isla grande en piso del Eixample — molduras originales y suelo de madera" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-cocinas">Reforma cocinas</span>
               </div>
               <div class="portfolio-card__body">
@@ -584,7 +640,7 @@
           <li class="portfolio-card" data-categories="comunidades">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/portfolio/proyecto-3-comunidad.png" alt="Portal de finca reformado con mosaico hidráulico y nueva iluminación LED" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.comunidades">Comunidades</span>
               </div>
               <div class="portfolio-card__body">
@@ -600,7 +656,7 @@
           <li class="portfolio-card" data-categories="reforma-banos particulares">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/IMAGENES REFORMAS 360/baño.png" alt="Reforma de baño en Sarrià con ducha de obra, sanitarios suspendidos y mueble a medida" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.reforma-banos">Reforma baños</span>
               </div>
               <div class="portfolio-card__body">
@@ -616,7 +672,7 @@
           <li class="portfolio-card" data-categories="empresas">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/portfolio/proyecto-5-oficina.png" alt="Oficina creativa reformada en el Eixample — sala abierta con ladrillo visto" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.empresas">Empresas</span>
               </div>
               <div class="portfolio-card__body">
@@ -632,7 +688,7 @@
           <li class="portfolio-card" data-categories="comunidades">
             <article class="portfolio-card__inner">
               <div class="portfolio-card__image">
-                <img src="graphic/placeholders/project-placeholder.svg" alt="" aria-hidden="true" class="portfolio-card__img" loading="lazy" width="400" height="300">
+                <img src="/graphic/IMAGENES REFORMAS 360/FACHADA SANTS.png" alt="Fachada rehabilitada en Sants con balcones restaurados y portal moderno" class="portfolio-card__img" loading="lazy" width="800" height="600" decoding="async">
                 <span class="portfolio-card__type" data-i18n="portfolio.types.comunidades">Comunidades</span>
               </div>
               <div class="portfolio-card__body">
@@ -942,7 +998,8 @@
         <!-- Columna 1: Brand -->
         <div class="site-footer__col site-footer__col--brand">
           <a href="/" class="site-footer__logo" data-i18n-attr="aria-label:footer.logoAriaLabel" aria-label="Reformas 360 BNC — Inicio">
-            <img src="/graphic/logo/logo-symbol--inverted.svg" alt="" aria-hidden="true" width="200" height="200">
+            <img src="/graphic/logo/logo-symbol--inverted.svg" alt="" aria-hidden="true" width="80" height="80" class="site-footer__logo-img">
+            <span class="site-footer__logo-name" data-i18n="header.logoName">Reformas 360 BNC</span>
           </a>
           <p class="site-footer__tagline" data-i18n="empresa.tagline">Reforma tu hogar sin sorpresas — Equipo propio en Barcelona</p>
           <ul class="site-footer__social" role="list" data-i18n-attr="aria-label:footer.social.ariaLabel" aria-label="Redes sociales">
@@ -991,7 +1048,7 @@
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                 <polyline points="22,6 12,13 2,6"/>
               </svg>
-              <a href="mailto:info@reformas360bcn.com" data-i18n="footer.cols.contacto.email">info@reformas360bcn.com</a>
+              <a href="mailto:info@reformas360bnc.com" data-i18n="footer.cols.contacto.email">info@reformas360bnc.com</a>
             </li>
             <li class="site-footer__contact-item">
               <svg class="site-footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">

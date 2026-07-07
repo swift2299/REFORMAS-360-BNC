@@ -1,4 +1,4 @@
-# implementation-plan · F5 SPRINT LEGAL-001 — Páginas legales (aviso legal, privacidad, cookies)
+﻿# implementation-plan · F5 SPRINT LEGAL-001 — Páginas legales (aviso legal, privacidad, cookies)
 
 > **Plan de ejecución atómico** del SPEC-F5-SPRINT-LEGAL-001.
 > Estructura patrón Panel Administrador: reglas duras → fases atómicas → rollback → testing → traceability.
@@ -273,7 +273,7 @@ Añadir 9 entradas `<url>` después de la última existente:
 
 ```xml
 <url>
-  <loc>https://reformas360bcn.com/legal/es/aviso-legal.html</loc>
+  <loc>https://reformas360bnc.com/legal/es/aviso-legal.html</loc>
   <lastmod>2026-07-05</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.3</priority>

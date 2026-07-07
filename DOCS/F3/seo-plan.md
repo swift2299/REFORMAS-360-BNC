@@ -1,4 +1,4 @@
-# SEO On-Page Plan — Landing Reformas 360 BNC
+﻿# SEO On-Page Plan — Landing Reformas 360 BNC
 
 **Proyecto:** Landing Page Reformas 360 BNC
 **Cliente:** Reformas 360 BNC
@@ -204,7 +204,7 @@ Reforma tu hogar sin sorpresas — Equipo propio en Barcelona
 ### URL principal
 
 ```
-https://reformas360bcn.com/
+https://reformas360bnc.com/
 ```
 
 **Análisis:** raíz limpia, sin slug (es landing única).
@@ -263,8 +263,8 @@ https://reformas360bcn.com/
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Reformas 360 BNC",
-  "url": "https://reformas360bcn.com",
-  "logo": "https://reformas360bcn.com/assets/logo.png",
+  "url": "https://reformas360bnc.com",
+  "logo": "https://reformas360bnc.com/assets/logo.png",
   "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
   "address": {
     "@type": "PostalAddress",
@@ -293,10 +293,10 @@ https://reformas360bcn.com/
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://reformas360bcn.com/#business",
+  "@id": "https://reformas360bnc.com/#business",
   "name": "Reformas 360 BNC",
-  "image": "https://reformas360bcn.com/assets/hero.jpg",
-  "url": "https://reformas360bcn.com",
+  "image": "https://reformas360bnc.com/assets/hero.jpg",
+  "url": "https://reformas360bnc.com",
   "telephone": "+34-93X-XX-XX-XX",
   "priceRange": "€€",
   "address": {
@@ -351,7 +351,7 @@ https://reformas360bcn.com/
   "@type": "Service",
   "serviceType": "Reforma integral de viviendas",
   "provider": {
-    "@id": "https://reformas360bcn.com/#business"
+    "@id": "https://reformas360bnc.com/#business"
   },
   "areaServed": {
     "@type": "City",
@@ -397,7 +397,7 @@ https://reformas360bcn.com/
   },
   "reviewBody": "[Quote del cliente]",
   "itemReviewed": {
-    "@id": "https://reformas360bcn.com/#business"
+    "@id": "https://reformas360bnc.com/#business"
   }
 }
 ```
@@ -443,14 +443,14 @@ https://reformas360bcn.com/
   <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
   <meta name="description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. Expertos en Comunidades. Presupuesto gratis.">
 
-  <link rel="canonical" href="https://reformas360bcn.com/">
+  <link rel="canonical" href="https://reformas360bnc.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bcn.com/">
+  <meta property="og:url" content="https://reformas360bnc.com/">
   <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.">
-  <meta property="og:image" content="https://reformas360bcn.com/assets/og-image.jpg">
+  <meta property="og:image" content="https://reformas360bnc.com/assets/og-image.jpg">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Reformas 360 BNC">
 
@@ -458,7 +458,7 @@ https://reformas360bcn.com/
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
-  <meta name="twitter:image" content="https://reformas360bcn.com/assets/og-image.jpg">
+  <meta name="twitter:image" content="https://reformas360bnc.com/assets/og-image.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -523,7 +523,7 @@ https://reformas360bcn.com/
   ```
   User-agent: *
   Allow: /
-  Sitemap: https://reformas360bcn.com/sitemap.xml
+  Sitemap: https://reformas360bnc.com/sitemap.xml
   ```
 - [ ] Sin contenido duplicado (no www vs no-www)
 - [ ] HTTPS activo (certificado SSL)
@@ -548,7 +548,7 @@ https://reformas360bcn.com/
 | Decisión | Bloquea | Quién decide |
 |---|---|---|
 | ¿URL `/comunidades` o solo sección? | F5 sección Comunidades | Cliente |
-| Dominio final (ej: reformas360bcn.com) | Deploy F7 | Cliente |
+| Dominio final (ej: reformas360bnc.com) | Deploy F7 | Cliente |
 | Datos reales empresa (dirección, horario, teléfono) | Schema LocalBusiness + Footer | Cliente |
 | Teléfono y email de contacto | Header + Footer + Schema | Cliente |
 | URLs redes sociales | Schema Organization sameAs | Cliente |

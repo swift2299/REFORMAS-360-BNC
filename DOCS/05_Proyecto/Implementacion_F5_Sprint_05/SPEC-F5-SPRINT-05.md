@@ -1,4 +1,4 @@
-# SPEC · F5 SPRINT 05 — Footer + Floating elements
+﻿# SPEC · F5 SPRINT 05 — Footer + Floating elements
 
 > **Sprint desbloqueado tras Sprint 04 (FAQ + Form cerrados ✅). Implementa el footer completo con 4 columnas + redes sociales + legal, refina el WhatsApp flotante con animación pulse, y verifica el back-to-top.**
 
@@ -146,7 +146,7 @@ Sprint 01 puso como skeleton el footer + WhatsApp float + back-to-top. Sprint 04
           </li>
           <li>
             <svg class="icon-mail" ...></svg>
-            <a href="mailto:info@reformas360bcn.com" data-i18n-attr="href:footer.contacto.emailHref">info@reformas360bcn.com</a>
+            <a href="mailto:info@reformas360bnc.com" data-i18n-attr="href:footer.contacto.emailHref">info@reformas360bnc.com</a>
           </li>
           <li>
             <svg class="icon-location" ...></svg>
@@ -335,8 +335,8 @@ Añadir a `mensajes-es.json`, `mensajes-ca.json`, `mensajes-en.json`:
         "title": "Contacto",
         "telefono": "+34 93 123 45 67",
         "telefonoHref": "tel:+34931234567",
-        "email": "info@reformas360bcn.com",
-        "emailHref": "mailto:info@reformas360bcn.com",
+        "email": "info@reformas360bnc.com",
+        "emailHref": "mailto:info@reformas360bnc.com",
         "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
         "horario": "L-V 9:00-18:00, S 10:00-14:00"
       }

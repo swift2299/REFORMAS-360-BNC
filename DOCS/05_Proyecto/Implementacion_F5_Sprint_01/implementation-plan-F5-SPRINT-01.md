@@ -1020,14 +1020,14 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
   <meta name="language" content="es-ES">
 
   <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bcn.com/">
+  <link rel="canonical" href="https://reformas360bnc.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bcn.com/">
+  <meta property="og:url" content="https://reformas360bnc.com/">
   <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita.">
-  <meta property="og:image" content="https://reformas360bcn.com/graphic/og-image.png">
+  <meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.png">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Reformas 360 BNC">
 
@@ -1035,7 +1035,7 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantÃ­a escrita.">
-  <meta name="twitter:image" content="https://reformas360bcn.com/graphic/og-image.png">
+  <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.png">
 
   <!-- Favicon + Apple touch -->
   <link rel="icon" type="image/svg+xml" href="/graphic/favicon.svg">
@@ -1091,8 +1091,8 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Reformas 360 BNC",
-  "url": "https://reformas360bcn.com",
-  "logo": "https://reformas360bcn.com/graphic/logo/logo-symbol.svg",
+  "url": "https://reformas360bnc.com",
+  "logo": "https://reformas360bnc.com/graphic/logo/logo-symbol.svg",
   "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita.",
   "contactPoint": {
     "@type": "ContactPoint",
@@ -1114,10 +1114,10 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://reformas360bcn.com/#business",
+  "@id": "https://reformas360bnc.com/#business",
   "name": "Reformas 360 BNC",
-  "image": "https://reformas360bcn.com/graphic/og-image.png",
-  "url": "https://reformas360bcn.com",
+  "image": "https://reformas360bnc.com/graphic/og-image.png",
+  "url": "https://reformas360bnc.com",
   "telephone": "+34-93-123-45-67",
   "priceRange": "â‚¬â‚¬",
   "address": {
@@ -2010,7 +2010,7 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://reformas360bcn.com/sitemap.xml
+Sitemap: https://reformas360bnc.com/sitemap.xml
 ```
 
 ### T-08.3 â€” Crear `landing/sitemap.xml`
@@ -2019,7 +2019,7 @@ Sitemap: https://reformas360bcn.com/sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://reformas360bcn.com/</loc>
+    <loc>https://reformas360bnc.com/</loc>
     <lastmod>2026-07-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>

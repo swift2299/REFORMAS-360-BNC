@@ -1,4 +1,4 @@
-# Project Tracking — Landing Page Reformas 360 BNC
+﻿# Project Tracking — Landing Page Reformas 360 BNC
 
 |**Última actualización:** 2026-07-04
 | **Fase actual:** | F5 Execute 🟡 EN PROGRESO (Sprints 01-06 cerrados ✅) |
@@ -348,7 +348,7 @@
 - [x] 3.X.2.3 Dirección: Carrer de Girona XX, Principal, 08010 Barcelona (mock) ✅
 - [x] 3.X.2.4 Teléfono: +34 93X XX XX XX (mock — solicitar al cliente) ✅
 - [x] 3.X.2.5 WhatsApp: +34 600 000 000 (mock — solicitar al cliente) ✅
-- [x] 3.X.2.6 Email: info@reformas360bcn.com (mock) ✅
+- [x] 3.X.2.6 Email: info@reformas360bnc.com (mock) ✅
 - [x] 3.X.2.7 Horario: L-V 9:00-18:00, S 10:00-14:00 (mock — solicitar al cliente) ✅
 - [x] 3.X.2.8 Coordenadas GPS: lat 41.3891, lon 2.1749 (mock — solicitar al cliente) ✅
 

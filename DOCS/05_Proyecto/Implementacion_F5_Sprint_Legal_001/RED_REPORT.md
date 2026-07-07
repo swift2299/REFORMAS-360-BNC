@@ -1,4 +1,4 @@
-# RED_REPORT · F5 SPRINT LEGAL-001
+﻿# RED_REPORT · F5 SPRINT LEGAL-001
 
 > **Captura de estado RED (baseline) antes de GREEN.**
 > Lista qué debe cumplirse para considerar el sprint completado.
@@ -92,7 +92,7 @@
 
 - [ ] NIF "B-XXXXXXXX" usado tal cual + `<!-- PENDIENTE -->`
 - [ ] Dirección "Carrer de Girona 75, Principal, 08010 Barcelona" usado tal cual
-- [ ] Email `info@reformas360bcn.com` usado tal cual
+- [ ] Email `info@reformas360bnc.com` usado tal cual
 - [ ] Teléfono `+34 93 123 45 67` usado tal cual
 - [ ] WhatsApp `+34 600 123 456` usado tal cual
 - [ ] Horario `L-V 9:00-18:00, S 10:00-14:00` usado tal cual

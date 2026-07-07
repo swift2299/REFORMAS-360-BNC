@@ -1,4 +1,4 @@
-{
+﻿{
   "schema_version": "1.0",
   "last_updated": "2026-07-01",
   "status": "MOCK — reemplazar con datos reales del cliente",
@@ -31,8 +31,8 @@
     "contacto": {
       "telefono_principal": "+34 93X XX XX XX",
       "telefono_whatsapp": "+34 600 000 000",
-      "email": "info@reformas360bcn.com",
-      "email_presupuestos": "presupuestos@reformas360bcn.com"
+      "email": "info@reformas360bnc.com",
+      "email_presupuestos": "presupuestos@reformas360bnc.com"
     },
     "redes_sociales": {
       "instagram": null,
@@ -315,7 +315,7 @@
       "direccion_completa": {"status": "pendiente", "valor_mock": "Carrer de Girona XX, Principal, 08010 Barcelona"},
       "telefono": {"status": "pendiente", "valor_mock": "+34 93X XX XX XX"},
       "whatsapp": {"status": "pendiente", "valor_mock": "+34 600 000 000"},
-      "email": {"status": "pendiente", "valor_mock": "info@reformas360bcn.com"},
+      "email": {"status": "pendiente", "valor_mock": "info@reformas360bnc.com"},
       "horario": {"status": "pendiente", "valor_mock": "L-V 9:00-18:00, S 10:00-14:00"}
     },
     "stats": {

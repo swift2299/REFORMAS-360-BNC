@@ -1,4 +1,4 @@
-# VERIFICATION REPORT — F5 SPRINT i18n (001)
+﻿# VERIFICATION REPORT — F5 SPRINT i18n (001)
 
 > **Verificación del Sprint i18n: infraestructura multiidioma + traducción completa es/ca/en para toda la landing Reformas 360 BNC.**
 
@@ -340,7 +340,7 @@ Auditorías pasadas: **55 / 56**. Única que falla:
 
 1. **`<select id="tipo-proyecto">` muestra `invalid="true"` desde la carga inicial**, sin que el usuario haya tocado el form. Es un **bug del Sprint 01** (el handler marca el campo como inválido en `init`, no en `change`/`blur`). Salido a la luz gracias a la auditoría.
 2. **Stats numéricas son MOCKS hardcoded** (`12 años`, `347 reformas`, `98%`, `18 profesionales`). Deberían venir de `client-data.json → stats` según `task-board-f5.md §3.3` y Sprint 03. No son fallo del Sprint i18n, pero **no son traducibles** sin refactor.
-3. **OG image referenciada pero no existe** (`https://reformas360bcn.com/graphic/og-image.png` → 404 en producción, no en local). Ya documentado en `landing/graphic/OG-IMAGE-TODO.md`. Sprint 6 SEO lo cubrirá.
+3. **OG image referenciada pero no existe** (`https://reformas360bnc.com/graphic/og-image.png` → 404 en producción, no en local). Ya documentado en `landing/graphic/OG-IMAGE-TODO.md`. Sprint 6 SEO lo cubrirá.
 
 ### 10.7 Resumen ejecutivo §10
 

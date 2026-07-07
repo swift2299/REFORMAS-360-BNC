@@ -1,4 +1,4 @@
-# SPEC · F5 SPRINT LEGAL-001 — Páginas de Aviso Legal, Política de Privacidad y Política de Cookies
+﻿# SPEC · F5 SPRINT LEGAL-001 — Páginas de Aviso Legal, Política de Privacidad y Política de Cookies
 
 > **Módulo transversal**: crea 9 páginas HTML estáticas (3 páginas × 3 idiomas) requeridas por cumplimiento legal (LSSI-CE, RGPD, LSSI-CE Art. 22 sobre cookies) y enlazadas desde el footer de la landing.
 
@@ -454,11 +454,11 @@ Cada una de las 9 páginas debe tener:
 ```html
 <title>Aviso legal | Reformas 360 BNC</title>  <!-- varía por idioma -->
 <meta name="description" content="...">
-<link rel="canonical" href="https://reformas360bcn.com/legal/es/aviso-legal.html">
-<link rel="alternate" hreflang="es" href="https://reformas360bcn.com/legal/es/aviso-legal.html">
-<link rel="alternate" hreflang="ca" href="https://reformas360bcn.com/legal/ca/avis-legal.html">
-<link rel="alternate" hreflang="en" href="https://reformas360bcn.com/legal/en/legal-notice.html">
-<link rel="alternate" hreflang="x-default" href="https://reformas360bcn.com/legal/es/aviso-legal.html">
+<link rel="canonical" href="https://reformas360bnc.com/legal/es/aviso-legal.html">
+<link rel="alternate" hreflang="es" href="https://reformas360bnc.com/legal/es/aviso-legal.html">
+<link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/legal/ca/avis-legal.html">
+<link rel="alternate" hreflang="en" href="https://reformas360bnc.com/legal/en/legal-notice.html">
+<link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/legal/es/aviso-legal.html">
 ```
 
 #### 2.3.8 `sitemap.xml`
@@ -488,7 +488,7 @@ Sin cambios necesarios — todas las URLs son `Allow: /` por defecto. No hace fa
 
 - **Dato NIF mock "B-XXXXXXXX"** → mantener el placeholder + `<!-- PENDIENTE: NIF real del cliente -->`. No inventar.
 - **Dirección mock "Carrer de Girona 75"** → usar tal cual está en `client-data.json` con `<!-- PENDIENTE -->`.
-- **Email mock `info@reformas360bcn.com`** → usar tal cual.
+- **Email mock `info@reformas360bnc.com`** → usar tal cual.
 - **Teléfonos mock** → usar tal cual.
 - **Stats (12 años, 347 reformas…)** → referenciar el dato de `client-data.json` para quienes quieran verificar.
 

@@ -287,10 +287,10 @@ Lista exhaustiva de **claves i18n** que el sistema debe soportar tras Sprint 01.
 - Schema JSON-LD: aÃ±adir `"inLanguage": "es"` (default). Para SEO mÃ¡ximo, se podrÃ­an aÃ±adir 3 schemas distintos pero esto es out of scope (un Ãºnico schema con `inLanguage` es suficiente para Sprint i18n).
 - `<link rel="alternate">` en `<head>`:
   ```html
-  <link rel="alternate" hreflang="es" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="ca" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="en" href="https://reformas360bcn.com/">
-  <link rel="alternate" hreflang="x-default" href="https://reformas360bcn.com/">
+  <link rel="alternate" hreflang="es" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="en" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/">
   ```
 
 #### 2.3.3 External inputs
@@ -412,7 +412,7 @@ errorEl.textContent = window.AppI18n.t('contacto.form.errors.required');
 | Cambio | Comportamiento |
 |---|---|
 | `<html lang>` | Cambia dinÃ¡micamente al locale activo |
-| `<link rel="canonical">` | Se queda fijo en `https://reformas360bcn.com/` (misma URL para todos los idiomas; SEO sin prefijos es vÃ¡lido y mÃ¡s simple) |
+| `<link rel="canonical">` | Se queda fijo en `https://reformas360bnc.com/` (misma URL para todos los idiomas; SEO sin prefijos es vÃ¡lido y mÃ¡s simple) |
 | `<link rel="alternate" hreflang>` | 4 links estÃ¡ticos en `<head>` apuntando a la misma URL con `hreflang` distinto. NO necesitan cambiar en runtime |
 | Meta `description` | Cambia en runtime si tiene traducciÃ³n o se queda fija (decisiÃ³n Sprint) |
 | Schema JSON-LD `inLanguage` | `"es"` por defecto; en runtime se cambia al locale activo |

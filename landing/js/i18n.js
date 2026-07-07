@@ -27,7 +27,7 @@
   // ============= Config =============
   var SUPPORTED_LOCALES = ['es', 'ca', 'en'];
   var DEFAULT_LOCALE = 'es';
-  var STORAGE_KEY = 'reformas360bcn.locale';
+  var STORAGE_KEY = 'reformas360bnc.locale';
   var BASE_PATH = './i18n/';
   // Sprint 06: BCP-47 mapping para <html lang>
   var HTML_LANG_MAP = { es: 'es-ES', ca: 'ca-ES', en: 'en' };

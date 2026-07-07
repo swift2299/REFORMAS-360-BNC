@@ -1,4 +1,4 @@
-# IMPLEMENTATION PLAN · F5 SPRINT i18n (001)
+﻿# IMPLEMENTATION PLAN · F5 SPRINT i18n (001)
 
 > **Plan de implementación: infraestructura i18n runtime + traducción completa es/ca/en para toda la landing Reformas 360 BNC.**
 >
@@ -468,10 +468,10 @@ Añadir **después** del `<link rel="canonical">`:
 
 ```html
 <!-- Multiidioma SEO (Sprint i18n 001) -->
-<link rel="alternate" hreflang="es" href="https://reformas360bcn.com/">
-<link rel="alternate" hreflang="ca" href="https://reformas360bcn.com/">
-<link rel="alternate" hreflang="en" href="https://reformas360bcn.com/">
-<link rel="alternate" hreflang="x-default" href="https://reformas360bcn.com/">
+<link rel="alternate" hreflang="es" href="https://reformas360bnc.com/">
+<link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/">
+<link rel="alternate" hreflang="en" href="https://reformas360bnc.com/">
+<link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/">
 ```
 
 En cada uno de los 3 bloques `<script type="application/ld+json">`, añadir `"inLanguage": "es"` (Sprint 01 los dejó sin este campo). `i18n.js` lo actualiza a `"ca"` o `"en"` en runtime.

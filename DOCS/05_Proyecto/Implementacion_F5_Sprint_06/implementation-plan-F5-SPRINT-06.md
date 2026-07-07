@@ -1,4 +1,4 @@
-# Implementation Plan · F5 SPRINT 06 — SEO + Meta + Datos estructurados
+﻿# Implementation Plan · F5 SPRINT 06 — SEO + Meta + Datos estructurados
 
 > **Plan de implementación aprobado tras SPEC-F5-SPRINT-06 v1.0.**
 
@@ -44,7 +44,7 @@ document.documentElement.lang = LANG_MAP[locale] || locale;
 **Archivo:** `landing/index.html` (líneas 77-130)
 
 **Añadir:**
-- `email`: "info@reformas360bcn.com"
+- `email`: "info@reformas360bnc.com"
 - `knowsLanguage`: ["es-ES", "ca-ES", "en"]
 - `currenciesAccepted`: "EUR"
 - `paymentAccepted`: "Cash, Credit Card, Bank Transfer"

@@ -88,7 +88,7 @@ Actualmente existen dos riesgos concretos que este spec previene:
 |---|---|---|---|
 | `empresa.contacto.telefono_principal` | `null` | `"+34 93 123 45 67"` (placeholder formato Barcelona) | Reemplazar por dato real |
 | `empresa.contacto.telefono_whatsapp` | `null` | `"+34 600 123 456"` | Reemplazar por dato real |
-| `empresa.contacto.email` | `"info@reformas360bcn.com"` | Mantener | Mantener o reemplazar |
+| `empresa.contacto.email` | `"info@reformas360bnc.com"` | Mantener | Mantener o reemplazar |
 | `empresa.direccion.calle.numero` | `"XX"` | `"75"` (placeholder plausible) | Reemplazar por dato real |
 | `empresa.geolocalizacion.lat/lng` | Coordinates Barcelona (`41.3891`, `2.1749`) | Mantener | Mantener |
 | `empresa.redes_sociales.*` | Todos `null` | Dejar `null` â†’ Sprint 5 (footer) ocultarÃ¡ secciÃ³n redes | Activar cuando se facilite |
@@ -244,7 +244,7 @@ El esqueleto incluye:
   <meta name="geo.placename" content="Barcelona">
 
   <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bcn.com/">
+  <link rel="canonical" href="https://reformas360bnc.com/">
 
   <!-- OG / Twitter Card -->
   <meta property="og:type" content="website">
@@ -495,8 +495,8 @@ Cada criterio se marca como PASS/FAIL durante la fase VERIFY. Los IDs siguen el 
 | AC-12 | WhatsApp float: clic abre `https://wa.me/<numero>?text=<mensaje>` pre-rellenado (mensaje > 5 caracteres) | Click â†’ DevTools Network |
 | AC-13 | Meta tags completos en `<head>`: title (51 chars), description (155 chars), og:title, og:description, og:image, og:url, og:type, twitter:card, theme-color, canonical | View source |
 | AC-14 | Schema JSON-LD: 3 bloques Organization + LocalBusiness + FAQPage presentes | View source + schema.org validator |
-| AC-15 | `robots.txt`: `User-agent: *` + `Allow: /` + `Sitemap: https://reformas360bcn.com/sitemap.xml` | `curl /robots.txt` |
-| AC-16 | `sitemap.xml`: 1 `<url>` con `<loc>https://reformas360bcn.com/</loc>` + `<lastmod>` ISO 8601 + `<priority>1.0</priority>` | `curl /sitemap.xml` |
+| AC-15 | `robots.txt`: `User-agent: *` + `Allow: /` + `Sitemap: https://reformas360bnc.com/sitemap.xml` | `curl /robots.txt` |
+| AC-16 | `sitemap.xml`: 1 `<url>` con `<loc>https://reformas360bnc.com/</loc>` + `<lastmod>` ISO 8601 + `<priority>1.0</priority>` | `curl /sitemap.xml` |
 | AC-17 | `404.html`: contiene mismo header + footer del index + `<a href="/">Volver al inicio</a>` prominent | Abrir `404.html` |
 | AC-18 | Mobile 390px: sin scroll horizontal en ningÃºn viewport | DevTools 390px |
 | AC-19 | Tablet 768px: header colapsado a hamburger, grids a 2 cols donde aplique | DevTools 768px |

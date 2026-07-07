@@ -1,4 +1,4 @@
-# Plantilla de Tareas — Landing Page Reformas 360 BNC
+﻿# Plantilla de Tareas — Landing Page Reformas 360 BNC
 
 > **Propósito**: Lista exhaustiva de todas las tareas y sub-tareas del proyecto, organizada por fase. Esta es una **plantilla sin rellenar** — úsala como checklist para tracking o como base para planificación de nuevos proyectos similares.
 >
@@ -476,7 +476,7 @@
 
 ### 7.1 Hosting y deployment
 - [ ] **7.1.1** Decidir hosting (Netlify / Vercel / hosting cliente)
-- [ ] **7.1.2** Configurar DNS y dominio (reformas360bcn.com)
+- [ ] **7.1.2** Configurar DNS y dominio (reformas360bnc.com)
 - [ ] **7.1.3** Configurar SSL/HTTPS
 - [ ] **7.1.4** Configurar redirects (www → no-www o viceversa)
 - [ ] **7.1.5** Setup CI/CD (GitHub Actions / GitLab CI / manual)

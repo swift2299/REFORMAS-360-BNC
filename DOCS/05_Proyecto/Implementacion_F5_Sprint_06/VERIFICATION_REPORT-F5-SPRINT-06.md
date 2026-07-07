@@ -1,4 +1,4 @@
-# VERIFICATION REPORT · F5 Sprint 06 — SEO + Meta
+﻿# VERIFICATION REPORT · F5 Sprint 06 — SEO + Meta
 
 > **Verificación final Sprint 06 contra SPEC + DoD. Evidencia con Chrome DevTools MCP.**
 
@@ -29,7 +29,7 @@
 ### T-06.1 — Meta tags enriquecidos
 
 **Evidencia Chrome DevTools MCP:**
-- ✅ `og:image` → `https://reformas360bcn.com/graphic/og-image.svg`
+- ✅ `og:image` → `https://reformas360bnc.com/graphic/og-image.svg`
 - ✅ `og:image:width` → 1200
 - ✅ `og:image:height` → 630
 - ✅ `og:image:alt` → "Reformas 360 BNC — Empresa de reformas integrales en Barcelona"
@@ -38,7 +38,7 @@
 ### T-06.2 — Schema LocalBusiness enriquecido
 
 **Evidencia:** Schema pasó de **14 keys → 19 keys**:
-- ✅ `email`: info@reformas360bcn.com
+- ✅ `email`: info@reformas360bnc.com
 - ✅ `currenciesAccepted`: EUR
 - ✅ `paymentAccepted`: "Cash, Credit Card, Bank Transfer"
 - ✅ `knowsLanguage`: ["es-ES", "ca-ES", "en"]
@@ -47,7 +47,7 @@
 
 ### T-06.3 — Canonical URL
 
-✅ Ya existía `https://reformas360bcn.com/`. Sin cambios.
+✅ Ya existía `https://reformas360bnc.com/`. Sin cambios.
 
 ### T-06.4 — Favicons
 
@@ -134,7 +134,7 @@ HTML lang dinamico:
 - SEO: Google indexa por idioma segun <html lang>
 
 Schema LocalBusiness enriquecido (14 -> 19 keys):
-- email: info@reformas360bcn.com
+- email: info@reformas360bnc.com
 - currenciesAccepted: EUR
 - paymentAccepted: "Cash, Credit Card, Bank Transfer"
 - knowsLanguage: ["es-ES", "ca-ES", "en"]

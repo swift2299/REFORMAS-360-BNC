@@ -57,7 +57,7 @@
 | AC-13 | Meta tags completos en `<head>` | âœ… PASS | Title 51 chars âœ…, description 150 chars âœ…, og:* (7 metas) âœ…, twitter:card âœ…, canonical âœ…, theme-color âœ… |
 | AC-14 | Schema JSON-LD: 3 bloques | âœ… PASS | Organization + LocalBusiness + FAQPage presentes en `<head>` antes de `</head>` |
 | AC-15 | `robots.txt`: `User-agent: *` + `Allow: /` + Sitemap | âœ… PASS | `landing/robots.txt` presente, 4 lÃ­neas, formato correcto |
-| AC-16 | `sitemap.xml`: 1 URL con `<loc>` + `<lastmod>` + `<priority>` | âœ… PASS | Validado como XML; contiene 1 URL con `https://reformas360bcn.com/` |
+| AC-16 | `sitemap.xml`: 1 URL con `<loc>` + `<lastmod>` + `<priority>` | âœ… PASS | Validado como XML; contiene 1 URL con `https://reformas360bnc.com/` |
 | AC-17 | `404.html`: mismo header/footer + link a `/` | âœ… PASS | Copiado del `index.html` con header/footer idÃ©nticos + `<h1>404</h1>` + 2 botones |
 | AC-18 | Mobile 390px sin scroll horizontal | ðŸŸ¡ PENDIENTE MANUAL | DevTools 390px; sin overflow en `body` (verificar CSS no crea width > viewport) |
 | AC-19 | Tablet 768px: header colapsado, grids a 2 cols | ðŸŸ¡ PENDIENTE MANUAL | DevTools 768px; revisar `.stats-grid` (repeat 2 â†’ repeat 4 cols) y `.form-row` (1 col â†’ 2 cols) |

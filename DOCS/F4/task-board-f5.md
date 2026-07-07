@@ -1,4 +1,4 @@
-# Task Board — F5 Execute
+﻿# Task Board — F5 Execute
 ## Reformas 360 BNC Landing Page
 
 **Estado**: 🟢 DESBLOQUEADO
@@ -107,7 +107,7 @@ El cliente aprobó las siguientes convenciones para uso del logo en toda la land
 
 - [ ] **6.1** Meta tags en `<head>`: title (50-60 chars), description (150-160 chars), og:title, og:description, og:image, og:url, og:type, twitter:card, theme-color
 - [ ] **6.2** Structured data: LocalBusiness JSON-LD con nombre, dirección, teléfono, horarios, geo, servicios, área de servicio. Inyectado en `<script type="application/ld+json">`
-- [ ] **6.3** Canonical URL: `<link rel="canonical" href="https://reformas360bcn.com/">`
+- [ ] **6.3** Canonical URL: `<link rel="canonical" href="https://reformas360bnc.com/">`
 - [ ] **6.4** Favicons: 16x16, 32x32 desde `logo-symbol.svg`, Apple touch icon 180x180 desde el mismo SVG
 - [ ] **6.5** Open Graph image 1200x630 (placeholder con logo `--inverted` sobre `--bg-brand` + tagline). Archivo PNG final en F7 cuando haya fotos reales
 
@@ -127,7 +127,7 @@ El cliente aprobó las siguientes convenciones para uso del logo en toda la land
 - [ ] **8.4** Validar ARIA en FAQ accordion (axe "ARIA" rules), navegación (axe "Navigation" rules), form (axe "Forms" rules). Cero issues
 - [ ] **8.5** Verificar focus visible en todos los interactivos: Tab por toda la página — ¿se ve el outline azul brand en cada elemento focuseable?
 - [ ] **8.6** Test de `prefers-reduced-motion`: en DevTools → Rendering → Emulate CSS media feature `prefers-reduced-motion: reduce` → ¿se desactivan las animaciones de hover, pulse de WhatsApp, VanillaTilt?
-- [ ] **8.7** Lighthouse score ≥ 90 en Performance, Accessibility, Best Practices, SEO. Ejecutar con DevTools → Lighthouse o CLI: `npx lighthouse https://reformas360bcn.com --view`. Repetir si score < 90
+- [ ] **8.7** Lighthouse score ≥ 90 en Performance, Accessibility, Best Practices, SEO. Ejecutar con DevTools → Lighthouse o CLI: `npx lighthouse https://reformas360bnc.com --view`. Repetir si score < 90
 
 ---
 

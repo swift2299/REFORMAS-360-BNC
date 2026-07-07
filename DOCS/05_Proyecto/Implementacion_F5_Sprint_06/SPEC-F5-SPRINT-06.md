@@ -1,4 +1,4 @@
-# SPEC · F5 SPRINT 06 — SEO + Meta + Datos estructurados
+﻿# SPEC · F5 SPRINT 06 — SEO + Meta + Datos estructurados
 
 > **Sprint desbloqueado tras Sprint 05 (Footer + Floating cerrados ✅). Cierra el SEO técnico de la landing: HTML lang dinámico, Schema LocalBusiness enriquecido, y preparación de OG image.**
 
@@ -25,7 +25,7 @@ Inspección con Chrome DevTools MCP (2026-07-04 23:35) revela el estado actual d
 - `<title>` 51 chars con keyword al inicio
 - Meta description, robots, geo, language
 - 19 meta tags (description, viewport, theme-color, OG × 7, Twitter × 4, robots, geo × 2, language)
-- Canonical URL (`https://reformas360bcn.com/`)
+- Canonical URL (`https://reformas360bnc.com/`)
 - 4 hreflang alternate (es, ca, en, x-default) — Sprint i18n 001
 - 3 JSON-LD scripts: Organization (8 keys) + LocalBusiness (14 keys) + FAQPage (4 keys)
 - Favicon SVG + Apple touch icon
@@ -116,10 +116,10 @@ document.documentElement.lang = LANG_MAP[locale] || locale;
 ```json
 {
   "@type": "LocalBusiness",
-  "@id": "https://reformas360bcn.com/#business",
+  "@id": "https://reformas360bnc.com/#business",
   "name": "Reformas 360 BNC",
-  "image": "https://reformas360bcn.com/graphic/og-image.png",
-  "url": "https://reformas360bcn.com",
+  "image": "https://reformas360bnc.com/graphic/og-image.png",
+  "url": "https://reformas360bnc.com",
   "telephone": "+34-93-123-45-67",
   "priceRange": "€€",
   "address": {...},
@@ -137,7 +137,7 @@ document.documentElement.lang = LANG_MAP[locale] || locale;
 ```json
 {
   "@type": "LocalBusiness",
-  "email": "info@reformas360bcn.com",
+  "email": "info@reformas360bnc.com",
   "knowsLanguage": ["es-ES", "ca-ES", "en"],
   "priceRange": "€€",
   "currenciesAccepted": "EUR",
@@ -187,7 +187,7 @@ document.documentElement.lang = LANG_MAP[locale] || locale;
 
 **Actualización del meta tag:**
 ```html
-<meta property="og:image" content="https://reformas360bcn.com/graphic/og-image.svg">
+<meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.svg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Reformas 360 BNC — Empresa de reformas integrales en Barcelona">
@@ -210,7 +210,7 @@ document.documentElement.lang = LANG_MAP[locale] || locale;
 | T-03 | `<html lang>` cambia a en | Cambiar locale a `en` | `<html lang="en">` |
 | T-04 | Schema LocalBusiness `areaServed` | Inspeccionar JSON-LD | 5 ciudades presentes |
 | T-05 | Schema LocalBusiness `geo` | Inspeccionar JSON-LD | lat 41.3891, lon 2.1749 |
-| T-06 | Schema LocalBusiness `email` | Inspeccionar JSON-LD | info@reformas360bcn.com |
+| T-06 | Schema LocalBusiness `email` | Inspeccionar JSON-LD | info@reformas360bnc.com |
 | T-07 | OG image meta | Inspeccionar head | og:image apunta a og-image.svg |
 | T-08 | OG image renderiza | Visitar /graphic/og-image.svg | SVG visible 1200×630 |
 | T-09 | Sin regresión meta | Comparar head antes/después | title + canonical + description intactos |

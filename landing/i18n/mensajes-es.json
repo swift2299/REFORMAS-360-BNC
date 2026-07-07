@@ -1,4 +1,4 @@
-{
+﻿{
   "empresa": {
     "tagline": "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona"
   },
@@ -312,7 +312,7 @@
       "contacto": {
         "title": "Contacto",
         "telefono": "+34 93 123 45 67",
-        "email": "info@reformas360bcn.com",
+        "email": "info@reformas360bnc.com",
         "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
         "horario": "L-V 9:00-18:00, S 10:00-14:00"
       }
