@@ -329,6 +329,23 @@
   }
 }
 
+/* Móvil: centrar el bloque de CTAs del hero (override del stretch de vendor) */
+@media (max-width: 767px) {
+  .section--hero .ds-hero__actions {
+    align-items: center;
+    flex-direction: column;
+  }
+  .section--hero .ds-hero__actions .ds-btn {
+    width: auto;
+    min-width: 280px;
+    max-width: 100%;
+  }
+  .section--hero .ds-hero__link {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
 /* Marco naranja interior 1px dentro de la imagen — "obra terminada" */
 .section--hero .ds-hero__image {
   position: relative;

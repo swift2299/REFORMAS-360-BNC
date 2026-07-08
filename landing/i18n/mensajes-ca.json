@@ -45,6 +45,14 @@
     "title": "Reforma la teva llar sense sorpreses",
     "empty": "Sprint 02: H1 + subtítol + 2 CTAs + imatge placeholder 16/9",
     "eyebrow": "Equip propi a Barcelona des del 2014",
+    "kickerNumber": "347",
+    "kickerLabel": "reformes entregades a Barcelona",
+    "badges": {
+      "0": "Pressupost tancat",
+      "1": "Garantia escrita",
+      "2": "Equip propi",
+      "3": "Sense intermediaris"
+    },
     "subtitle": "Més de 12 anys i 347 reformes a Barcelona. Pressupost tancat, garantia escrita i equip propi.",
     "ctaPrimary": "Demanar pressupost gratuït",
     "ctaSecondary": "Veure projectes realitzats",

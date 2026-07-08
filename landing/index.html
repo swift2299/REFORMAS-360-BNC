@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -38,9 +38,9 @@
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
   <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.svg">
 
-  <!-- Favicon + Apple touch -->
-  <link rel="icon" type="image/svg+xml" href="/graphic/favicon.svg">
-  <link rel="apple-touch-icon" href="/graphic/favicon.svg">
+  <!-- Favicon + Apple touch (rutas relativas: funcionan en file://, local y prod) -->
+  <link rel="icon" type="image/svg+xml" href="graphic/favicon.svg">
+  <link rel="apple-touch-icon" href="graphic/favicon.svg">
 
   <!-- Sitemap discovery (R13) -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
@@ -337,8 +337,8 @@
         <div class="ds-hero__content">
           <!-- Kicker numérico: "347 reformas entregadas" como headline visual -->
           <p class="ds-hero__kicker">
-            <span class="ds-hero__kicker-number">347</span>
-            <span class="ds-hero__kicker-label">reformas entregadas en Barcelona</span>
+            <span class="ds-hero__kicker-number" data-i18n="hero.kickerNumber">347</span>
+            <span class="ds-hero__kicker-label" data-i18n="hero.kickerLabel">reformas entregadas en Barcelona</span>
           </p>
 
           <p class="ds-hero__eyebrow">
@@ -364,13 +364,13 @@
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
                 <polyline points="20 6 9 17 4 12"/>
               </svg>
-              <span>Presupuesto cerrado</span>
+              <span data-i18n="hero.badges.0">Presupuesto cerrado</span>
             </li>
             <li class="ds-hero__badge">
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
                 <polyline points="20 6 9 17 4 12"/>
               </svg>
-              <span>Garantía escrita</span>
+              <span data-i18n="hero.badges.1">Garantía escrita</span>
             </li>
             <li class="ds-hero__badge">
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
@@ -382,7 +382,7 @@
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
                 <polyline points="20 6 9 17 4 12"/>
               </svg>
-              <span>Sin intermediarios</span>
+              <span data-i18n="hero.badges.3">Sin intermediarios</span>
             </li>
           </ul>
 

@@ -1,4 +1,4 @@
-﻿{
+{
   "empresa": {
     "tagline": "Renovate your home with no surprises — In-house team in Barcelona"
   },
@@ -45,6 +45,14 @@
     "title": "Renovate your home without surprises",
     "empty": "Sprint 02: H1 + subclaim + 2 CTAs + 16/9 placeholder image",
     "eyebrow": "In-house team in Barcelona since 2014",
+    "kickerNumber": "347",
+    "kickerLabel": "renovations delivered in Barcelona",
+    "badges": {
+      "0": "Fixed quote",
+      "1": "Written warranty",
+      "2": "In-house team",
+      "3": "No middlemen"
+    },
     "subtitle": "Over 12 years and 347 renovations in Barcelona. Fixed quote, written warranty and in-house team.",
     "ctaPrimary": "Request a free quote",
     "ctaSecondary": "See completed projects",

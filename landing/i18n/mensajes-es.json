@@ -1,4 +1,4 @@
-﻿{
+{
   "empresa": {
     "tagline": "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona"
   },
@@ -45,6 +45,14 @@
     "title": "Reforma tu hogar sin sorpresas",
     "empty": "Sprint 02: H1 + subclaim + 2 CTAs + imagen placeholder 16/9",
     "eyebrow": "Equipo propio en Barcelona desde 2014",
+    "kickerNumber": "347",
+    "kickerLabel": "reformas entregadas en Barcelona",
+    "badges": {
+      "0": "Presupuesto cerrado",
+      "1": "Garantía escrita",
+      "2": "Equipo propio",
+      "3": "Sin intermediarios"
+    },
     "subtitle": "Más de 12 años y 347 reformas en Barcelona. Presupuesto cerrado, garantía escrita y equipo propio.",
     "ctaPrimary": "Pedir presupuesto gratis",
     "ctaSecondary": "Ver proyectos realizados",
