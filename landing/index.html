@@ -38,9 +38,11 @@
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
   <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.svg">
 
-  <!-- Favicon + Apple touch (rutas relativas: funcionan en file://, local y prod) -->
-  <link rel="icon" type="image/svg+xml" href="graphic/favicon.svg">
-  <link rel="apple-touch-icon" href="graphic/favicon.svg">
+  <!-- Favicon adaptable al tema del navegador (light/dark) + fallback (Sprint QA 004) -->
+  <link rel="icon" type="image/svg+xml" href="graphic/favicon-light.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="graphic/favicon-dark.svg"  media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="graphic/favicon-light.svg"> <!-- fallback navegadores sin media -->
+  <link rel="apple-touch-icon" href="graphic/favicon-light.svg">
 
   <!-- Sitemap discovery (R13) -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
@@ -376,7 +378,7 @@
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
                 <polyline points="20 6 9 17 4 12"/>
               </svg>
-              <span>Equipo propio</span>
+              <span data-i18n="hero.badges.2">Equipo propio</span>
             </li>
             <li class="ds-hero__badge">
               <svg class="ds-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="16" height="16">
@@ -979,7 +981,7 @@
           <div class="form-field form-field--checkbox">
             <label class="checkbox-label">
               <input type="checkbox" id="privacidad" name="privacidad" required aria-required="true">
-              <span><span data-i18n="contacto.form.privacidadLabelPrefix">Acepto la</span> <a href="/politica-privacidad.html" data-i18n="contacto.form.privacidadLabelLink">política de privacidad</a> <span aria-hidden="true">*</span></span>
+              <span><span data-i18n="contacto.form.privacidadLabelPrefix">Acepto la</span> <a href="/legal/es/politica-privacidad.html" data-i18n-attr="href:contacto.privacidadHref" data-i18n="contacto.form.privacidadLabelLink">política de privacidad</a> <span aria-hidden="true">*</span></span>
             </label>
             <span class="form-error" id="privacidad-error" role="alert" hidden></span>
           </div>
