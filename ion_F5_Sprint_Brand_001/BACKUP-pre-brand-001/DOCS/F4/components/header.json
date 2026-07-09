@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "slug": "header",
+  "name": "Header",
+  "category": "layout",
+  "approval": "APPROVED 2026-07-01",
+  "logoConventions": "approved",
+  "preview": "preview/component-header.html",
+  "assets": [
+    "graphic/logo/logo-symbol.svg",
+    "graphic/logo/logo-symbol--inverted.svg",
+    "graphic/logo/logo-symbol--white.svg",
+    "graphic/logo/logo-symbol--orange.svg",
+    "graphic/logo/logo-symbol--negative.svg"
+  ],
+  "tokensConsumed": [
+    "--z-sticky", "--bg-surface", "--border-neutral-l1",
+    "--shadow-card", "--text-primary", "--text-secondary",
+    "--space-4", "--space-6", "--space-8",
+    "--text-sm", "--text-lg", "--weight-medium", "--weight-bold",
+    "--radius-button", "--radius-full",
+    "--font-heading", "--font-body",
+    "--duration-base", "--ease-default"
+  ],
+  "domAnatomy": {
+    "root": { "tag": "header", "classes": ["ds-header"] },
+    "children": [
+      { "tag": "div", "classes": ["ds-header__inner"] },
+      { "tag": "a", "classes": ["ds-header__logo"], "note": "img[src='graphic/logo/logo-symbol.svg'] + span.logo-name" },
+      { "tag": "nav", "classes": ["ds-header__nav"] },
+      { "tag": "div", "classes": ["ds-header__actions"] }
+    ]
+  },
+  "variants": [
+    { "name": "default", "modifiers": [], "description": "Header estándar sticky top" },
+    { "name": "scrolled", "modifiers": ["ds-header--scrolled"], "description": "Con sombra tras scroll" },
+    { "name": "with-phone", "modifiers": [], "description": "Con teléfono visible en desktop" }
+  ],
+  "states": ["default", "scrolled", "mobile-open"],
+  "logoUsage": {
+    "desktop": "symbol + 'Reformas 360 BNC' como <span> con Montserrat Bold",
+    "mobile": "symbol Only",
+    "variants": {
+      "default": "graphic/logo/logo-symbol.svg",
+      "inverted": "graphic/logo/logo-symbol--inverted.svg",
+      "white": "graphic/logo/logo-symbol--white.svg",
+      "orange": "graphic/logo/logo-symbol--orange.svg",
+      "negative": "graphic/logo/logo-symbol--negative.svg"
+    },
+    "selectionRule": "elegir variante según el fondo del header — default para fondos claros, --inverted para fondos --bg-brand, --white para fondos muy oscuros/negros, --orange para destacar acento, --negative para inversión completa",
+    "svgAsset": "graphic/logo/logo-symbol.svg",
+    "altText": "Reformas 360 BNC"
+  },
+  "doNotInvent": [
+    "No cambiar z-index del header (ya es sticky con z-sticky)",
+    "No añadir fondo sólido que no sea bg-surface",
+    "El nombre de la empresa NO va como texto dentro del SVG — siempre como HTML",
+    "No usar versión png/jpg del logo — solo el SVG"
+  ]
+}

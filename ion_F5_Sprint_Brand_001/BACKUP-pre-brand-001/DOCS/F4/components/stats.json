@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "stats",
+  "name": "Stats",
+  "category": "display",
+  "preview": "preview/component-stats.html",
+  "tokensConsumed": ["--bg-base-secondary", "--text-primary", "--text-secondary", "--text-accent", "--font-heading", "--text-5xl", "--text-4xl", "--text-sm", "--weight-bold", "--tracking-wider", "--space-8", "--space-6"],
+  "variants": [{ "name": "default", "modifiers": [], "description": "Grid 4 columnas con número grande + label" }],
+  "doNotInvent": ["Stats son NULL hasta que cliente facilite datos reales — no inventar números"]
+}

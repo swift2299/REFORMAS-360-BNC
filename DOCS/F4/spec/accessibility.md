@@ -1,4 +1,4 @@
-# Accesibilidad — Reformas 360 BNC Design System
+# Accesibilidad — Reforma 360 BCN Design System
 
 ## Contraste mínimo (WCAG AA)
 

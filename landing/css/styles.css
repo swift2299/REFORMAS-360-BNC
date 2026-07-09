@@ -1,5 +1,5 @@
 /**
- * styles.css â€” Reformas 360 BNC Landing Â· Sprint 01
+ * styles.css â€” Reforma 360 BCN Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01 (aprobado 2026-07-04)
  * PLAN: implementation-plan-F5-SPRINT-01.md (Part A + Part B)
  * Autor: IA Â· 2026-07-04
@@ -639,18 +639,24 @@
   text-decoration: none;
   color: var(--text-primary);
   min-width: 0;
+  flex: 0 0 auto;
 }
-/* Logo symbol: ancho controlado + aspect-ratio real del SVG (1.5:1 horizontal).
-   Antes era cuadro 92x92 / 108x108 — eso metía ~30px de aire vertical vacío arriba y abajo.
-   Ahora respeta el viewBox 1254x836 del SVG: misma presencia visual del símbolo, header más bajo. */
+/* Logo symbol: ancho controlado + aspect-ratio real del PNG del cliente (428x368 = 1.163).
+   Antes era viewBox 1254x836 del SVG viejo — incorrecto para el logo nuevo que es más cuadrado. */
 .logo__symbol {
   width: calc(var(--space-24) - var(--space-1));
-  aspect-ratio: 1254 / 836;
+  aspect-ratio: 428 / 368;
   height: auto;
   flex-shrink: 0;
 }
-@media (min-width: 1024px) {
-  .logo__symbol { width: calc(var(--space-24) + var(--space-4) - var(--space-1)); }
+@media (min-width: 950px) {
+  .logo__symbol {
+    width: clamp(
+      calc(var(--space-24) - var(--space-1)),
+      4vw,
+      calc(var(--space-24) + var(--space-4) - var(--space-1))
+    );
+  }
 }
 .logo__name {
   font-family: var(--font-heading);
@@ -658,12 +664,61 @@
   font-size: var(--text-sm);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
+  display: inline-grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+  gap: 3px;
+  color: var(--text-primary);
+  max-width: 100%;
+}
+.logo__name-main {
+  display: inline-block;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  font-size: 1.35em;
+  grid-column: 1;
+  justify-self: start;
+}
+.logo__name-360 {
+  font-style: normal;
+  color: var(--color-accent);
+  font-weight: var(--weight-bold);
+}
+.logo__name-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  font-size: 0.7em;
+  letter-spacing: 0.35em;
+  grid-column: 1;
+  justify-self: stretch;
+  width: 100%;
+  color: var(--text-secondary);
+  font-weight: var(--weight-semi);
+  text-transform: uppercase;
+  width: 100%;
+}
+.logo__name-rule {
   display: block;
-  max-width: 18ch;
+  height: 1.5px;
+  flex: 1 1 auto;
+  background: var(--color-accent);
+  border-radius: 1px;
+  min-width: 0;
+}
+.logo__name-bcn {
+  display: inline-block;
+  flex: 0 0 auto;
 }
 .logo:hover .logo__name,
 .logo:focus-visible .logo__name {
   color: var(--color-accent-dark);
+}
+.logo:hover .logo__name-360,
+.logo:focus-visible .logo__name-360 {
+  color: var(--color-accent);
   text-shadow:
     0 0 14px rgba(var(--color-accent-rgb), 0.35),
     0 1px 0 rgba(var(--color-primary-rgb), 0.10);
@@ -677,25 +732,37 @@
   align-items: center;
   gap: var(--space-6);
 }
-@media (min-width: 768px) {
+/* Breakpoint cambiado: nav inline solo >= 1024px (desktop).
+   768-1023 (tablet) usa hamburguesa como en mobile, porque el logo 2-lineas
+   ya no cabe con la nav y el CTA sin colisionar. */
+@media (min-width: 950px) {
+  .site-header__inner {
+    justify-content: flex-start;
+    gap: clamp(var(--space-2), 1vw, var(--space-4));
+  }
   .logo__name {
-    font-size: var(--text-lg);
+    font-size: clamp(var(--text-base), calc(0.9rem + 0.25vw), var(--text-lg));
     max-width: none;
   }
-  .site-nav { display: flex; }
+  .site-nav {
+    display: flex;
+    flex: 1 1 auto;
+    min-width: 0;
+    justify-content: center;
+    gap: clamp(var(--space-3), 1.2vw, var(--space-6));
+  }
 }
-@media (min-width: 768px) and (max-width: 1023px) {
+
+@media (min-width: 1100px) {
   .site-header__inner {
-    padding-inline: var(--space-4);
-    gap: var(--space-3);
+    gap: var(--space-4);
   }
-  .site-nav { gap: var(--space-4); }
-  .site-nav__link { font-size: var(--text-sm); }
-  .site-header__cta {
-    padding: var(--space-2) var(--space-4);
-    font-size: var(--text-sm);
+  .logo__name {
+    font-size: var(--text-lg);
   }
-  .logo__name { font-size: var(--text-base); }
+  .site-nav {
+    gap: var(--space-6);
+  }
 }
 
 /* Sprint i18n 002 — override contraste WCAG AA en nav links
@@ -707,6 +774,7 @@
   color: var(--color-accent-dark);
   text-decoration: none;
   padding-bottom: 4px;
+  white-space: nowrap;
   transition:
     color var(--duration-fast) var(--ease-default),
     text-shadow var(--duration-fast) var(--ease-default),
@@ -747,7 +815,7 @@
   color: var(--text-primary);
   border-radius: var(--radius-input);
 }
-@media (min-width: 768px) {
+@media (min-width: 950px) {
   .hamburger { display: none; }
 }
 .hamburger:focus-visible {
@@ -759,6 +827,7 @@
   padding: var(--space-2) var(--space-3);
   font-size: var(--text-sm);
   white-space: nowrap;
+  flex: 0 0 auto;
   transition: background-color var(--duration-fast) var(--ease-default),
               border-color var(--duration-fast) var(--ease-default),
               box-shadow var(--duration-fast) var(--ease-default);
@@ -769,14 +838,30 @@
   box-shadow: var(--shadow-hover);
   filter: brightness(1.18);
 }
-@media (min-width: 1024px) {
+@media (min-width: 950px) {
   .site-header__cta {
-    padding: var(--space-3) var(--space-6);
+    padding-block: var(--space-3);
+    padding-inline: clamp(var(--space-4), 1.4vw, var(--space-6));
+    font-size: clamp(var(--text-sm), calc(0.8rem + 0.2vw), var(--text-base));
+  }
+}
+
+@media (min-width: 1100px) {
+  .site-header__cta {
+    padding-inline: var(--space-6);
     font-size: var(--text-base);
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .site-header__cta { transition: none; }
+}
+
+/* Fix menor mobile: en anchos muy estrechos el CTA superior ensucia el header.
+   Se mantiene desde 451px hacia arriba y se oculta solo en <= 450px. */
+@media (max-width: 450px) {
+  .site-header__cta {
+    display: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1115,8 +1200,9 @@ body:has(.whatsapp-float) .back-to-top {
 }
 .site-footer__logo-img {
   display: block;
-  width: 80px;
-  height: 80px;
+  width: 96px;
+  height: auto;
+  aspect-ratio: 395 / 369;
   flex-shrink: 0;
 }
 .site-footer__logo-name {
@@ -1126,6 +1212,47 @@ body:has(.whatsapp-float) .back-to-top {
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
   color: var(--text-on-brand);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.site-footer__logo-name-main {
+  display: inline-block;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.site-footer__logo-name-360 {
+  font-style: normal;
+  color: var(--color-accent-light);
+  font-weight: var(--weight-bold);
+}
+.site-footer__logo-name-sub {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  font-size: 0.62em;
+  letter-spacing: 0.4em;
+  color: rgba(255, 255, 255, 0.75);
+  font-weight: var(--weight-semi);
+  text-transform: uppercase;
+  width: 100%;
+}
+.site-footer__logo-name-rule {
+  display: block;
+  height: 1.5px;
+  flex: 1 1 auto;
+  background: var(--color-accent-light);
+  border-radius: 1px;
+  min-width: 0;
+}
+.site-footer__logo-name-bcn {
+  display: inline-block;
+  flex: 0 0 auto;
 }
 .site-footer__logo:hover .site-footer__logo-name,
 .site-footer__logo:focus-visible .site-footer__logo-name {
@@ -1508,7 +1635,10 @@ body:has(.whatsapp-float) .back-to-top {
 /* ============================================================
    .site-header__lang — Selector de idioma (Sprint i18n 001)
    ============================================================ */
-.site-header__lang { position: relative; }
+.site-header__lang {
+  position: relative;
+  flex: 0 0 auto;
+}
 
 .lang-toggle {
   display: inline-flex; align-items: center; gap: var(--space-1);

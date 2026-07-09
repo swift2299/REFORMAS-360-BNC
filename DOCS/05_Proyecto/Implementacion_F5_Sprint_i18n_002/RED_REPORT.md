@@ -57,7 +57,7 @@ Texto medido tras `AppI18n.setLocale('ca')`:
 navLinksCa       = ["Soluciones", "Servicios", "Proyectos", "Proceso", "FAQ", "Contacto"]
 faqTitleCa       = "Preguntas frecuentes"
 formTitleCa      = "Solicita tu presupuesto gratis"
-footerCa         = "© 2026 Reformas 360 BNC. Todos los derechos reservados."
+footerCa         = "© 2026 Reforma 360 BCN. Todos los derechos reservados."
 ctaCa            = "Presupuesto gratis"
 faqQuestionsCa   = ["¿Cuánto cuesta...", "¿Cuánto tiempo...", ... 8 preguntas en castellano]
 ```

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "faq",
+  "name": "FAQ",
+  "category": "interactive",
+  "preview": "preview/component-faq.html",
+  "tokensConsumed": ["--bg-base-secondary", "--text-primary", "--text-secondary", "--text-accent", "--icon-accent", "--border-neutral-l1", "--space-4", "--space-5", "--text-base", "--text-sm", "--weight-semibold", "--leading-relaxed", "--duration-base", "--duration-slow", "--ease-default", "--ease-out"],
+  "variants": [{ "name": "accordion", "modifiers": [], "description": "Lista de items expandibles con chevron" }],
+  "doNotInvent": ["8 preguntas según client-data.json — incluir 2 específicas de Comunidades"]
+}

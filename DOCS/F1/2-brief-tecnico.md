@@ -1,7 +1,7 @@
 # Brief Técnico
 
-**Proyecto:** Landing Page Reformas 360 BNC
-**Cliente:** Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
+**Cliente:** Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Servicio:** Landing Page (`landing`)
 **Versión:** 1.0 — Draft
@@ -18,14 +18,14 @@
 | Iconos | Lucide Icons (SVG inline) | Iconos ligeros, sin dependencia de librería pesada |
 | Formulario | HTML5 validation + Netlify Forms / Web3Forms | Formulario funcional sin backend (email directo) |
 | Hosting | Netlify (static) o Cloudflare Pages | CDN global, SSL gratis, deploy automático desde git |
-| Dominio | A contratar por el cliente | Sugerido: reformas360bnc.es o similar |
+| Dominio | A contratar por el cliente | Sugerido: reforma360bcn.es o similar |
 
 ---
 
 ## 2. Arquitectura
 
 ```
-landing-reformas360bnc/
+landing-reforma360bcn/
 ├── index.html          (página única)
 ├── css/
 │   └── styles.css      (estilos completos)
@@ -59,7 +59,7 @@ Landing de página única (SPA style):
 
 | Elemento | Valor |
 |----------|-------|
-| Title | "Reformas 360 BNC — Reformas y Remodelaciones en Barcelona" |
+| Title | "Reforma 360 BCN — Reformas y Remodelaciones en Barcelona" |
 | Meta description | "Empresa de reformas y remodelaciones en Barcelona. Servicios de baño, cocina, suelo, pintura y más. Presupuesto gratuito. Llámanos." |
 | Canonical | URL del dominio final |
 | OG tags | Title, description, image para redes sociales |
@@ -121,7 +121,7 @@ No aplica — proyecto estático sin base de datos.
 | Item | Opción recomendada |
 |------|--------------------|
 | Hosting | Netlify (gratis) o Cloudflare Pages (gratis) |
-| Dominio | reformas360bnc.es (disponibilidad a verificar) |
+| Dominio | reforma360bcn.es (disponibilidad a verificar) |
 | SSL | Incluido en Netlify/Cloudflare Pages |
 | Email | Redirigido a email del cliente (Netlify Forms notifica) |
 

@@ -38,7 +38,7 @@
   ],
   "states": ["default", "scrolled", "mobile-open"],
   "logoUsage": {
-    "desktop": "symbol + 'Reformas 360 BNC' como <span> con Montserrat Bold",
+    "desktop": "symbol + 'Reforma 360 BCN' como <span> con Montserrat Bold",
     "mobile": "symbol Only",
     "variants": {
       "default": "graphic/logo/logo-symbol.svg",
@@ -49,7 +49,7 @@
     },
     "selectionRule": "elegir variante según el fondo del header — default para fondos claros, --inverted para fondos --bg-brand, --white para fondos muy oscuros/negros, --orange para destacar acento, --negative para inversión completa",
     "svgAsset": "graphic/logo/logo-symbol.svg",
-    "altText": "Reformas 360 BNC"
+    "altText": "Reforma 360 BCN"
   },
   "doNotInvent": [
     "No cambiar z-index del header (ya es sticky con z-sticky)",

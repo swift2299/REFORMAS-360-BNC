@@ -1,4 +1,4 @@
-# Design System — Reformas 360 BNC
+# Design System — Reforma 360 BCN
 
 **Estado**: ✅ APROBADO por cliente (2026-07-01)
 **Fase**: F4 Design System — F5 Execute desbloqueado
@@ -183,12 +183,12 @@ F4/graphic/
 | `logo-symbol--negative.svg` | Negative — inversión completa de los 3 colores | `#e45b16` | `#ffffff` | `#374d63` |
 
 **Variantes de uso**:
-- **Header desktop**: símbolo + texto "Reformas 360 BNC" en Montserrat Bold junto al símbolo (el texto NO es parte del SVG — se inserta como HTML). Variante del SVG según fondo del header (`logo-symbol.svg` para claro, `logo-symbol--inverted.svg` para `--bg-brand`).
+- **Header desktop**: símbolo + texto "Reforma 360 BCN" en Montserrat Bold junto al símbolo (el texto NO es parte del SVG — se inserta como HTML). Variante del SVG según fondo del header (`logo-symbol.svg` para claro, `logo-symbol--inverted.svg` para `--bg-brand`).
 - **Header mobile**: símbolo Only (sin texto). Misma lógica de variante por fondo.
 - **Footer**: solo el símbolo. Variante según fondo del footer.
 - **Favicon, OG image, materiales impresos**: símbolo solo desde `logo-symbol.svg`.
 
-**Regla**: el nombre de la empresa "Reformas 360 BNC" en texto HTML dentro del header NUNCA como path SVG — usar `<span class="logo-name">Reformas 360 BNC</span>` con la tipografía Montserrat Bold de la brand.
+**Regla**: el nombre de la empresa "Reforma 360 BCN" en texto HTML dentro del header NUNCA como path SVG — usar `<span class="logo-name">Reforma 360 BCN</span>` con la tipografía Montserrat Bold de la brand.
 
 ### Decisiones de graphic
 

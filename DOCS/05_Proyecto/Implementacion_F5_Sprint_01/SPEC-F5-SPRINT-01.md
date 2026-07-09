@@ -1,6 +1,6 @@
-﻿# SPEC Â· F5 SPRINT 01 â€” Estructura base HTML + CSS + JS
+# SPEC Â· F5 SPRINT 01 â€” Estructura base HTML + CSS + JS
 
-> **Skeleton navegable de la landing Reformas 360 BNC: carpetas, assets, HTML semÃ¡ntico, imports de tokens, JS core, SEO meta + schema.**
+> **Skeleton navegable de la landing Reforma 360 BCN: carpetas, assets, HTML semÃ¡ntico, imports de tokens, JS core, SEO meta + schema.**
 >
 > Estado: **DRAFT v1** Â· Pendiente de aprobaciÃ³n Â· Antes de pasar a PLAN.
 
@@ -23,7 +23,7 @@
 
 ### 1.1 Problem statement
 
-El proyecto **Reformas 360 BNC** tiene toda la fase de discovery, research, strategy y design system cerrada (F1â€“F4 âœ…). Falta ejecutar **F5 Execute**: ensamblar la landing Reformas 360 BNC en `/landing/` a partir del design system aprobado, con contenido procedente de `DOCS/F3/client-data.json`, publicado como sitio estÃ¡tico sin build step.
+El proyecto **Reforma 360 BCN** tiene toda la fase de discovery, research, strategy y design system cerrada (F1â€“F4 âœ…). Falta ejecutar **F5 Execute**: ensamblar la landing Reforma 360 BCN en `/landing/` a partir del design system aprobado, con contenido procedente de `DOCS/F3/client-data.json`, publicado como sitio estÃ¡tico sin build step.
 
 El sprint actual (Sprint 0 + Sprint 1 del `task-board-f5.md`) es la **base sobre la que se construye todo lo demÃ¡s**: sin estructura de carpetas + assets copiados + esqueleto HTML + imports de tokens + JS core + SEO meta, ningÃºn otro sprint puede avanzar. Si esta base estÃ¡ mal hecha (hex hardcoded, schema invÃ¡lido, drawer sin focus trap), los 7 sprints siguientes heredan el problema.
 
@@ -51,7 +51,7 @@ Actualmente existen dos riesgos concretos que este spec previene:
 |---|---|---|
 | C1 | **No romper el Design System aprobado en F4** â€” solo consumir tokens, nunca redefinirlos | F4 design-system.md Â§"Regla" |
 | C2 | **CSS puro con variables** (NO Tailwind en F5) â€” sin build step, sin npm, sin PostCSS | F4 task-board-f5.md Â§"Decisiones arquitectÃ³nicas cerradas" |
-| C3 | **Logo: 5 variantes transparentes** en `DOCS/F4/graphic/logo/`, nombre "Reformas 360 BNC" en `<span class="logo__name">` (NUNCA dentro del SVG) | F4 task-board-f5.md Â§"Convenciones del logo" |
+| C3 | **Logo: 5 variantes transparentes** en `DOCS/F4/graphic/logo/`, nombre "Reforma 360 BCN" en `<span class="logo__name">` (NUNCA dentro del SVG) | F4 task-board-f5.md Â§"Convenciones del logo" |
 | C4 | **Cero hex hardcoded** fuera de `DOCS/F4/theme/tokens.css` y `DOCS/F4/theme/scaffold.css` â€” verificable con `grep -rE '#[0-9a-fA-F]{3,6}'` | F4 design-system.md Â§"Lo que NO se inventÃ³" + AGENTS.md R1 |
 | C5 | **Sin emoji en el cÃ³digo fuente** â€” iconos siempre SVG desde `DOCS/F4/graphic/icons/` con `currentColor` | F4 design-system.md + AGENTS.md R7 |
 | C6 | **Mobile-first CSS** â€” escrito para mobile primero, media queries hacia arriba; 3 breakpoints exactos: mobile < 768px, tablet 768-1023px, desktop â‰¥ 1024px | F4 spec/breakpoints.md + AGENTS.md R9+R10 |
@@ -88,7 +88,7 @@ Actualmente existen dos riesgos concretos que este spec previene:
 |---|---|---|---|
 | `empresa.contacto.telefono_principal` | `null` | `"+34 93 123 45 67"` (placeholder formato Barcelona) | Reemplazar por dato real |
 | `empresa.contacto.telefono_whatsapp` | `null` | `"+34 600 123 456"` | Reemplazar por dato real |
-| `empresa.contacto.email` | `"info@reformas360bnc.com"` | Mantener | Mantener o reemplazar |
+| `empresa.contacto.email` | `"info@reforma360bcn.com"` | Mantener | Mantener o reemplazar |
 | `empresa.direccion.calle.numero` | `"XX"` | `"75"` (placeholder plausible) | Reemplazar por dato real |
 | `empresa.geolocalizacion.lat/lng` | Coordinates Barcelona (`41.3891`, `2.1749`) | Mantener | Mantener |
 | `empresa.redes_sociales.*` | Todos `null` | Dejar `null` â†’ Sprint 5 (footer) ocultarÃ¡ secciÃ³n redes | Activar cuando se facilite |
@@ -134,7 +134,7 @@ Una tarea solo se considera DONE si se cumplen **TODAS**:
 
 ### 2.1 Purpose (propÃ³sito)
 
-Ejecutar **Sprint 0 (Prep) + Sprint 1 (Estructura HTML + CSS + JS)** del `task-board-f5.md` consolidado en un Ãºnico SPEC-F5-SPRINT-01, produciendo el **esqueleto navegable de la landing Reformas 360 BNC en `/landing/`** sobre el que se construirÃ¡n los Sprints 2-8.
+Ejecutar **Sprint 0 (Prep) + Sprint 1 (Estructura HTML + CSS + JS)** del `task-board-f5.md` consolidado en un Ãºnico SPEC-F5-SPRINT-01, produciendo el **esqueleto navegable de la landing Reforma 360 BCN en `/landing/`** sobre el que se construirÃ¡n los Sprints 2-8.
 
 El esqueleto incluye:
 
@@ -243,8 +243,8 @@ El esqueleto incluye:
   <meta name="geo.region" content="ES-CT">
   <meta name="geo.placename" content="Barcelona">
 
-  <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bnc.com/">
+  <title>Reformas Integrales en Barcelona | Reforma 360 BCN</title>
+  <link rel="canonical" href="https://reforma360bcn.com/">
 
   <!-- OG / Twitter Card -->
   <meta property="og:type" content="website">
@@ -326,7 +326,7 @@ El esqueleto incluye:
 
   <footer id="site-footer" class="site-footer">
     <!-- Sprint 5 detalle; Sprint 1 solo wrapper + copyright -->
-    <p>&copy; 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+    <p>&copy; 2026 Reforma 360 BCN. Todos los derechos reservados.</p>
   </footer>
 
   <a href="#hero" class="back-to-top" data-state="hidden" aria-label="Volver arriba">
@@ -484,7 +484,7 @@ Cada criterio se marca como PASS/FAIL durante la fase VERIFY. Los IDs siguen el 
 | AC-01 | `/landing/index.html` se renderiza sin errores (carga 200 OK, sin 404 en consola) | DevTools Network tab |
 | AC-02 | Las 11 secciones existen con `<section id="hero\|segmentos\|servicios\|stats\|proceso\|portfolio\|testimonios\|faq\|contacto">` (header y footer NO son section sino sus propios landmarks) | DevTools Elements |
 | AC-03 | Header es sticky: `position: sticky; top: 0;` aplicado; scroll no lo desplaza | Manual scroll |
-| AC-04 | Logo en header se ve con la variante `logo-symbol.svg` (fondo claro actual); nombre "Reformas 360 BNC" como `<span class="logo__name">` (NO dentro del SVG) | InspecciÃ³n DOM + visual |
+| AC-04 | Logo en header se ve con la variante `logo-symbol.svg` (fondo claro actual); nombre "Reforma 360 BCN" como `<span class="logo__name">` (NO dentro del SVG) | InspecciÃ³n DOM + visual |
 | AC-05 | Drawer abre con click en hamburger en viewport â‰¤767px | DevTools responsive mode |
 | AC-06 | Drawer cierra con ESC | DevTools Console: `document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }))` |
 | AC-07 | Focus trap funciona dentro del drawer: Tab cicla solo por los links del drawer | Manual QA teclado |
@@ -495,8 +495,8 @@ Cada criterio se marca como PASS/FAIL durante la fase VERIFY. Los IDs siguen el 
 | AC-12 | WhatsApp float: clic abre `https://wa.me/<numero>?text=<mensaje>` pre-rellenado (mensaje > 5 caracteres) | Click â†’ DevTools Network |
 | AC-13 | Meta tags completos en `<head>`: title (51 chars), description (155 chars), og:title, og:description, og:image, og:url, og:type, twitter:card, theme-color, canonical | View source |
 | AC-14 | Schema JSON-LD: 3 bloques Organization + LocalBusiness + FAQPage presentes | View source + schema.org validator |
-| AC-15 | `robots.txt`: `User-agent: *` + `Allow: /` + `Sitemap: https://reformas360bnc.com/sitemap.xml` | `curl /robots.txt` |
-| AC-16 | `sitemap.xml`: 1 `<url>` con `<loc>https://reformas360bnc.com/</loc>` + `<lastmod>` ISO 8601 + `<priority>1.0</priority>` | `curl /sitemap.xml` |
+| AC-15 | `robots.txt`: `User-agent: *` + `Allow: /` + `Sitemap: https://reforma360bcn.com/sitemap.xml` | `curl /robots.txt` |
+| AC-16 | `sitemap.xml`: 1 `<url>` con `<loc>https://reforma360bcn.com/</loc>` + `<lastmod>` ISO 8601 + `<priority>1.0</priority>` | `curl /sitemap.xml` |
 | AC-17 | `404.html`: contiene mismo header + footer del index + `<a href="/">Volver al inicio</a>` prominent | Abrir `404.html` |
 | AC-18 | Mobile 390px: sin scroll horizontal en ningÃºn viewport | DevTools 390px |
 | AC-19 | Tablet 768px: header colapsado a hamburger, grids a 2 cols donde aplique | DevTools 768px |

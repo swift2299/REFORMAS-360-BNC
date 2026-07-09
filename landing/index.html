@@ -11,38 +11,55 @@
   <meta name="geo.placename" content="Barcelona">
   <meta name="language" content="es-ES">
 
-  <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bnc.com/">
+  <!-- Favicon adaptable al tema (Sprint logo-2026-07-09). Chrome ignora media="(prefers-color-scheme)" en PNG,
+       así que forzamos el cambio via JS inline al inicio del head, antes del cache. -->
+  <link rel="icon" type="image/png" href="graphic/logo/logo-favicon-light.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="graphic/logo/logo-favicon-dark.png" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="graphic/logo/logo-favicon-light.png">
+  <script>
+    (function() {
+      var isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      var href = isDark ? 'graphic/logo/logo-favicon-dark.png' : 'graphic/logo/logo-favicon-light.png';
+      var links = document.querySelectorAll('link[rel="icon"]');
+      for (var i = 0; i < links.length; i++) {
+        // Quitar media (Chrome lo ignora en PNG) y forzar href
+        links[i].removeAttribute('media');
+        links[i].setAttribute('href', href);
+      }
+      // Tambien apple-touch-icon
+      var apple = document.querySelector('link[rel="apple-touch-icon"]');
+      if (apple) apple.setAttribute('href', href);
+    })();
+  </script>
+
+  <title>Reformas Integrales en Barcelona | Reforma 360 BCN</title>
+  <link rel="canonical" href="https://reforma360bcn.com/">
 
   <!-- Multiidioma SEO (Sprint i18n 001) -->
-  <link rel="alternate" hreflang="es" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="en" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="es" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="ca" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="en" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="x-default" href="https://reforma360bcn.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bnc.com/">
-  <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta property="og:url" content="https://reforma360bcn.com/">
+  <meta property="og:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.">
-  <meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.svg">
+  <meta property="og:image" content="https://reforma360bcn.com/graphic/og-image.svg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Reformas 360 BNC — Empresa de reformas integrales en Barcelona">
+  <meta property="og:image:alt" content="Reforma 360 BCN — Empresa de reformas integrales en Barcelona">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:site_name" content="Reformas 360 BNC">
+  <meta property="og:site_name" content="Reforma 360 BCN">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
-  <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.svg">
+  <meta name="twitter:image" content="https://reforma360bcn.com/graphic/og-image.svg">
 
-  <!-- Favicon adaptable al tema del navegador (light/dark) + fallback (Sprint QA 004) -->
-  <link rel="icon" type="image/svg+xml" href="graphic/favicon-light.svg" media="(prefers-color-scheme: light)">
-  <link rel="icon" type="image/svg+xml" href="graphic/favicon-dark.svg"  media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/svg+xml" href="graphic/favicon-light.svg"> <!-- fallback navegadores sin media -->
-  <link rel="apple-touch-icon" href="graphic/favicon-light.svg">
+  <!-- Favicon: los <link> ya estan arriba con JS que fuerza el cambio segun tema del navegador -->
 
   <!-- Sitemap discovery (R13) -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
@@ -64,9 +81,9 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "inLanguage": "es",
-    "name": "Reformas 360 BNC",
-    "url": "https://reformas360bnc.com",
-    "logo": "https://reformas360bnc.com/graphic/logo/logo-symbol.svg",
+    "name": "Reforma 360 BCN",
+    "url": "https://reforma360bcn.com",
+    "logo": "https://reforma360bcn.com/graphic/logo/logo-symbol.png",
     "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
     "contactPoint": {
       "@type": "ContactPoint",
@@ -83,13 +100,13 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "@id": "https://reformas360bnc.com/#business",
+    "@id": "https://reforma360bcn.com/#business",
     "inLanguage": "es",
-    "name": "Reformas 360 BNC",
-    "image": "https://reformas360bnc.com/graphic/og-image.svg",
-    "url": "https://reformas360bnc.com",
+    "name": "Reforma 360 BCN",
+    "image": "https://reforma360bcn.com/graphic/og-image.svg",
+    "url": "https://reforma360bcn.com",
     "telephone": "+34-93-123-45-67",
-    "email": "info@reformas360bnc.com",
+    "email": "info@reforma360bcn.com",
     "priceRange": "€€",
     "currenciesAccepted": "EUR",
     "paymentAccepted": "Cash, Credit Card, Bank Transfer",
@@ -220,10 +237,17 @@
   <!-- HEADER -->
   <header id="site-header" class="site-header" data-state="top">
     <div class="site-header__inner">
-      <!-- R4: Logo con símbolo + nombre como <span> HTML -->
-      <a href="/" class="logo" data-i18n-attr="aria-label:header.logoAriaLabel" aria-label="Reformas 360 BNC — Inicio">
-        <img src="/graphic/logo/logo-symbol.svg" alt="" class="logo__symbol" aria-hidden="true" width="32" height="32">
-        <span class="logo__name" data-i18n="header.logoName">Reformas 360 BNC</span>
+      <!-- R4 + Sprint logo-2026-07-09: Logo con símbolo + nombre en 2 líneas con regla naranja decorativa -->
+      <a href="/" class="logo" aria-label="Reforma 360 BCN — Inicio">
+        <img src="/graphic/logo/logo-symbol.png" alt="" class="logo__symbol" aria-hidden="true" width="36" height="36">
+        <span class="logo__name">
+          <span class="logo__name-main">Reforma <em class="logo__name-360">360</em></span>
+          <span class="logo__name-sub" aria-hidden="true">
+            <span class="logo__name-rule"></span>
+            <span class="logo__name-bcn">BCN</span>
+            <span class="logo__name-rule"></span>
+          </span>
+        </span>
       </a>
 
       <nav class="site-nav" aria-label="Navegación principal">
@@ -999,9 +1023,16 @@
       <div class="site-footer__grid">
         <!-- Columna 1: Brand -->
         <div class="site-footer__col site-footer__col--brand">
-          <a href="/" class="site-footer__logo" data-i18n-attr="aria-label:footer.logoAriaLabel" aria-label="Reformas 360 BNC — Inicio">
-            <img src="/graphic/logo/logo-symbol--inverted.svg" alt="" aria-hidden="true" width="80" height="80" class="site-footer__logo-img">
-            <span class="site-footer__logo-name" data-i18n="header.logoName">Reformas 360 BNC</span>
+          <a href="/" class="site-footer__logo" aria-label="Reforma 360 BCN — Inicio">
+            <img src="/graphic/logo/logo-symbol--negative.png" alt="" aria-hidden="true" width="96" class="site-footer__logo-img">
+            <span class="site-footer__logo-name">
+              <span class="site-footer__logo-name-main">Reforma <em class="site-footer__logo-name-360">360</em></span>
+              <span class="site-footer__logo-name-sub" aria-hidden="true">
+                <span class="site-footer__logo-name-rule"></span>
+                <span class="site-footer__logo-name-bcn">BCN</span>
+                <span class="site-footer__logo-name-rule"></span>
+              </span>
+            </span>
           </a>
           <p class="site-footer__tagline" data-i18n="empresa.tagline">Reforma tu hogar sin sorpresas — Equipo propio en Barcelona</p>
           <ul class="site-footer__social" role="list" data-i18n-attr="aria-label:footer.social.ariaLabel" aria-label="Redes sociales">
@@ -1050,7 +1081,7 @@
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                 <polyline points="22,6 12,13 2,6"/>
               </svg>
-              <a href="mailto:info@reformas360bnc.com" data-i18n="footer.cols.contacto.email">info@reformas360bnc.com</a>
+              <a href="mailto:info@reforma360bcn.com" data-i18n="footer.cols.contacto.email">info@reforma360bcn.com</a>
             </li>
             <li class="site-footer__contact-item">
               <svg class="site-footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="18" height="18">
@@ -1071,7 +1102,7 @@
       </div>
 
       <div class="site-footer__bottom">
-        <p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+        <p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reforma 360 BCN. Todos los derechos reservados.</p>
         <ul class="site-footer__legal" role="list">
           <li><a href="/legal/es/aviso-legal.html" data-i18n="footer.legal.avisoLegal">Aviso legal</a></li>
           <li><a href="/legal/es/politica-privacidad.html" data-i18n="footer.legal.privacidad">Política de privacidad</a></li>

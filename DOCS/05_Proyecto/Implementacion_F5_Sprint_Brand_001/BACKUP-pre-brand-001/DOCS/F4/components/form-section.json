@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "form-section",
+  "name": "Form Contacto Section",
+  "category": "form",
+  "preview": "preview/component-form-section.html",
+  "tokensConsumed": ["--bg-surface", "--input-bg", "--input-border", "--input-border-focus", "--input-placeholder", "--input-disabled-bg", "--input-height-md", "--space-4", "--space-6", "--text-base", "--text-sm", "--text-xs", "--weight-medium", "--weight-semibold", "--text-default", "--text-secondary", "--text-disabled", "--color-error", "--radius-input", "--duration-fast", "--ease-default"],
+  "variants": [{ "name": "two-columns-plus-fullwidth", "modifiers": [], "description": "Grid 2 cols para campos cortos + mensaje full-width" }],
+  "doNotInvent": ["Form usa datos de client-data.json — no cambiar estructura de campos"]
+}

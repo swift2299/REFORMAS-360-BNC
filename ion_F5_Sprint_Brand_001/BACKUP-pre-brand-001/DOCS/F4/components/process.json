@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "process",
+  "name": "Process / Proceso",
+  "category": "display",
+  "preview": "preview/component-process.html",
+  "tokensConsumed": ["--bg-surface", "--text-primary", "--text-secondary", "--text-on-accent", "--bg-accent", "--space-8", "--space-4", "--text-2xl", "--text-lg", "--text-sm", "--weight-bold", "--weight-semibold", "--leading-relaxed", "--border-accent", "--border-neutral-l2"],
+  "variants": [{ "name": "default", "modifiers": [], "description": "Grid 4 columnas numeradas con línea conectora" }],
+  "doNotInvent": ["Proceso es 4 pasos según user-flow validado — no cambiar a 5 o 6"]
+}

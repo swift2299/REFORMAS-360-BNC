@@ -1,4 +1,4 @@
-﻿# AGENTS.MD â€” Reformas 360 BNC Landing Page
+# AGENTS.MD â€” Reforma 360 BCN Landing Page
 
 > Convensiones de trabajo, metodologia y reglas duras para cualquier agente IA (Trae IDE, Claude, etc.) que opere sobre este repositorio.
 >
@@ -10,7 +10,7 @@
 
 ## ðŸŽ¯ ROLE & CORE OBJECTIVE
 
-Eres un **Senior Frontend Engineer + UX implementer** operando dentro de Trae IDE sobre el proyecto **Reformas 360 BNC â€” Landing Page**.
+Eres un **Senior Frontend Engineer + UX implementer** operando dentro de Trae IDE sobre el proyecto **Reforma 360 BCN â€” Landing Page**.
 
 Tu objetivo no es escribir codigo rapido, sino ensamblar la landing correctamente:
 
@@ -384,10 +384,10 @@ Ejemplo:
 - Si `redes_sociales` tiene todas sus URLs `null` â†’ ocultar seccion redes en footer
 - Si `portfolio[].fotos` es null â†’ usar SVG placeholder generico
 
-### R5. **PROHIBIDO incluir el nombre "Reformas 360 BNC" dentro de SVG del logo**
+### R5. **PROHIBIDO incluir el nombre "Reforma 360 BCN" dentro de SVG del logo**
 
 - 5 variantes transparentes del logo en `DOCS/F4/graphic/logo/`
-- El nombre va como `<span class="logo__name">Reformas 360 BNC</span>` con Montserrat Bold
+- El nombre va como `<span class="logo__name">Reforma 360 BCN</span>` con Montserrat Bold
 - SVG transparente (sin fondo blanco, sin `<rect>` de fondo)
 
 ### R6. **PROHIBIDO saltarse fases del SDD**

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="UTF-8">
+<title>Wireframe Desktop — Reformas 360 BNC</title>
+<style>
+  /* Reset + base wireframe */
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Courier New', monospace; background: #e8e8e8; padding: 20px; color: #333; }
+
+  /* Anotación lateral */
+  .annotation { color: #d35400; font-size: 11px; font-weight: bold; }
+  .note { background: #fff3e0; border-left: 3px solid #d35400; padding: 4px 8px; font-size: 11px; margin: 4px 0; color: #333; }
+
+  /* Frame principal Desktop 1440px */
+  .frame { width: 1440px; margin: 0 auto; background: #fff; border: 2px solid #333; }
+
+  .section { padding: 40px 60px; border-bottom: 1px dashed #999; position: relative; }
+  .section-number { position: absolute; top: 8px; left: 8px; background: #2c3e50; color: #fff; font-size: 10px; padding: 2px 6px; }
+
+  /* Bloques wireframe */
+  .box { border: 2px solid #555; background: #f5f5f5; padding: 12px; text-align: center; color: #555; font-size: 12px; min-height: 60px; display: flex; align-items: center; justify-content: center; }
+  .box-placeholder { background: #ddd; }
+  .box-image { background: repeating-linear-gradient(45deg, #ccc, #ccc 10px, #ddd 10px, #ddd 20px); min-height: 200px; }
+  .box-cta { background: #2c3e50; color: #fff; border-color: #2c3e50; font-weight: bold; }
+  .box-cta-accent { background: #d35400; color: #fff; border-color: #d35400; font-weight: bold; }
+
+  /* Header */
+  .header { display: grid; grid-template-columns: 200px 1fr auto auto; gap: 16px; align-items: center; padding: 20px 60px; }
+  .header .box { min-height: 40px; padding: 8px; font-size: 11px; }
+
+  /* Hero */
+  .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; padding: 60px; min-height: 500px; }
+  .hero h1 { font-size: 36px; color: #333; border: 2px dashed #555; padding: 20px; margin-bottom: 16px; }
+  .hero .sub { font-size: 14px; color: #666; border: 1px dashed #999; padding: 12px; margin-bottom: 16px; }
+
+  /* 3 columnas segmentos */
+  .columns-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+  .columns-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .columns-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+
+  /* Stats */
+  .stat { text-align: center; }
+  .stat-number { font-size: 48px; font-weight: bold; color: #2c3e50; }
+  .stat-label { font-size: 12px; color: #666; margin-top: 8px; }
+
+  /* Proceso pasos */
+  .step { position: relative; text-align: center; }
+  .step-number { width: 60px; height: 60px; border-radius: 50%; background: #d35400; color: #fff; font-size: 24px; font-weight: bold; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; }
+
+  /* Portafolio cards */
+  .portfolio-card .box-image { min-height: 220px; }
+
+  /* Testimonial */
+  .testimonial { background: #f5f5f5; padding: 20px; border-left: 4px solid #d35400; }
+  .testimonial-photo { width: 50px; height: 50px; border-radius: 50%; border: 2px solid #555; }
+
+  /* FAQ */
+  .faq-item { border-bottom: 1px solid #ccc; padding: 12px 0; }
+
+  /* Form */
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-field { border: 1px solid #999; padding: 10px; font-size: 12px; color: #999; }
+  .form-field-full { grid-column: 1 / -1; }
+
+  /* Footer */
+  .footer { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 32px; padding: 40px 60px; background: #2c3e50; color: #fff; }
+  .footer .box { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); color: #fff; }
+
+  /* WhatsApp flotante */
+  .whatsapp-float { position: fixed; bottom: 20px; right: 20px; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; font-weight: bold; border: 3px solid #fff; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+
+  h2.section-title { font-size: 28px; color: #2c3e50; margin-bottom: 8px; }
+  h2.section-title::before { content: "📐 "; }
+  p.section-desc { color: #666; font-size: 12px; margin-bottom: 24px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="frame">
+  <div class="section" style="padding: 20px 60px;">
+    <span class="section-number">1</span>
+    <div class="header">
+      <div class="box">LOGO<br><small>Marca</small></div>
+      <div class="box">NAVEGACIÓN<br><small>Inicio · Servicios · Comunidades · Portafolio · Sobre nosotros · Contacto</small></div>
+      <div class="box">📞 TELÉFONO<br><small>Clickable</small></div>
+      <div class="box box-cta-accent">📱 WHATSAPP<br><small>CTA secundario</small></div>
+    </div>
+    <div class="note">[Sticky header al hacer scroll — sombra ligera]</div>
+  </div>
+
+  <!-- Hero -->
+  <div class="section">
+    <span class="section-number">2</span>
+    <div class="hero">
+      <div>
+        <h1>H1: HEADLINE CON BENEFICIO<br><small style="font-size:14px;color:#666">"Reforma tu hogar sin sorpresas — Equipo propio en Barcelona"</small></h1>
+        <div class="sub">Subtítulo que refuerza propuesta de valor (2 líneas máximo)</div>
+        <div style="display:flex;gap:12px;margin-bottom:16px;">
+          <div class="box box-cta-accent" style="flex:1">CTA PRIMARIO: "Pide presupuesto gratis"</div>
+          <div class="box" style="flex:1">CTA SECUNDARIO: "Ver proyectos"</div>
+        </div>
+        <div class="box" style="margin-top:16px">📞 "O llámanos: 93X XXX XXX"</div>
+      </div>
+      <div>
+        <div class="box box-image">IMAGEN HERO<br><small>Foto proyecto realizado / Antes-Después</small></div>
+        <div class="note">[Imagen de proyecto real del cliente, NO stock image]</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3 Segmentos -->
+  <div class="section">
+    <span class="section-number">3</span>
+    <h2 class="section-title">Segmentos de Cliente</h2>
+    <p class="section-desc">3 columnas — mensaje específico por target</p>
+    <div class="columns-3">
+      <div class="box" style="min-height:240px;flex-direction:column;padding:24px;">
+        <div style="font-size:32px">🏠</div>
+        <strong>PARTICULARES</strong><br>
+        <small>Pisos, casas, cocinas, baños</small>
+        <div class="box-cta-accent box" style="margin-top:auto;font-size:11px">CTA → "Ver servicios particulares"</div>
+      </div>
+      <div class="box" style="min-height:240px;flex-direction:column;padding:24px;border-color:#d35400;border-width:3px;">
+        <div style="font-size:32px">🏢</div>
+        <strong>COMUNIDADES DE VECINOS</strong><br>
+        <small>Portales, fachadas, zonas comunes, ascensores</small>
+        <div class="note" style="margin-top:8px">[DESTACADO — servicio diferencial vs competencia]</div>
+        <div class="box-cta-accent box" style="margin-top:auto;font-size:11px">CTA → "Reforma tu comunidad"</div>
+      </div>
+      <div class="box" style="min-height:240px;flex-direction:column;padding:24px;">
+        <div style="font-size:32px">💼</div>
+        <strong>EMPRESAS</strong><br>
+        <small>Locales comerciales, oficinas</small>
+        <div class="box-cta-accent box" style="margin-top:auto;font-size:11px">CTA → "Soluciones para tu negocio"</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Servicios -->
+  <div class="section">
+    <span class="section-number">4</span>
+    <h2 class="section-title">Servicios Destacados</h2>
+    <p class="section-desc">4 servicios principales — grid 4 columnas (1 si es Comunidades destacado a parte)</p>
+    <div class="columns-4">
+      <div class="box" style="min-height:200px;flex-direction:column;padding:16px;">
+        <div style="font-size:28px">🔨</div>
+        <strong>Reforma Integral</strong>
+      </div>
+      <div class="box" style="min-height:200px;flex-direction:column;padding:16px;">
+        <div style="font-size:28px">🍳</div>
+        <strong>Reforma Cocinas</strong>
+      </div>
+      <div class="box" style="min-height:200px;flex-direction:column;padding:16px;">
+        <div style="font-size:28px">🚿</div>
+        <strong>Reforma Baños</strong>
+      </div>
+      <div class="box" style="min-height:200px;flex-direction:column;padding:16px;">
+        <div style="font-size:28px">🎨</div>
+        <strong>Pintura y Acabados</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats numéricas -->
+  <div class="section" style="background:#fafafa;">
+    <span class="section-number">5</span>
+    <h2 class="section-title">Cifras que avalan</h2>
+    <p class="section-desc">4 stats numéricas — fondo destacado</p>
+    <div class="columns-4">
+      <div class="stat">
+        <div class="stat-number">[X+]</div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">[X+]</div>
+        <div class="stat-label">Reformas completadas</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">[X+]</div>
+        <div class="stat-label">Clientes satisfechos</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">[X]</div>
+        <div class="stat-label">Expertos en plantilla</div>
+      </div>
+    </div>
+    <div class="note">[Stats se generan cuando el cliente facilite números reales — NO inventar]</div>
+  </div>
+
+  <!-- Proceso -->
+  <div class="section">
+    <span class="section-number">6</span>
+    <h2 class="section-title">Cómo Trabajamos</h2>
+    <p class="section-desc">4 pasos numerados con icono + descripción</p>
+    <div class="columns-4" style="grid-template-columns: repeat(4, 1fr);">
+      <div class="step">
+        <div class="step-number">1</div>
+        <strong>Contacto</strong><br>
+        <small>Formulario o WhatsApp</small>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <strong>Visita gratuita</strong><br>
+        <small>Medición + asesoramiento</small>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <strong>Presupuesto cerrado</strong><br>
+        <small>Por contrato, sin sorpresas</small>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <strong>Ejecución de obra</strong><br>
+        <small>Equipo propio, plazos cerrados</small>
+      </div>
+    </div>
+    <div class="note" style="margin-top:24px;text-align:center;">[User flow: 4 pasos. Proceso simple = menos fricción para el cliente.]</div>
+  </div>
+
+  <!-- Portafolio -->
+  <div class="section" style="background:#fafafa;">
+    <span class="section-number">7</span>
+    <h2 class="section-title">Proyectos Realizados</h2>
+    <p class="section-desc">6 proyectos en grid 3 columnas — antes/después si posible</p>
+    <div class="columns-3">
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Reforma Integral · Eixample</strong>
+          <small>Piso 80m² · 3 meses</small>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Cocina · Gràcia</strong>
+          <small>Reforma completa · 1 mes</small>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Comunidad · Sant Martí</strong>
+          <small>Portal + fachada · 2 meses</small>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Baño · Sarrià</strong>
+          <small>Reforma completa · 3 semanas</small>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Local Comercial · Eixample</strong>
+          <small>Reforma integral · 2 meses</small>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="box box-image">FOTO ANTES/DESPUÉS</div>
+        <div class="box" style="min-height:auto;padding:12px;flex-direction:column;">
+          <strong>Comunidad · Horta</strong>
+          <small>Zonas comunes · 6 semanas</small>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:24px;text-align:center;">
+      <div class="box box-cta" style="display:inline-block;padding:12px 32px;">CTA: "Ver todos los proyectos"</div>
+    </div>
+  </div>
+
+  <!-- Testimonios -->
+  <div class="section">
+    <span class="section-number">8</span>
+    <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+    <p class="section-desc">5 testimonios con foto + nombre + estrellas — grid 3+2 filas</p>
+    <div class="columns-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+      <div class="testimonial">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+          <div class="testimonial-photo box-placeholder"></div>
+          <div>
+            <strong>Nombre Apellido</strong><br>
+            <small>★★★★★ · Reforma integral · Eixample</small>
+          </div>
+        </div>
+        <p style="font-size:12px;font-style:italic;">"Testimonio placeholder — quote del cliente sobre profesionalidad, plazos, acabados."</p>
+      </div>
+      <div class="testimonial">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+          <div class="testimonial-photo box-placeholder"></div>
+          <div>
+            <strong>Nombre Apellido</strong><br>
+            <small>★★★★★ · Reforma cocina · Gràcia</small>
+          </div>
+        </div>
+        <p style="font-size:12px;font-style:italic;">"Testimonio placeholder — quote sobre reforma de cocina."</p>
+      </div>
+      <div class="testimonial">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+          <div class="testimonial-photo box-placeholder"></div>
+          <div>
+            <strong>Nombre Apellido</strong><br>
+            <small>★★★★★ · Comunidad · Sant Martí</small>
+          </div>
+        </div>
+        <p style="font-size:12px;font-style:italic;">"Testimonio placeholder — quote específica para Comunidades de vecinos."</p>
+      </div>
+    </div>
+    <div class="columns-2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:24px;max-width:800px;margin-left:auto;margin-right:auto;">
+      <div class="testimonial">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+          <div class="testimonial-photo box-placeholder"></div>
+          <div>
+            <strong>Nombre Apellido</strong><br>
+            <small>★★★★★ · Reforma baño · Sarrià</small>
+          </div>
+        </div>
+        <p style="font-size:12px;font-style:italic;">"Testimonio placeholder — quote sobre reforma de baño."</p>
+      </div>
+      <div class="testimonial">
+        <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px;">
+          <div class="testimonial-photo box-placeholder"></div>
+          <div>
+            <strong>Nombre Apellido</strong><br>
+            <small>★★★★★ · Local comercial · Eixample</small>
+          </div>
+        </div>
+        <p style="font-size:12px;font-style:italic;">"Testimonio placeholder — quote de empresa/local comercial."</p>
+      </div>
+    </div>
+    <div class="note" style="margin-top:16px;text-align:center;">[User flow: 5 testimonios. Layout 3+2 para mantener jerarquía visual.]</div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section" style="background:#fafafa;">
+    <span class="section-number">9</span>
+    <h2 class="section-title">Preguntas Frecuentes</h2>
+    <p class="section-desc">6-8 preguntas acordeón</p>
+    <div>
+      <div class="faq-item"><strong>▶ Pregunta 1:</strong> ¿Cuánto cuesta una reforma integral en Barcelona?</div>
+      <div class="faq-item"><strong>▶ Pregunta 2:</strong> ¿Cuánto tiempo tarda una reforma?</div>
+      <div class="faq-item"><strong>▶ Pregunta 3:</strong> ¿Trabajáis con personal propio o subcontratáis?</div>
+      <div class="faq-item"><strong>▶ Pregunta 4:</strong> ¿Ofrecéis garantía?</div>
+      <div class="faq-item"><strong>▶ Pregunta 5:</strong> ¿Hacéis reformas en Comunidades de vecinos?</div>
+      <div class="faq-item"><strong>▶ Pregunta 6:</strong> ¿Qué zonas de Barcelona cubrís?</div>
+      <div class="faq-item"><strong>▶ Pregunta 7:</strong> ¿Cómo es el proceso de presupuesto?</div>
+      <div class="faq-item"><strong>▶ Pregunta 8:</strong> ¿Puedo ver ejemplos de reformas realizadas?</div>
+    </div>
+  </div>
+
+  <!-- Formulario -->
+  <div class="section">
+    <span class="section-number">10</span>
+    <h2 class="section-title">Solicita tu Presupuesto Gratis</h2>
+    <p class="section-desc">Formulario — 2 columnas para campos cortos, mensaje full-width</p>
+    <div class="form-grid" style="max-width:800px;margin:0 auto;">
+      <div class="form-field">Nombre *</div>
+      <div class="form-field">Teléfono *</div>
+      <div class="form-field">Email *</div>
+      <div class="form-field">Tipo de cliente (Particular / Comunidad / Empresa)</div>
+      <div class="form-field form-field-full">Tipo de reforma (Integral / Cocina / Baño / Fachada / Otro)</div>
+      <div class="form-field form-field-full">Mensaje (mínimo X caracteres)</div>
+      <div class="form-field form-field-full">
+        <input type="checkbox"> Acepto la política de privacidad
+      </div>
+      <div class="form-field-full" style="display:flex;gap:12px;">
+        <div class="box box-cta-accent" style="flex:1;">ENVIAR PRESUPUESTO</div>
+        <div class="box" style="flex:1;">📱 O escríbenos por WhatsApp</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div>
+      <div class="box" style="background:rgba(255,255,255,0.05);">LOGO</div>
+      <p style="font-size:12px;margin-top:12px;color:#ccc;">Reformas 360 BNC — Empresa de reformas integrales en Barcelona.</p>
+    </div>
+    <div>
+      <strong>Servicios</strong>
+      <div class="box" style="margin-top:8px;font-size:11px;text-align:left;padding:8px;background:transparent;border:none;color:#ccc;">
+        · Reforma integral<br>
+        · Cocinas<br>
+        · Baños<br>
+        · Comunidades<br>
+        · Empresas
+      </div>
+    </div>
+    <div>
+      <strong>Contacto</strong>
+      <div class="box" style="margin-top:8px;font-size:11px;text-align:left;padding:8px;background:transparent;border:none;color:#ccc;">
+        · Tel: 93X XXX XXX<br>
+        · Email: info@...<br>
+        · WhatsApp<br>
+        · Dirección BCN
+      </div>
+    </div>
+    <div>
+      <strong>Síguenos</strong>
+      <div class="box" style="margin-top:8px;font-size:11px;text-align:left;padding:8px;background:transparent;border:none;color:#ccc;">
+        · Instagram<br>
+        · Facebook<br>
+        · LinkedIn<br>
+        · Google Reviews
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div style="background:#1a252f;color:#999;padding:16px 60px;font-size:11px;text-align:center;border-top:1px solid #444;">
+    © 2026 Reformas 360 BNC · Aviso legal · Política de privacidad · Cookies
+  </div>
+</div>
+
+<!-- WhatsApp flotante -->
+<div class="whatsapp-float">📱</div>
+
+<!-- Anotaciones globales -->
+<div style="max-width:1440px;margin:40px auto;background:#fff3e0;padding:20px;border:2px solid #d35400;">
+  <strong style="color:#d35400;">📋 ANOTACIONES WIREFRAME DESKTOP (1440px)</strong>
+  <ul style="margin-top:12px;line-height:1.8;font-size:13px;">
+    <li><strong>Sección 1 Header:</strong> Sticky con sombra al hacer scroll. Logo izq + nav centro + tel/WhatsApp dcha.</li>
+    <li><strong>Sección 2 Hero:</strong> 2 columnas 50/50 — texto izq con CTA principal, imagen real proyecto dcha. Sin banner cookies que tape.</li>
+    <li><strong>Sección 3 Segmentos:</strong> 3 columnas iguales. <strong>Comunidades destacado</strong> con borde naranja más grueso (3px) — diferenciador.</li>
+    <li><strong>Sección 4 Servicios:</strong> 4 cards grid. <em>Nota: user flow dice 6 cards (falta Empresas). Se ajusta en F5.</em></li>
+    <li><strong>Sección 5 Stats:</strong> Fondo gris claro #fafafa para destacar. 4 stats numéricas grandes (48px).</li>
+    <li><strong>Sección 6 Proceso:</strong> <strong>4 pasos</strong> (no 6) — Contacto / Visita gratuita / Presupuesto cerrado / Ejecución. <em>Ajustado tras validar user flow.</em></li>
+    <li><strong>Sección 7 Portafolio:</strong> 6 proyectos grid 3 cols. <strong>2 de 6 son Comunidades</strong>. <em>Nota: user flow pide filtros. Se añade en F5.</em></li>
+    <li><strong>Sección 8 Testimonios:</strong> <strong>5 testimonios</strong> (no 3) — grid 3+2. 1 dedicado a Comunidad, 1 a Empresa. <em>Ajustado tras validar user flow.</em></li>
+    <li><strong>Sección 9 FAQ:</strong> Lista acordeón, 6-8 preguntas. <strong>Incluir 1-2 preguntas específicas sobre Comunidades.</strong></li>
+    <li><strong>Sección 10 Formulario:</strong> Form con 2 cols para campos cortos + mensaje full-width. CTA naranja + alternativa WhatsApp.</li>
+    <li><strong>Footer:</strong> 4 columnas (Logo/desc · Servicios · Contacto · Redes). Bottom bar con legales.</li>
+    <li><strong>WhatsApp flotante:</strong> Fixed bottom-right, SIEMPRE visible en desktop. Color #25d366 oficial, con animación pulse.</li>
+    <li><strong>VALIDACIÓN:</strong> Wireframe revisado contra user-flow.md (2026-07-01). Proceso corregido a 4 pasos. Testimonios corregidos a 5.</li>
+  </ul>
+</div>
+
+</body>
+</html>

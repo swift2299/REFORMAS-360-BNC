@@ -1,4 +1,4 @@
-# Logo — Reformas 360 BNC
+# Logo — Reforma 360 BCN
 
 **Estado**: ✅ APROBADO por cliente (2026-07-01)
 **Convención**: usar las 5 variantes transparentes según el fondo donde se coloque
@@ -14,7 +14,7 @@
 | `logo-symbol--orange.svg` | **Orange** — destacar el acento naranja (CTAs, badges) | `#ffffff` blanco | `#d35400` naranja accent | `#d35400` naranja accent |
 | `logo-symbol--negative.svg` | **Negative completo** — inversión pura de los 3 colores | `#d35400` naranja accent | `#ffffff` blanco | `#2c3e50` azul brand |
 
-**Regla de oro**: nombre "Reformas 360 BNC" siempre como HTML `<span>` con Montserrat Bold — **NUNCA** dentro del SVG.
+**Regla de oro**: nombre "Reforma 360 BCN" siempre como HTML `<span>` con Montserrat Bold — **NUNCA** dentro del SVG.
 
 **Regla crítica de transparencia**: Los 5 SVG son **completamente transparentes** (sin fondo blanco). Solo contienen las formas visibles del símbolo en 2 colores sólidos. Esto permite que el logo se **mezcle con el fondo** donde se coloque, sin mostrar un rectángulo blanco detrás.
 
@@ -25,8 +25,8 @@ Fondos blancos o claros (`--bg-surface`, secciones claras de la landing).
 
 ```
 <a href="/" class="logo">
-  <img src="graphic/logo/logo-symbol.svg" alt="Reformas 360 BNC" class="logo__symbol">
-  <span class="logo__name">Reformas 360 BNC</span>
+  <img src="graphic/logo/logo-symbol.svg" alt="Reforma 360 BCN" class="logo__symbol">
+  <span class="logo__name">Reforma 360 BCN</span>
 </a>
 ```
 
@@ -35,8 +35,8 @@ Sobre el azul oscuro de la marca (`--bg-brand #374d63`). El símbolo blanco + el
 
 ```
 <a href="/" class="logo">
-  <img src="graphic/logo/logo-symbol--inverted.svg" alt="Reformas 360 BNC" class="logo__symbol">
-  <span class="logo__name">Reformas 360 BNC</span>
+  <img src="graphic/logo/logo-symbol--inverted.svg" alt="Reforma 360 BCN" class="logo__symbol">
+  <span class="logo__name">Reforma 360 BCN</span>
 </a>
 ```
 
@@ -45,8 +45,8 @@ Sobre fondos muy oscuros o negros. Sin acento — todo blanco y el detalle inter
 
 ```
 <a href="/" class="logo">
-  <img src="graphic/logo/logo-symbol--white.svg" alt="Reformas 360 BNC" class="logo__symbol">
-  <span class="logo__name">Reformas 360 BNC</span>
+  <img src="graphic/logo/logo-symbol--white.svg" alt="Reforma 360 BCN" class="logo__symbol">
+  <span class="logo__name">Reforma 360 BCN</span>
 </a>
 ```
 
@@ -55,8 +55,8 @@ Cuando necesitas que el naranja destaque (botones hero, badges, sección "llamad
 
 ```
 <a href="/" class="logo">
-  <img src="graphic/logo/logo-symbol--orange.svg" alt="Reformas 360 BNC" class="logo__symbol">
-  <span class="logo__name">Reformas 360 BNC</span>
+  <img src="graphic/logo/logo-symbol--orange.svg" alt="Reforma 360 BCN" class="logo__symbol">
+  <span class="logo__name">Reforma 360 BCN</span>
 </a>
 ```
 
@@ -65,15 +65,15 @@ Inversión total de los 3 colores: el azul se vuelve naranja y viceversa. Para c
 
 ```
 <a href="/" class="logo">
-  <img src="graphic/logo/logo-symbol--negative.svg" alt="Reformas 360 BNC" class="logo__symbol">
-  <span class="logo__name">Reformas 360 BNC</span>
+  <img src="graphic/logo/logo-symbol--negative.svg" alt="Reforma 360 BCN" class="logo__symbol">
+  <span class="logo__name">Reforma 360 BCN</span>
 </a>
 ```
 
 ## Variantes responsive
 
 ### Header — Desktop (≥768px)
-Símbolo + nombre "Reformas 360 BNC" como texto HTML.
+Símbolo + nombre "Reforma 360 BCN" como texto HTML.
 Variante del SVG según fondo del header:
 - Header claro → `logo-symbol.svg`
 - Header oscuro → `logo-symbol--inverted.svg`
@@ -82,7 +82,7 @@ Variante del SVG según fondo del header:
 Solo el símbolo (el nombre se oculta con CSS).
 
 ### Footer
-Solo el símbolo (el nombre "Reformas 360 BNC" ya aparece en la sección de marca del footer).
+Solo el símbolo (el nombre "Reforma 360 BCN" ya aparece en la sección de marca del footer).
 Variante según fondo del footer:
 - Footer claro → `logo-symbol.svg`
 - Footer oscuro (`--bg-brand`) → `logo-symbol--inverted.svg`
@@ -135,4 +135,4 @@ Solo el símbolo. Generar PNGs desde la variante `logo-symbol.svg` para los tama
 - **No redimensionar el SVG manualmente** — usar CSS `width`/`height`
 - **No cambiar los colores del SVG inline** — usar la variante adecuada
 - **No añadir efectos** (drop-shadow, filtros) directamente al SVG — usar CSS wrapper
-- **El nombre de la empresa NUNCA va dentro del SVG** — siempre como `<span class="logo__name">Reformas 360 BNC</span>` con la tipografía Montserrat Bold
+- **El nombre de la empresa NUNCA va dentro del SVG** — siempre como `<span class="logo__name">Reforma 360 BCN</span>` con la tipografía Montserrat Bold

@@ -8,18 +8,18 @@
     "nota": "MOCK Sprint i18n — pendiente de traductor profesional en F7. Reemplazar antes de publicar."
   },
   "meta": {
-    "siteTitle": "Reformas 360 BNC",
+    "siteTitle": "Reforma 360 BCN",
     "siteSubtitle": "Empresa de reformas integrales en Barcelona",
     "metaDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. Expertos en Comunidades. Presupuesto gratis.",
-    "ogTitle": "Reformas Integrales en Barcelona | Reformas 360 BNC",
+    "ogTitle": "Reformas Integrales en Barcelona | Reforma 360 BCN",
     "ogDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
-    "twitterTitle": "Reformas Integrales en Barcelona | Reformas 360 BNC",
+    "twitterTitle": "Reformas Integrales en Barcelona | Reforma 360 BCN",
     "twitterDescription": "Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita."
   },
   "header": {
     "skipLink": "Saltar al contenido principal",
-    "logoName": "Reformas 360 BNC",
-    "logoAriaLabel": "Reformas 360 BNC — Inicio",
+    "logoName": "Reforma 360 BCN",
+    "logoAriaLabel": "Reforma 360 BCN — Inicio",
     "nav": {
       "segmentos": "Soluciones",
       "servicios": "Servicios",
@@ -294,8 +294,8 @@
     "privacidadHref": "/legal/es/politica-privacidad.html"
   },
   "footer": {
-    "copyright": "© 2026 Reformas 360 BNC. Todos los derechos reservados.",
-    "logoAriaLabel": "Reformas 360 BNC — Inicio",
+    "copyright": "© 2026 Reforma 360 BCN. Todos los derechos reservados.",
+    "logoAriaLabel": "Reforma 360 BCN — Inicio",
     "cols": {
       "servicios": {
         "title": "Servicios",
@@ -320,7 +320,7 @@
       "contacto": {
         "title": "Contacto",
         "telefono": "+34 93 123 45 67",
-        "email": "info@reformas360bnc.com",
+        "email": "info@reforma360bcn.com",
         "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
         "horario": "L-V 9:00-18:00, S 10:00-14:00"
       }

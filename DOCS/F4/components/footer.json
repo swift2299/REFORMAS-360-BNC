@@ -36,7 +36,7 @@
     },
     "selectionRule": "el footer usa fondo --bg-brand → usar --inverted.svg para máximo contraste",
     "svgAsset": "graphic/logo/logo-symbol.svg",
-    "altText": "Reformas 360 BNC"
+    "altText": "Reforma 360 BCN"
   },
   "variants": [
     { "name": "default", "modifiers": [], "description": "Footer 4 columnas: brand + servicios + contacto + redes" }
@@ -44,6 +44,6 @@
   "doNotInvent": [
     "No cambiar bg-brand por otro color",
     "Los iconos de redes son SVG locales en graphic/icons/",
-    "En footer usar solo el símbolo (sin texto 'Reformas 360 BNC')"
+    "En footer usar solo el símbolo (sin texto 'Reforma 360 BCN')"
   ]
 }

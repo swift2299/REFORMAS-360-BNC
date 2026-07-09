@@ -1,5 +1,5 @@
 /**
- * components.css — Reformas 360 BNC Design System
+ * components.css — Reforma 360 BCN Design System
  * Clases .ds-* para todos los componentes del proyecto.
  * Cada clase consume tokens de theme/tokens.css — NO usar hex hardcoded.
  * Importar: tokens.css PRIMERO, luego scaffold.css, luego este archivo.

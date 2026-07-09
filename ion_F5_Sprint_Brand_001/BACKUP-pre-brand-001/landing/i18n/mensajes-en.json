@@ -1,0 +1,357 @@
+{
+  "empresa": {
+    "tagline": "Renovate your home with no surprises — In-house team in Barcelona"
+  },
+  "_meta": {
+    "idioma": "en",
+    "version": "1.0",
+    "nota": "MOCK Sprint i18n — pending professional translator in F7. Replace before publishing."
+  },
+  "meta": {
+    "siteTitle": "Reformas 360 BNC",
+    "siteSubtitle": "Full renovation company in Barcelona",
+    "metaDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty. Specialists in Homeowners Associations. Free quote.",
+    "ogTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "ogDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty.",
+    "twitterTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "twitterDescription": "Full renovation company in Barcelona. In-house team and written warranty."
+  },
+  "header": {
+    "skipLink": "Skip to main content",
+    "logoName": "Reformas 360 BNC",
+    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "nav": {
+      "segmentos": "Solutions",
+      "servicios": "Services",
+      "portfolio": "Projects",
+      "proceso": "Process",
+      "faq": "FAQ",
+      "contacto": "Contact"
+    },
+    "ctaLabel": "Free quote",
+    "hamburgerOpen": "Open menu",
+    "hamburgerClose": "Close menu",
+    "drawerLabel": "Navigation menu",
+    "drawerEmpty": "Sprint 02: drawer populated",
+    "drawerMenuLabel": "Main menu",
+    "drawerCloseAriaLabel": "Close menu",
+    "drawerCloseLabel": "Menu",
+    "langSelectorLabel": "Change language",
+    "langOptionEs": "Castellano",
+    "langOptionCa": "Català",
+    "langOptionEn": "English"
+  },
+  "hero": {
+    "title": "Renovate your home without surprises",
+    "empty": "Sprint 02: H1 + subclaim + 2 CTAs + 16/9 placeholder image",
+    "eyebrow": "In-house team in Barcelona since 2014",
+    "kickerNumber": "347",
+    "kickerLabel": "renovations delivered in Barcelona",
+    "badges": {
+      "0": "Fixed quote",
+      "1": "Written warranty",
+      "2": "In-house team",
+      "3": "No middlemen"
+    },
+    "subtitle": "Over 12 years and 347 renovations in Barcelona. Fixed quote, written warranty and in-house team.",
+    "ctaPrimary": "Request a free quote",
+    "ctaSecondary": "See completed projects",
+    "imageAlt": "Renovation project image"
+  },
+  "segmentos": {
+    "title": "Solutions for every type of client",
+    "subtitle": "We tailor every renovation to your reality: home, community or business.",
+    "items": {
+      "particulares": {
+        "title": "Individuals",
+        "desc": "Full renovation of flats and houses with a fixed quote and written deadlines.",
+        "cta": "See services"
+      },
+      "comunidades": {
+        "title": "Homeowners' associations",
+        "desc": "Portals, facades, lifts and common areas with proven experience.",
+        "cta": "See more",
+        "badge": "Featured service"
+      },
+      "empresas": {
+        "title": "Businesses and commercial premises",
+        "desc": "Renovation of offices and commercial premises without disrupting your activity.",
+        "cta": "See services"
+      }
+    }
+  },
+  "servicios": {
+    "title": "Our services",
+    "subtitle": "We cover the full renovation cycle, from project to key handover.",
+    "items": {
+      "reforma-integral": {
+        "title": "Full renovation",
+        "desc": "We transform your home with a fixed quote, project plan and site management."
+      },
+      "reforma-cocinas": {
+        "title": "Kitchen renovation",
+        "desc": "Design, demolition, installations and furniture. Functional, stylish kitchens."
+      },
+      "reforma-banos": {
+        "title": "Bathroom renovation",
+        "desc": "New layout, new sanitaryware, taps and high-quality wall and floor finishes."
+      },
+      "pintura-acabados": {
+        "title": "Painting and finishes",
+        "desc": "Wall levelling, interior and exterior painting, wallpaper and microcement."
+      },
+      "comunidades": {
+        "title": "Homeowners' association renovation",
+        "desc": "Portals, facades, roofs, lifts and common areas with all permits in place."
+      },
+      "empresas": {
+        "title": "Business renovation",
+        "desc": "Offices, commercial premises and warehouses planned around your business."
+      }
+    }
+  },
+  "stats": {
+    "title": "Our track record",
+    "anos_experiencia": "years of experience",
+    "reformas_completadas": "completed renovations",
+    "clientes_satisfechos": "satisfied clients",
+    "equipo_en_plantilla": "professionals"
+  },
+  "proceso": {
+    "title": "How we work",
+    "subtitle": "A clear process, with fixed deadlines and constant communication in every stage.",
+    "steps": {
+      "1": {
+        "title": "Contact",
+        "desc": "Call us, message us on WhatsApp or use the form. We reply in less than 24 hours."
+      },
+      "2": {
+        "title": "Free visit",
+        "desc": "We visit your home or premises, take measurements and assess the current state."
+      },
+      "3": {
+        "title": "Fixed quote",
+        "desc": "We deliver a detailed written quote in 48-72h, with no surprises."
+      },
+      "4": {
+        "title": "Execution",
+        "desc": "Our in-house team carries out the work with fixed deadlines and a written warranty."
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Completed projects",
+    "subtitle": "A selection of recent renovations in Barcelona and the metropolitan area.",
+    "filtersAriaLabel": "Filter projects by category",
+    "filters": {
+      "todos": "All",
+      "particulares": "Individuals",
+      "comunidades": "Homeowners' associations",
+      "cocinas": "Kitchens",
+      "banos": "Bathrooms",
+      "empresas": "Businesses"
+    },
+    "types": {
+      "reforma-integral": "Full renovation",
+      "reforma-cocinas": "Kitchen renovation",
+      "reforma-banos": "Bathroom renovation",
+      "pintura-acabados": "Painting and finishes",
+      "comunidades": "Homeowners' associations",
+      "empresas": "Businesses"
+    },
+    "items": {
+      "1": {
+        "title": "Full renovation in Eixample",
+        "desc": "Full renovation of an 85m² flat with day-area reconfiguration and updated installations.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "8 weeks"
+      },
+      "2": {
+        "title": "Open kitchen in Gràcia",
+        "desc": "Kitchen renovation with wall removal, central island and integrated appliances.",
+        "zona": "Gràcia, Barcelona",
+        "duracion": "6 weeks"
+      },
+      "3": {
+        "title": "Portal and stairwell in Sant Martí",
+        "desc": "Portal renovation, LED lighting, mailboxes and finishes in a homeowners' association.",
+        "zona": "Sant Martí, Barcelona",
+        "duracion": "10 weeks"
+      },
+      "4": {
+        "title": "Main bathroom in Sarrià",
+        "desc": "Full bathroom renovation with shower tray, wall-hung sanitaryware and thermostatic taps.",
+        "zona": "Sarrià, Barcelona",
+        "duracion": "5 weeks"
+      },
+      "5": {
+        "title": "Creative office in Eixample",
+        "desc": "120m² office renovation with meeting room, open-space area and break zone.",
+        "zona": "Eixample, Barcelona",
+        "duracion": "7 weeks"
+      },
+      "6": {
+        "title": "Facade and roof in Sants",
+        "desc": "Facade refurbishment, roof insulation and accessibility improvements in a residential building.",
+        "zona": "Sants, Barcelona",
+        "duracion": "14 weeks"
+      }
+    },
+    "empty": "There are no projects in this category yet."
+  },
+  "testimonios": {
+    "title": "What our clients say",
+    "subtitle": "Real feedback from people who have already trusted us.",
+    "ratingAriaLabel": "5 stars out of 5",
+    "items": {
+      "1": {
+        "name": "María G.",
+        "service": "Full renovation · Eixample",
+        "quote": "We are very happy with the renovation. They met the agreed deadlines and the final finish is exactly what we expected."
+      },
+      "2": {
+        "name": "Jordi M.",
+        "service": "HOA renovation · Sant Martí",
+        "quote": "They renovated the building's portal and stairwell with great coordination with the neighbours. Highly recommended."
+      },
+      "3": {
+        "name": "Anna P.",
+        "service": "Kitchen renovation · Sarrià",
+        "quote": "The kitchen turned out beautiful. The team was very clean and respectful throughout the works."
+      },
+      "4": {
+        "name": "Carles F.",
+        "service": "Bathroom renovation · Gràcia",
+        "quote": "They renovated the bathroom in five weeks and the result is modern and very functional. Great service and professionalism."
+      },
+      "5": {
+        "name": "Laia S.",
+        "service": "Office renovation · Eixample",
+        "quote": "They adapted the renovation to our schedule so the practice could keep running. Everything turned out perfect."
+      },
+      "6": {
+        "name": "Sergio R.",
+        "service": "Painting & finishing · Sants",
+        "quote": "We hired them for painting and finishing to get the flat ready to move in. They were tidy, detail-oriented and met the deadline. The difference is noticeable, especially on walls and finishing touches."
+      }
+    }
+  },
+  "common": {
+    "ctaVerMas": "See more",
+    "ctaPedirPresupuesto": "Request a quote"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      { "question": "How much does a full renovation cost in Barcelona?", "answer": "The cost depends on the square metres, the current state of the home and the chosen finish quality. For an accurate quote we need a free measuring visit." },
+      { "question": "How long does a full renovation take?", "answer": "A full renovation of an 80m² apartment usually takes between 6 and 10 weeks, depending on the complexity." },
+      { "question": "Do you use your own staff or subcontractors?", "answer": "We use our own in-house team for the main trades (masonry, plumbing, electricity)." },
+      { "question": "Do you offer a warranty on the work?", "answer": "Yes. Written warranty of 2 years for bathroom and kitchen renovations, and 1 year for painting and finishing." },
+      { "question": "Do you work on Homeowners Associations?", "answer": "Yes, we are specialists in homeowners' association renovations: portals, facades, lift installations and common areas." },
+      { "question": "Which areas of Barcelona do you cover?", "answer": "The whole city of Barcelona and its metropolitan area: Eixample, Gràcia, Sarrià, Horta, Sant Martí, Sants." },
+      { "question": "What is the process to request a quote?", "answer": "1) Contact us by phone, WhatsApp or the form. 2) Free visit. 3) Fixed quote in 48-72h." },
+      { "question": "Can I see examples of renovations you have done?", "answer": "Yes. In our projects section you can see work done in different neighbourhoods of Barcelona." }
+    ]
+  },
+  "contacto": {
+    "title": "Request your free quote",
+    "subtitle": "We'll contact you in less than 24 hours. No commitment.",
+    "form": {
+      "help": "Fields marked with",
+      "helpSuffix": "are required.",
+      "labels": {
+        "nombre": "Name",
+        "telefono": "Phone",
+        "email": "Email",
+        "tipo": "Project type",
+        "mensaje": "Message"
+      },
+      "placeholders": {
+        "mensaje": "Tell us briefly about your project (optional)"
+      },
+      "errors": {
+        "required": "This field is required",
+        "email": "Please enter a valid email",
+        "telefono": "Please enter a valid phone (min. 9 digits)",
+        "privacidad": "You must accept the privacy policy"
+      },
+      "submitSending": "Sending...",
+      "success": "Request sent! We'll contact you within 24 hours.",
+      "submitLabel": "Send request",
+      "privacidadLabel": "I accept the {link}privacy policy{closeLink} {asterisk}",
+      "privacidadLabelPrefix": "I accept the",
+      "privacidadLabelLink": "privacy policy",
+      "tipoOptions": [
+        { "value": "", "label": "Select..." },
+        { "value": "integral", "label": "Full renovation" },
+        { "value": "cocina", "label": "Kitchen renovation" },
+        { "value": "bano", "label": "Bathroom renovation" },
+        { "value": "comunidad", "label": "Homeowners' Association renovation" },
+        { "value": "empresa", "label": "Commercial / office renovation" },
+        { "value": "otro", "label": "Other" }
+      ]
+    },
+    "privacidadHref": "/legal/en/privacy-policy.html"
+  },
+  "footer": {
+    "copyright": "© 2026 Reformas 360 BNC. All rights reserved.",
+    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "cols": {
+      "servicios": {
+        "title": "Services",
+        "items": {
+          "reforma-integral": "Full renovation",
+          "reforma-cocinas": "Kitchen renovation",
+          "reforma-banos": "Bathroom renovation",
+          "pintura-acabados": "Painting & finishes",
+          "comunidades": "HOA renovation",
+          "empresas": "Commercial renovation"
+        }
+      },
+      "empresa": {
+        "title": "Company",
+        "items": {
+          "proceso": "How we work",
+          "portfolio": "Projects",
+          "testimonios": "Testimonials",
+          "faq": "FAQ"
+        }
+      },
+      "contacto": {
+        "title": "Contact",
+        "telefono": "+34 93 123 45 67",
+        "email": "info@reformas360bnc.com",
+        "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
+        "horario": "Mon-Fri 9:00-18:00, Sat 10:00-14:00"
+      }
+    },
+    "social": {
+      "ariaLabel": "Social media"
+    },
+    "legal": {
+      "avisoLegal": "Legal notice",
+      "privacidad": "Privacy policy",
+      "cookies": "Cookies policy"
+    }
+  },
+  "floating": {
+    "backToTop": "Back to top",
+    "whatsappLabel": "Contact via WhatsApp",
+    "whatsappDefaultMessage": "Hello, I would like to request information about renovations in Barcelona. Can you help me?"
+  },
+  "404": {
+    "title": "404",
+    "subtitle": "Page not found. The URL you are looking for does not exist or has been moved.",
+    "back": "Back to home",
+    "contact": "Or contact us"
+  },
+  "tracking": {
+    "formSubmit": "form_submit (mock)",
+    "whatsappClick": "whatsapp_click"
+  },
+  "legalLinks": {
+    "avisoLegal": "/legal/es/aviso-legal.html",
+    "privacidad": "/legal/es/politica-privacidad.html",
+    "cookies": "/legal/es/politica-cookies.html"
+  }
+}

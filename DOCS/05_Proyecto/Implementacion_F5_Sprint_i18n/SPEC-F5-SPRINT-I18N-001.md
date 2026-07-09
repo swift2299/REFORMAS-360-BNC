@@ -1,6 +1,6 @@
-﻿# SPEC Â· F5 SPRINT i18n (001) â€” Infraestructura multiidioma
+# SPEC Â· F5 SPRINT i18n (001) â€” Infraestructura multiidioma
 
-> **Infraestructura i18n runtime + traducciÃ³n completa es/ca/en para toda la landing Reformas 360 BNC.**
+> **Infraestructura i18n runtime + traducciÃ³n completa es/ca/en para toda la landing Reforma 360 BCN.**
 >
 > Estado: **DRAFT v1** Â· Pendiente de aprobaciÃ³n Â· Antes de pasar a PLAN.
 
@@ -22,7 +22,7 @@
 
 ### 1.1 Problem statement
 
-Reformas 360 BNC es una empresa de Barcelona â€” opera en un mercado **naturalmente bilingÃ¼e (castellano + catalÃ¡n)** y aspira a captar turismo residencial/cliente internacional en inglÃ©s. Una landing sÃ³lo en castellano:
+Reforma 360 BCN es una empresa de Barcelona â€” opera en un mercado **naturalmente bilingÃ¼e (castellano + catalÃ¡n)** y aspira a captar turismo residencial/cliente internacional en inglÃ©s. Una landing sÃ³lo en castellano:
 
 - **Limita el alcance comercial** del SEO local (Google prioriza resultados en el idioma del usuario).
 - **Excluye al pÃºblico catalÃ¡n** como mercado primario (gran parte de la poblaciÃ³n barcelonesa consulta primero en `ca-ES`).
@@ -116,7 +116,7 @@ Una tarea se considera DONE solo si cumple TODAS:
 
 ### 2.1 Purpose (propÃ³sito)
 
-Implementar la **capa de internacionalizaciÃ³n (i18n)** de la landing Reformas 360 BNC como infraestructura **estable y retrocompatible** sobre la que los sprints futuros (Sprint 02 Header+Hero, Sprint 03 secciones, etc.) puedan aÃ±adir contenido multiidioma sin rehacer el sistema. Resultado: la misma landing renderizable en castellano, catalÃ¡n e inglÃ©s, con cambio en runtime, SEO multiidioma fuerte, y persistencia de elecciÃ³n.
+Implementar la **capa de internacionalizaciÃ³n (i18n)** de la landing Reforma 360 BCN como infraestructura **estable y retrocompatible** sobre la que los sprints futuros (Sprint 02 Header+Hero, Sprint 03 secciones, etc.) puedan aÃ±adir contenido multiidioma sin rehacer el sistema. Resultado: la misma landing renderizable en castellano, catalÃ¡n e inglÃ©s, con cambio en runtime, SEO multiidioma fuerte, y persistencia de elecciÃ³n.
 
 ### 2.2 Scope (alcance)
 
@@ -166,8 +166,8 @@ Lista exhaustiva de **claves i18n** que el sistema debe soportar tras Sprint 01.
   },
   "header": {
     "skipLink": "Saltar al contenido principal",
-    "logoName": "Reformas 360 BNC",
-    "logoAriaLabel": "Reformas 360 BNC â€” Inicio",
+    "logoName": "Reforma 360 BCN",
+    "logoAriaLabel": "Reforma 360 BCN â€” Inicio",
     "nav": {
       "segmentos": "Soluciones",
       "servicios": "Servicios",
@@ -256,7 +256,7 @@ Lista exhaustiva de **claves i18n** que el sistema debe soportar tras Sprint 01.
     }
   },
   "footer": {
-    "copyright": "Â© 2026 Reformas 360 BNC. Todos los derechos reservados."
+    "copyright": "Â© 2026 Reforma 360 BCN. Todos los derechos reservados."
   },
   "floating": {
     "backToTop": "Volver arriba",
@@ -276,7 +276,7 @@ Lista exhaustiva de **claves i18n** que el sistema debe soportar tras Sprint 01.
     "tracking": "whatsapp_click"
   },
   "metaDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita. Expertos en Comunidades. Presupuesto gratis.",
-  "ogTitle": "Reformas Integrales en Barcelona | Reformas 360 BNC",
+  "ogTitle": "Reformas Integrales en Barcelona | Reforma 360 BCN",
   "ogDescription": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita."
 }
 ```
@@ -287,10 +287,10 @@ Lista exhaustiva de **claves i18n** que el sistema debe soportar tras Sprint 01.
 - Schema JSON-LD: aÃ±adir `"inLanguage": "es"` (default). Para SEO mÃ¡ximo, se podrÃ­an aÃ±adir 3 schemas distintos pero esto es out of scope (un Ãºnico schema con `inLanguage` es suficiente para Sprint i18n).
 - `<link rel="alternate">` en `<head>`:
   ```html
-  <link rel="alternate" hreflang="es" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="ca" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="en" href="https://reformas360bnc.com/">
-  <link rel="alternate" hreflang="x-default" href="https://reformas360bnc.com/">
+  <link rel="alternate" hreflang="es" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="ca" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="en" href="https://reforma360bcn.com/">
+  <link rel="alternate" hreflang="x-default" href="https://reforma360bcn.com/">
   ```
 
 #### 2.3.3 External inputs
@@ -412,7 +412,7 @@ errorEl.textContent = window.AppI18n.t('contacto.form.errors.required');
 | Cambio | Comportamiento |
 |---|---|
 | `<html lang>` | Cambia dinÃ¡micamente al locale activo |
-| `<link rel="canonical">` | Se queda fijo en `https://reformas360bnc.com/` (misma URL para todos los idiomas; SEO sin prefijos es vÃ¡lido y mÃ¡s simple) |
+| `<link rel="canonical">` | Se queda fijo en `https://reforma360bcn.com/` (misma URL para todos los idiomas; SEO sin prefijos es vÃ¡lido y mÃ¡s simple) |
 | `<link rel="alternate" hreflang>` | 4 links estÃ¡ticos en `<head>` apuntando a la misma URL con `hreflang` distinto. NO necesitan cambiar en runtime |
 | Meta `description` | Cambia en runtime si tiene traducciÃ³n o se queda fija (decisiÃ³n Sprint) |
 | Schema JSON-LD `inLanguage` | `"es"` por defecto; en runtime se cambia al locale activo |

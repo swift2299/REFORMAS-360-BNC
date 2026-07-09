@@ -1,7 +1,7 @@
 # 3.3 User Flow / Flujo de Conversión
 
 > **Source of truth:** `DOCS/F3/user-flow.md`
-> **Proyecto:** Reformas 360 BNC
+> **Proyecto:** Reforma 360 BCN
 > **Fecha:** 2026-07-01
 > **Estado:** ✅ Completo
 
@@ -379,7 +379,7 @@ GOOGLE SEARCH
 ## Sitemap de conversión
 
 ```
-[PÁGINA: Landing Reformas 360 BNC]
+[PÁGINA: Landing Reforma 360 BCN]
 
 ├── Header
 │   ├── Logo → Home

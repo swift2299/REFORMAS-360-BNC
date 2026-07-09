@@ -1,5 +1,5 @@
 /**
- * i18n.js — Reformas 360 BNC · Sprint i18n (001)
+ * i18n.js — Reforma 360 BCN · Sprint i18n (001)
  * SPEC: SPEC-F5-SPRINT-I18N-001
  * PLAN: implementation-plan-F5-SPRINT-I18N-001.md (Phase 2 / T-02.1)
  * Autor: IA · 2026-07-04
@@ -27,7 +27,7 @@
   // ============= Config =============
   var SUPPORTED_LOCALES = ['es', 'ca', 'en'];
   var DEFAULT_LOCALE = 'es';
-  var STORAGE_KEY = 'reformas360bnc.locale';
+  var STORAGE_KEY = 'reforma360bcn.locale';
   var BASE_PATH = './i18n/';
   // Sprint 06: BCP-47 mapping para <html lang>
   var HTML_LANG_MAP = { es: 'es-ES', ca: 'ca-ES', en: 'en' };

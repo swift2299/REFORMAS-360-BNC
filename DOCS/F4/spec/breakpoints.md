@@ -1,4 +1,4 @@
-# Breakpoints — Reformas 360 BNC Design System
+# Breakpoints — Reforma 360 BCN Design System
 
 ## Definición de breakpoints
 

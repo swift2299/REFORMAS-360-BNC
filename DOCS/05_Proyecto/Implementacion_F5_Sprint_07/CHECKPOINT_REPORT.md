@@ -105,7 +105,7 @@ El botón "Presupuesto gratis" del header (`.site-header__cta`) se muestra en to
 **Viewport afectado:** tablet (768-1023px)
 
 **Descripción:**
-En tablet 768px el header se comprime: el nombre del logo "Reformas 360 BNC" se parte en dos líneas y los links del nav se hacen más pequeños.
+En tablet 768px el header se comprime: el nombre del logo "Reforma 360 BCN" se parte en dos líneas y los links del nav se hacen más pequeños.
 
 **Evidencia:** Screenshot capturado durante checkpoint muestra "Reformas" en una línea + "360 BNC" en otra línea, los nav links visiblemente más estrechos.
 

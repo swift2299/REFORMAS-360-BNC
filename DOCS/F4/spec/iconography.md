@@ -1,4 +1,4 @@
-# Iconografía — Reformas 360 BNC Design System
+# Iconografía — Reforma 360 BCN Design System
 
 ## Regla de oro
 

@@ -23,7 +23,7 @@
 | **R2** | Sin Tailwind. CSS puro con variables de `theme/tokens.css` | Inspección visual del CSS |
 | **R3** | Cero dependencias npm nuevas. Solo Google Fonts + VanillaTilt (si Sprint 03 lo requiere — no aplica) | `package.json` no se toca |
 | **R4** | Cero datos inventados. Todo desde `DOCS/F3/client-data.json`. `null` → placeholder + `<!-- PENDIENTE -->` | Diff manual vs `client-data.json` |
-| **R5** | Nombre del logo "Reformas 360 BNC" como `<span class="logo__name">` (no dentro del SVG) | Inspección HTML header (ya validado Sprint 02) |
+| **R5** | Nombre del logo "Reforma 360 BCN" como `<span class="logo__name">` (no dentro del SVG) | Inspección HTML header (ya validado Sprint 02) |
 | **R6** | No se salta fases SDD: este PLAN solo ejecuta RED → GREEN → REFACTOR → VERIFY | Checklist de fases |
 | **R7** | Cero emojis en código fuente (`landing/index.html`, `styles.css`, JS) | `grep -P '[\x{1F300}-\x{1F9FF}]' landing/index.html landing/css/styles.css landing/js/*.js` → 0 |
 | **R8** | `prefers-reduced-motion: reduce` desactiva TODA animación/transition | DevTools Rendering + manual |
@@ -1013,4 +1013,4 @@ SPEC-F5-SPRINT-03   →  PLAN-F5-SPRINT-03  →  (RED → GREEN → REFACTOR →
 
 ---
 
-*implementation-plan-F5-SPRINT-03 v1.0 DRAFT · 2026-07-04 · F5 Execute · Reformas 360 BNC Landing*
+*implementation-plan-F5-SPRINT-03 v1.0 DRAFT · 2026-07-04 · F5 Execute · Reforma 360 BCN Landing*

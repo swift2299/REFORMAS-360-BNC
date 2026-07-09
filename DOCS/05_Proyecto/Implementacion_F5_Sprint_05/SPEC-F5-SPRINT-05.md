@@ -1,4 +1,4 @@
-﻿# SPEC · F5 SPRINT 05 — Footer + Floating elements
+# SPEC · F5 SPRINT 05 — Footer + Floating elements
 
 > **Sprint desbloqueado tras Sprint 04 (FAQ + Form cerrados ✅). Implementa el footer completo con 4 columnas + redes sociales + legal, refina el WhatsApp flotante con animación pulse, y verifica el back-to-top.**
 
@@ -105,7 +105,7 @@ Sprint 01 puso como skeleton el footer + WhatsApp float + back-to-top. Sprint 04
     <div class="site-footer__grid">
       <!-- Columna 1: Brand + tagline + redes sociales -->
       <div class="site-footer__col site-footer__col--brand">
-        <a href="/" class="site-footer__logo" aria-label="Reformas 360 BNC — Inicio">
+        <a href="/" class="site-footer__logo" aria-label="Reforma 360 BCN — Inicio">
           <img src="/graphic/logo/logo-symbol--inverted.svg" alt="" aria-hidden="true" width="40" height="40">
         </a>
         <p class="site-footer__tagline" data-i18n="empresa.tagline">Reforma tu hogar sin sorpresas...</p>
@@ -146,7 +146,7 @@ Sprint 01 puso como skeleton el footer + WhatsApp float + back-to-top. Sprint 04
           </li>
           <li>
             <svg class="icon-mail" ...></svg>
-            <a href="mailto:info@reformas360bnc.com" data-i18n-attr="href:footer.contacto.emailHref">info@reformas360bnc.com</a>
+            <a href="mailto:info@reforma360bcn.com" data-i18n-attr="href:footer.contacto.emailHref">info@reforma360bcn.com</a>
           </li>
           <li>
             <svg class="icon-location" ...></svg>
@@ -162,7 +162,7 @@ Sprint 01 puso como skeleton el footer + WhatsApp float + back-to-top. Sprint 04
 
     <!-- Bottom bar: copyright + legal links -->
     <div class="site-footer__bottom">
-      <p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+      <p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reforma 360 BCN. Todos los derechos reservados.</p>
       <ul class="site-footer__legal" role="list">
         <li><a href="#" data-i18n="footer.legal.avisoLegal">Aviso legal</a></li>
         <li><a href="#" data-i18n="footer.legal.privacidad">Política de privacidad</a></li>
@@ -306,7 +306,7 @@ Añadir a `mensajes-es.json`, `mensajes-ca.json`, `mensajes-en.json`:
 ```json
 {
   "footer": {
-    "copyright": "© 2026 Reformas 360 BNC. Todos los derechos reservados.",
+    "copyright": "© 2026 Reforma 360 BCN. Todos los derechos reservados.",
     "cols": {
       "brand": {
         "tagline": "Reforma tu hogar sin sorpresas..."
@@ -335,8 +335,8 @@ Añadir a `mensajes-es.json`, `mensajes-ca.json`, `mensajes-en.json`:
         "title": "Contacto",
         "telefono": "+34 93 123 45 67",
         "telefonoHref": "tel:+34931234567",
-        "email": "info@reformas360bnc.com",
-        "emailHref": "mailto:info@reformas360bnc.com",
+        "email": "info@reforma360bcn.com",
+        "emailHref": "mailto:info@reforma360bcn.com",
         "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
         "horario": "L-V 9:00-18:00, S 10:00-14:00"
       }

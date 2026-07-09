@@ -1,4 +1,4 @@
-﻿# OG Image — Pendiente
+# OG Image — Pendiente
 
 ## Estado
 🚧 **NO creado en Sprint 01** — marcado como TODO para Sprint 08 o F7 Delivery.
@@ -18,7 +18,7 @@
 4. Path final: `landing/graphic/og-image.png`
 
 ## Placeholder temporal actual
-- En `<meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.png">` se apunta a este path
+- En `<meta property="og:image" content="https://reforma360bcn.com/graphic/og-image.png">` se apunta a este path
 - Cuando el archivo no exista, Facebook/Twitter mostrarán fallback automático (peor experiencia social pero no rompe SEO)
 
 ## Trabajo futuro

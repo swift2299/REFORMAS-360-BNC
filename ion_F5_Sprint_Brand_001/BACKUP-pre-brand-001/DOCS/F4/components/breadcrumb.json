@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 2,
+  "slug": "breadcrumb",
+  "name": "Breadcrumb",
+  "category": "navigation",
+  "tokensConsumed": ["--text-sm", "--text-tertiary", "--text-disabled", "--text-secondary", "--text-link", "--space-2", "--weight-medium"],
+  "variants": [{ "name": "default", "modifiers": [], "description": "Separador '/' con último item en texto secundario" }],
+  "doNotInvent": []
+}

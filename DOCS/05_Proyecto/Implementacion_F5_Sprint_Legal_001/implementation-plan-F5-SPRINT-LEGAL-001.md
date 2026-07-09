@@ -1,4 +1,4 @@
-﻿# implementation-plan · F5 SPRINT LEGAL-001 — Páginas legales (aviso legal, privacidad, cookies)
+# implementation-plan · F5 SPRINT LEGAL-001 — Páginas legales (aviso legal, privacidad, cookies)
 
 > **Plan de ejecución atómico** del SPEC-F5-SPRINT-LEGAL-001.
 > Estructura patrón Panel Administrador: reglas duras → fases atómicas → rollback → testing → traceability.
@@ -66,7 +66,7 @@ Se aplican las reglas del AGENTS.md raíz. Reglas activas para este sprint:
 ### T-00.3 · Confirmar datos MOCK
 
 - **Acción**: leer `client-data.json` y listar los campos que se referenciarán en las páginas legales:
-  - `empresa.nombre_fiscal` = "Reformas 360 BNC S.L."
+  - `empresa.nombre_fiscal` = "Reforma 360 BCN S.L."
   - `empresa.nif` = "B-XXXXXXXX" → **PENDIENTE**
   - `empresa.direccion` completa → usar tal cual
   - `empresa.contacto.telefono_principal`, `email`, `email_presupuestos`
@@ -273,7 +273,7 @@ Añadir 9 entradas `<url>` después de la última existente:
 
 ```xml
 <url>
-  <loc>https://reformas360bnc.com/legal/es/aviso-legal.html</loc>
+  <loc>https://reforma360bcn.com/legal/es/aviso-legal.html</loc>
   <lastmod>2026-07-05</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.3</priority>

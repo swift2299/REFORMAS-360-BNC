@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design System Showcase — Reformas 360 BNC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* Per-option body classes */
+  body.option-a {
+    --color-primary: #2c3e50;
+    --color-secondary: #7f8c8d;
+    --color-accent: #d35400;
+    --color-bg: #fafafa;
+    --color-bg-alt: #ecf0f1;
+    --color-text: #2c2c2c;
+    --color-text-muted: #6c757d;
+    --color-success: #27ae60;
+    --color-error: #c0392b;
+    --color-border: #bdc3c7;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --btn-bg: #d35400;
+    --btn-hover: #c0392b;
+    --btn-radius: 4px;
+    --card-radius: 4px;
+    --card-border: 1px solid #bdc3c7;
+    --card-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    --card-shadow-hover: 0 4px 16px rgba(0,0,0,0.12);
+    --card-icon-bg: rgba(211,84,0,0.1);
+    --input-focus: #d35400;
+    --input-focus-alpha: rgba(211,84,0,0.15);
+    --input-radius: 4px;
+    --input-error: #c0392b;
+  }
+
+  body.option-b {
+    --color-primary: #34495e;
+    --color-secondary: #95a5a6;
+    --color-accent: #e67e22;
+    --color-bg: #f5f5f0;
+    --color-bg-alt: #e8e8e3;
+    --color-text: #1a1a1a;
+    --color-text-muted: #7f8c8d;
+    --color-success: #2ecc71;
+    --color-error: #e74c3c;
+    --color-border: #d0d0cc;
+    --font-heading: 'Oswald', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --btn-bg: #e67e22;
+    --btn-hover: #d35400;
+    --btn-radius: 0px;
+    --card-radius: 0px;
+    --card-border: 2px solid #d0d0cc;
+    --card-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+    --card-shadow-hover: 6px 6px 0px rgba(0,0,0,0.15);
+    --card-icon-bg: rgba(230,126,34,0.15);
+    --input-focus: #e67e22;
+    --input-focus-alpha: rgba(230,126,34,0.15);
+    --input-radius: 0px;
+    --input-error: #e74c3c;
+  }
+
+  body.option-c {
+    --color-primary: #1a1a2e;
+    --color-secondary: #6b6b6b;
+    --color-accent: #b8860b;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f8f6f3;
+    --color-text: #1a1a1a;
+    --color-text-muted: #888888;
+    --color-success: #2d6a4f;
+    --color-error: #9b2226;
+    --color-border: #e0e0e0;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', sans-serif;
+    --btn-bg: #b8860b;
+    --btn-hover: #996f09;
+    --btn-radius: 8px;
+    --card-radius: 8px;
+    --card-border: 1px solid #e0e0e0;
+    --card-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    --card-shadow-hover: 0 8px 24px rgba(0,0,0,0.1);
+    --card-icon-bg: rgba(184,134,11,0.1);
+    --input-focus: #b8860b;
+    --input-focus-alpha: rgba(184,134,11,0.12);
+    --input-radius: 8px;
+    --input-error: #9b2226;
+  }
+
+  body.option-d {
+    --color-primary: #11224e;
+    --color-secondary: #6b7b8a;
+    --color-accent: #f87b1b;
+    --color-bg: #ffffff;
+    --color-bg-alt: #f0f2f5;
+    --color-text: #1a1a2e;
+    --color-text-muted: #6b7b8a;
+    --color-success: #10b981;
+    --color-error: #ef4444;
+    --color-border: #d1d5db;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --btn-bg: #f87b1b;
+    --btn-hover: #e06a0f;
+    --btn-radius: 8px;
+    --card-radius: 8px;
+    --card-border: 1px solid #d1d5db;
+    --card-shadow: 0 2px 8px rgba(17,34,78,0.08);
+    --card-shadow-hover: 0 8px 24px rgba(17,34,78,0.14);
+    --card-icon-bg: rgba(248,123,27,0.1);
+    --input-focus: #f87b1b;
+    --input-focus-alpha: rgba(248,123,27,0.12);
+    --input-radius: 8px;
+    --input-error: #ef4444;
+  }
+
+  /* CSS variable defaults / base values (used as fallbacks) */
+  :root {
+    --bg: #f8f8f8;
+    --surface: #ffffff;
+    --border: #e0e0e0;
+    --text: #1a1a1a;
+    --text-muted: #666;
+    --accent: #e67e22;
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--color-bg, #f8f8f8);
+      color: var(--color-text, #1a1a1a);
+      line-height: 1.6;
+    }
+
+    /* TABS */
+    .tabs {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--color-surface, var(--surface, #ffffff));
+      border-bottom: 1px solid var(--color-border, var(--border, #e0e0e0));
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    .tab-btn {
+      padding: 16px 32px;
+      border: none;
+      background: transparent;
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      transition: all 0.2s;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .tab-btn:hover { color: var(--color-text, var(--text, #1a1a1a)); }
+    .tab-btn.active { color: var(--color-accent, var(--accent, #e67e22)); border-bottom-color: var(--color-accent, var(--accent, #e67e22)); }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* SHOWCASE SECTIONS */
+    .showcase { max-width: 1100px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .section-title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-family: var(--font-heading);
+      color: var(--color-primary);
+    }
+
+    .section-sub {
+      color: var(--color-text-muted, var(--text-muted, #666));
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+
+    /* SHADES ROW */
+    .shade-row {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .shade {
+      flex: 1;
+      height: 52px;
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 5px;
+      font-size: 9px;
+      font-weight: 700;
+      color: #fff;
+      font-family: 'Courier New', monospace;
+      cursor: default;
+    }
+
+    .shade span {
+      font-size: 8px;
+      opacity: 0.75;
+      margin-bottom: 2px;
+    }
+
+    /* RESPONSIVE DEVICE FRAMES */
+    .responsive-section { margin-top: 40px; }
+
+    .device-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .device-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .device-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--color-text-muted, #888);
+    }
+
+    .device-frame {
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      transition: transform 0.2s ease;
+    }
+
+    .device-frame:hover { transform: translateY(-4px); }
+
+    /* Desktop frame */
+    .device-desktop {
+      width: 100%;
+      background: var(--color-bg-alt, #f0f0f0);
+      border: 2px solid #333;
+      border-radius: 8px;
+      padding: 8px 8px 0 8px;
+    }
+    .device-desktop .screen {
+      background: var(--color-bg, #fff);
+      border-radius: 4px 4px 0 0;
+      padding: 16px;
+      min-height: 200px;
+    }
+    .device-desktop .chrome {
+      display: flex;
+      gap: 6px;
+      padding: 8px 12px;
+      background: #e0e0e0;
+      border-radius: 0 0 4px 4px;
+    }
+    .device-desktop .chrome-dot { width: 10px; height: 10px; border-radius: 50%; background: #ccc; }
+
+    /* Tablet frame */
+    .device-tablet {
+      width: 300px;
+      background: #1a1a1a;
+      border-radius: 24px;
+      padding: 16px;
+    }
+    .device-tablet .screen {
+      background: var(--color-bg, #fff);
+      border-radius: 8px;
+      padding: 16px;
+      min-height: 220px;
+    }
+
+    /* Phone frame */
+    .device-phone {
+      width: 175px;
+      background: #1a1a1a;
+      border-radius: 32px;
+      padding: 12px;
+    }
+    .device-phone .notch {
+      width: 60px; height: 18px;
+      background: #1a1a1a;
+      border-radius: 0 0 12px 12px;
+      margin: 0 auto 8px auto;
+    }
+    .device-phone .screen {
+      background: var(--color-bg, #fff);
+      border-radius: 20px;
+      padding: 12px;
+      min-height: 280px;
+    }
+
+    /* Mini wireframe inside device screens */
+    .wf-header {
+      height: 24px;
+      background: var(--color-primary);
+      border-radius: 4px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      padding: 0 8px;
+    }
+    .wf-header span { color: #fff; font-size: 8px; font-weight: 700; letter-spacing: 1px; }
+    .wf-hero {
+      height: 60px;
+      background: var(--color-primary);
+      opacity: 0.15;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .wf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .wf-card {
+      height: 40px;
+      background: var(--color-primary);
+      opacity: 0.08;
+      border-radius: 4px;
+    }
+    .wf-cta {
+      height: 28px;
+      background: var(--color-accent);
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .wf-text {
+      height: 8px;
+      background: var(--color-border);
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+    .wf-text.w-75 { width: 75%; }
+    .wf-text.w-50 { width: 50%; }
+    .wf-text.w-90 { width: 90%; }
+
+    /* COLOR SWATCHES */
+    .color-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+
+    .swatch {
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--color-surface, var(--surface, #ffffff));
+      border: 1px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .swatch-color {
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .swatch-color.light-text { color: #ffffff; }
+    .swatch-color.dark-text { color: #1a1a1a; }
+
+    .swatch-info {
+      padding: 10px 12px;
+      border-top: 1px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .swatch-hex {
+      font-size: 11px;
+      font-family: 'Courier New', monospace;
+      color: var(--text-muted);
+    }
+
+    /* TYPOGRAPHY */
+    .type specimen { margin-bottom: 40px; }
+
+    .type-sample {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .type-sample:last-child { border-bottom: none; }
+
+    .type-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      margin-bottom: 8px;
+    }
+
+    .type-meta {
+      font-size: 11px;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      margin-top: 6px;
+      font-family: 'Courier New', monospace;
+    }
+
+    /* HEADINGS */
+    .h1-sample { font-size: 48px; font-weight: 700; line-height: 1.15; margin-bottom: 8px; color: var(--color-primary); }
+    .h2-sample { font-size: 36px; font-weight: 700; line-height: 1.2; margin-bottom: 8px; color: var(--color-primary); }
+    .h3-sample { font-size: 24px; font-weight: 600; line-height: 1.3; margin-bottom: 8px; color: var(--color-primary); }
+    .h4-sample { font-size: 18px; font-weight: 600; line-height: 1.4; margin-bottom: 8px; color: var(--color-primary); }
+    .body-sample { font-size: 16px; font-weight: 400; line-height: 1.6; color: var(--color-text, var(--text, #1a1a1a)); }
+    .small-sample { font-size: 14px; font-weight: 400; color: var(--color-text-muted, var(--text-muted, #666)); }
+
+    /* BUTTONS */
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: var(--btn-radius, 4px);
+      font-family: var(--font-heading);
+      font-size: 14px;
+      font-weight: 600;
+      border: var(--btn-border, none);
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      min-width: 140px;
+    }
+
+    .btn-primary {
+      background: var(--btn-bg, #e67e22);
+      color: #fff;
+      border: 2px solid var(--btn-bg, #e67e22);
+    }
+
+    .btn-primary:hover {
+      background: var(--btn-hover, #d35400);
+      border-color: var(--btn-hover, #d35400);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--btn-bg, #e67e22);
+      border: 2px solid var(--btn-bg, #e67e22);
+    }
+
+    .btn-secondary:hover {
+      background: var(--btn-bg, #e67e22);
+      color: #fff;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--color-accent, var(--accent, #e67e22));
+      color: var(--color-accent, var(--accent, #e67e22));
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--color-text, var(--text, #1a1a1a));
+      border: 2px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .btn-sm { padding: 8px 16px; font-size: 13px; min-width: 100px; }
+    .btn-lg { padding: 16px 32px; font-size: 16px; min-width: 180px; }
+
+    .btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    /* BUTTON STATES */
+    .state-label {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .state-group {
+      margin-bottom: 28px;
+      padding: 20px;
+      background: var(--color-surface, var(--surface, #ffffff));
+      border-radius: var(--card-radius, 4px);
+      border: 1px solid var(--color-border, var(--border, #e0e0e0));
+    }
+
+    .state-group-title {
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      color: var(--color-text, var(--text, #1a1a1a));
+    }
+
+    /* FORMS */
+    .form-group { margin-bottom: 16px; }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--color-text, var(--text, #1a1a1a));
+    }
+
+    .form-input {
+      width: 100%;
+      max-width: 360px;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--input-radius, 4px);
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--text);
+      background: var(--surface);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--input-focus, #e67e22);
+      box-shadow: 0 0 0 3px var(--input-focus-alpha, rgba(230,126,34,0.15));
+    }
+
+    .form-input.error {
+      border-color: var(--input-error, #c0392b);
+    }
+
+    .form-input.error:focus {
+      box-shadow: 0 0 0 3px rgba(192,57,43,0.15);
+    }
+
+    .form-hint {
+      font-size: 12px;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      margin-top: 5px;
+    }
+
+    .form-error-msg {
+      font-size: 12px;
+      color: var(--color-error, var(--input-error, #c0392b));
+      margin-top: 5px;
+    }
+
+    /* CARDS */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: var(--card-border, 1px solid var(--border));
+      border-radius: var(--card-radius, 8px);
+      padding: 24px;
+      box-shadow: var(--card-shadow, 0 1px 3px rgba(0,0,0,0.06));
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .card:hover {
+      box-shadow: var(--card-shadow-hover, 0 8px 24px rgba(0,0,0,0.1));
+      transform: translateY(-2px);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--card-radius, 4px);
+      background: rgba(0,0,0,0.04);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+      font-size: 20px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      font-family: var(--font-heading);
+    }
+
+    .card-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .card-btn {
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--btn-bg, #e67e22);
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* BADGES */
+    .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: var(--font-heading);
+      letter-spacing: 0.3px;
+    }
+
+    .badge-default {
+      background: rgba(0,0,0,0.06);
+      color: var(--text);
+    }
+
+    .badge-accent {
+      background: rgba(0,0,0,0.06);
+      color: var(--color-accent, var(--accent, #e67e22));
+    }
+
+    .badge-success {
+      background: rgba(39,174,96,0.12);
+      color: #27ae60;
+    }
+
+    .badge-warning {
+      background: rgba(243,156,18,0.12);
+      color: #f39c12;
+    }
+
+    /* SPACING */
+    .spacing-demo { margin-bottom: 40px; }
+
+    .spacing-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .spacing-bar {
+      background: var(--btn-bg, #e67e22);
+      opacity: 0.7;
+      height: 20px;
+      border-radius: 2px;
+      min-width: 4px;
+    }
+
+    .spacing-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      min-width: 80px;
+    }
+
+    .spacing-value {
+      font-size: 12px;
+      font-family: 'Courier New', monospace;
+      color: var(--text-muted);
+    }
+
+    /* SHADOWS */
+    .shadow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
+    .shadow-card {
+      background: var(--surface);
+      border-radius: 8px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .shadow-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .shadow-value {
+      font-size: 11px;
+      font-family: 'Courier New', monospace;
+      color: var(--text-muted);
+    }
+
+    /* DIVIDERS */
+    .divider-demo { margin-bottom: 40px; }
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 16px 0;
+    }
+
+    /* ALERT / CALLOUT */
+    .callout {
+      padding: 16px 20px;
+      border-radius: var(--card-radius, 4px);
+      border-left: 4px solid var(--color-accent, var(--accent, #e67e22));
+      background: rgba(0,0,0,0.03);
+      margin-bottom: 16px;
+    }
+
+    .callout-title {
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--color-primary);
+    }
+
+    .callout-text {
+      font-size: 13px;
+      color: var(--color-text-muted, var(--text-muted, #666));
+    }
+
+    /* INTRO HEADER */
+    .intro-header {
+      background: var(--color-surface, var(--surface, #ffffff));
+      border-bottom: 1px solid var(--color-border, var(--border, #e0e0e0));
+      padding: 48px 24px;
+      text-align: center;
+    }
+
+    .intro-logo {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      margin-bottom: 16px;
+    }
+
+    .intro-title {
+      font-size: 36px;
+      font-weight: 700;
+      font-family: var(--font-heading);
+      margin-bottom: 12px;
+      color: var(--color-primary);
+    }
+
+    .intro-sub {
+      font-size: 16px;
+      color: var(--color-text-muted, var(--text-muted, #666));
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .intro-badge {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 6px 14px;
+      background: rgba(0,0,0,0.06);
+      color: var(--color-accent, var(--accent, #e67e22));
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    /* NAVIGATION DOTS */
+    .nav-dots {
+      position: fixed;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 50;
+    }
+
+    .nav-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--border);
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .nav-dot.active { background: var(--color-accent, var(--accent, #e67e22)); }
+
+    @media (max-width: 768px) {
+      .card-grid, .shadow-grid { grid-template-columns: 1fr; }
+      .h1-sample { font-size: 32px; }
+      .h2-sample { font-size: 26px; }
+      .type specimen { font-size: 14px; }
+      .nav-dots { display: none; }
+      .tab-btn { padding: 14px 16px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- INTRO HEADER -->
+  <div class="intro-header">
+    <div class="intro-logo">Reformas 360 BNC</div>
+    <h1 class="intro-title">Design System Showcase</h1>
+    <p class="intro-sub">3 direcciones visuales propuestas. Explora cada opción y escoge la que mejor represente a Reformas 360 BNC.</p>
+    <span class="intro-badge">Selecciona una opción abajo</span>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('a')">Opción A — Mediterráneo</button>
+    <button class="tab-btn" onclick="switchTab('b')">Opción B — Industrial</button>
+    <button class="tab-btn" onclick="switchTab('c')">Opción C — Elegante</button>
+    <button class="tab-btn" onclick="switchTab('d')">Opción D — Azul Naranja</button>
+  </div>
+
+  <!-- ===================== OPCIÓN A — MEDITERRÁNEO ===================== -->
+  <div id="tab-a" class="tab-content active">
+
+    <div class="showcase">
+
+      <!-- SECTION: Colors -->
+      <div class="section-label">Colores</div>
+      <h2 class="section-title">Paleta Mediterráneo</h2>
+      <p class="section-sub">Azul grisáceo corporativo con naranja terracotta como accent. Cálido pero profesional.</p>
+
+      <div class="color-grid">
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#2c3e50;">#2c3e50</div>
+          <div class="swatch-info"><div class="swatch-name">Primary</div><div class="swatch-hex">#2c3e50</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#7f8c8d;">#7f8c8d</div>
+          <div class="swatch-info"><div class="swatch-name">Secondary</div><div class="swatch-hex">#7f8c8d</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#d35400;">#d35400</div>
+          <div class="swatch-info"><div class="swatch-name">Accent / CTA</div><div class="swatch-hex">#d35400</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#fafafa; border-bottom: 1px solid #e0e0e0;">#fafafa</div>
+          <div class="swatch-info"><div class="swatch-name">Background</div><div class="swatch-hex">#fafafa</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#ecf0f1;">#ecf0f1</div>
+          <div class="swatch-info"><div class="swatch-name">Background Alt</div><div class="swatch-hex">#ecf0f1</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#2c2c2c;">#2c2c2c</div>
+          <div class="swatch-info"><div class="swatch-name">Text</div><div class="swatch-hex">#2c2c2c</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#6c757d;">#6c757d</div>
+          <div class="swatch-info"><div class="swatch-name">Text Muted</div><div class="swatch-hex">#6c757d</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#27ae60;">#27ae60</div>
+          <div class="swatch-info"><div class="swatch-name">Success</div><div class="swatch-hex">#27ae60</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#c0392b;">#c0392b</div>
+          <div class="swatch-info"><div class="swatch-name">Error</div><div class="swatch-hex">#c0392b</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#bdc3c7;">#bdc3c7</div>
+          <div class="swatch-info"><div class="swatch-name">Border</div><div class="swatch-hex">#bdc3c7</div></div>
+        </div>
+      </div>
+
+      <!-- SHADES — Primary #2c3e50 -->
+      <div class="section-label" style="margin-top:12px;">Shades — Primary #2c3e50</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#1a252f;"><span>50</span>#1a252f</div>
+        <div class="shade" style="background:#22374a;"><span>100</span>#22374a</div>
+        <div class="shade" style="background:#2c3e50;"><span>500</span>#2c3e50</div>
+        <div class="shade" style="background:#34495e;"><span>600</span>#34495e</div>
+        <div class="shade" style="background:#3d566e;"><span>700</span>#3d566e</div>
+        <div class="shade" style="background:#47627e;"><span>800</span>#47627e</div>
+        <div class="shade" style="background:#516f8e;"><span>900</span>#516f8e</div>
+      </div>
+
+      <!-- SHADES — Accent #d35400 -->
+      <div class="section-label" style="margin-top:16px;">Shades — Accent #d35400</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#a04500;"><span>50</span>#a04500</div>
+        <div class="shade" style="background:#b34d00;"><span>100</span>#b34d00</div>
+        <div class="shade" style="background:#c45500;"><span>200</span>#c45500</div>
+        <div class="shade" style="background:#d35400;"><span>500</span>#d35400</div>
+        <div class="shade" style="background:#e06512;"><span>600</span>#e06512</div>
+        <div class="shade" style="background:#ed7624;"><span>700</span>#ed7624</div>
+        <div class="shade" style="background:#f87b1b;"><span>800</span>#f87b1b</div>
+      </div>
+
+      <!-- SECTION: Typography -->
+      <div class="section-label">Tipografía</div>
+      <div class="type specimen">
+        <div class="type-sample">
+          <div class="type-label">H1 — Montserrat Bold 700</div>
+          <div class="h1-sample" style="font-family:'Montserrat',sans-serif;">Reformas y Remodelaciones</div>
+          <div class="type-meta">48px / line-height 1.15 / -0.02em tracking</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H2 — Montserrat Bold 700</div>
+          <div class="h2-sample" style="font-family:'Montserrat',sans-serif;">Servicio de Calidad</div>
+          <div class="type-meta">36px / line-height 1.2</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H3 — Montserrat SemiBold 600</div>
+          <div class="h3-sample" style="font-family:'Montserrat',sans-serif;">Presupuesto Sin Compromiso</div>
+          <div class="type-meta">24px / line-height 1.3</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Body — Source Sans 3 Regular 400</div>
+          <div class="body-sample" style="font-family:'Source Sans 3',sans-serif;">Empresa de reformas en Barcelona con más de 10 años de experiencia. Ofrecemos soluciones integrales para baños, cocinas, suelos y pintura. Presupuesto gratuito sin compromiso.</div>
+          <div class="type-meta">16px / line-height 1.6 / Source Sans 3</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Small — Source Sans 3 Regular 400</div>
+          <div class="small-sample" style="font-family:'Source Sans 3',sans-serif;">Todos los trabajos incluyen garantía de 2 años. Serviciopostventa disponible.</div>
+          <div class="type-meta">14px / color #6c757d</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Buttons -->
+      <div class="section-label">Botones</div>
+      <h2 class="section-title">Componentes de Acción</h2>
+
+      <div class="state-group">
+        <div class="state-group-title">Primary Button — Estados</div>
+        <div class="btn-group">
+          <button class="btn btn-primary">Solicitar Presupuesto</button>
+          <button class="btn btn-primary" disabled>Deshabilitado</button>
+          <button class="btn btn-sm btn-primary">Pequeño</button>
+          <button class="btn btn-lg btn-primary">Grande</button>
+        </div>
+        <div class="btn-group" style="margin-top:8px;">
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-ghost">Ghost</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Form Inputs -->
+      <div class="section-label">Formularios</div>
+      <div class="state-group" style="max-width:500px;">
+        <div class="form-group">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-input" placeholder="Ej: María García">
+          <div class="form-hint">Nombre y apellido</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Teléfono</label>
+          <input type="tel" class="form-input error" value="123">
+          <div class="form-error-msg">El teléfono no es válido</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Cards -->
+      <div class="section-label">Cards</div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <div class="card-title">Reformas de Baño</div>
+          <div class="card-text">Diseño y ejecución completa de baños. Materiales de primera calidad con garantía de 2 años.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏠</div>
+          <div class="card-title">Reformas de Cocina</div>
+          <div class="card-text">Transformamos tu cocina en un espacio funcional y moderno. Trámites incluidos.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <div class="card-title">Pintura y Decoración</div>
+          <div class="card-text">Pintura interior y exterior, empapelado, efectos decorativos. Acabados profesionales.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Badges -->
+      <div class="section-label">Badges</div>
+      <div class="badge-group">
+        <span class="badge badge-default">Empresa</span>
+        <span class="badge badge-accent">+10 años</span>
+        <span class="badge badge-success">Garantía 2 años</span>
+        <span class="badge badge-warning">Presupuesto gratis</span>
+        <span class="badge badge-default">Barcelona</span>
+      </div>
+
+      <!-- SECTION: Callout -->
+      <div class="callout">
+        <div class="callout-title">Tipografía</div>
+        <div class="callout-text">Montserrat (títulos) + Source Sans 3 (cuerpo). Ambas Google Fonts, carga rápida, legibilidad alta.</div>
+      </div>
+
+      <!-- SECTION: Responsive -->
+      <div class="responsive-section">
+        <div class="section-label">Vista Responsive</div>
+        <h2 class="section-title">Comportamiento Multi-Dispositivo</h2>
+
+        <div class="device-row">
+          <!-- DESKTOP -->
+          <div class="device-col">
+            <div class="device-label">Desktop &gt; 1024px</div>
+            <div class="device-frame device-desktop">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid">
+                  <div class="wf-card"></div>
+                  <div class="wf-card"></div>
+                  <div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+              <div class="chrome"><div class="chrome-dot"></div><div class="chrome-dot"></div><div class="chrome-dot"></div></div>
+            </div>
+          </div>
+          <!-- TABLET -->
+          <div class="device-col">
+            <div class="device-label">Tablet 768-1024px</div>
+            <div class="device-frame device-tablet">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid" style="grid-template-columns:1fr 1fr;">
+                  <div class="wf-card"></div>
+                  <div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+          <!-- MOBILE -->
+          <div class="device-col">
+            <div class="device-label">Mobile &lt; 768px</div>
+            <div class="device-frame device-phone">
+              <div class="notch"></div>
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero" style="height:40px;"></div>
+                <div class="wf-card" style="height:60px;margin-bottom:12px;"></div>
+                <div class="wf-text w-90"></div>
+                <div class="wf-text w-75"></div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================== OPCIÓN B — INDUSTRIAL ===================== -->
+  <div id="tab-b" class="tab-content">
+
+    <div class="showcase">
+
+      <!-- SECTION: Colors -->
+      <div class="section-label">Colores</div>
+      <h2 class="section-title">Paleta Industrial</h2>
+      <p class="section-sub">Gris grafito con naranja de señalización. Robusto, técnico, de confianza.</p>
+
+      <div class="color-grid">
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#34495e;">#34495e</div>
+          <div class="swatch-info"><div class="swatch-name">Primary</div><div class="swatch-hex">#34495e</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#95a5a6;">#95a5a6</div>
+          <div class="swatch-info"><div class="swatch-name">Secondary</div><div class="swatch-hex">#95a5a6</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#e67e22;">#e67e22</div>
+          <div class="swatch-info"><div class="swatch-name">Accent / CTA</div><div class="swatch-hex">#e67e22</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#f5f5f0; border-bottom: 1px solid #d0d0cc;">#f5f5f0</div>
+          <div class="swatch-info"><div class="swatch-name">Background</div><div class="swatch-hex">#f5f5f0</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#e8e8e3;">#e8e8e3</div>
+          <div class="swatch-info"><div class="swatch-name">Background Alt</div><div class="swatch-hex">#e8e8e3</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#1a1a1a;">#1a1a1a</div>
+          <div class="swatch-info"><div class="swatch-name">Text</div><div class="swatch-hex">#1a1a1a</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#7f8c8d;">#7f8c8d</div>
+          <div class="swatch-info"><div class="swatch-name">Text Muted</div><div class="swatch-hex">#7f8c8d</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#2ecc71;">#2ecc71</div>
+          <div class="swatch-info"><div class="swatch-name">Success</div><div class="swatch-hex">#2ecc71</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#e74c3c;">#e74c3c</div>
+          <div class="swatch-info"><div class="swatch-name">Error</div><div class="swatch-hex">#e74c3c</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#d0d0cc;">#d0d0cc</div>
+          <div class="swatch-info"><div class="swatch-name">Border</div><div class="swatch-hex">#d0d0cc</div></div>
+        </div>
+      </div>
+
+      <!-- SHADES — Primary #34495e -->
+      <div class="section-label" style="margin-top:12px;">Shades — Primary #34495e</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#1e2a38;"><span>50</span>#1e2a38</div>
+        <div class="shade" style="background:#253444;"><span>100</span>#253444</div>
+        <div class="shade" style="background:#2c3e50;"><span>200</span>#2c3e50</div>
+        <div class="shade" style="background:#34495e;"><span>500</span>#34495e</div>
+        <div class="shade" style="background:#3d566e;"><span>600</span>#3d566e</div>
+        <div class="shade" style="background:#47627e;"><span>700</span>#47627e</div>
+        <div class="shade" style="background:#516f8e;"><span>800</span>#516f8e</div>
+      </div>
+
+      <!-- SHADES — Accent #e67e22 -->
+      <div class="section-label" style="margin-top:16px;">Shades — Accent #e67e22</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#a04500;"><span>50</span>#a04500</div>
+        <div class="shade" style="background:#b34d00;"><span>100</span>#b34d00</div>
+        <div class="shade" style="background:#c45500;"><span>200</span>#c45500</div>
+        <div class="shade" style="background:#d35400;"><span>300</span>#d35400</div>
+        <div class="shade" style="background:#e67e22;"><span>500</span>#e67e22</div>
+        <div class="shade" style="background:#f39c12;"><span>600</span>#f39c12</div>
+        <div class="shade" style="background:#f87b1b;"><span>800</span>#f87b1b</div>
+      </div>
+
+      <!-- SECTION: Typography -->
+      <div class="section-label">Tipografía</div>
+      <div class="type specimen">
+        <div class="type-sample">
+          <div class="type-label">H1 — Oswald Bold 700 (condensed)</div>
+          <div class="h1-sample">REFORMAS 360 BNC</div>
+          <div class="type-meta">48px / line-height 1.1 / Oswald Bold — impacto máximo</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H2 — Oswald Medium 500</div>
+          <div class="h2-sample">Expertos en Reformas</div>
+          <div class="type-meta">36px / line-height 1.15</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H3 — Oswald SemiBold 600</div>
+          <div class="h3-sample">Presupuesto Sin Compromiso</div>
+          <div class="type-meta">24px / line-height 1.2</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Body — Inter Regular 400</div>
+          <div class="body-sample">Empresa de reformas en Barcelona con más de 10 años de experiencia. Ofrecemos soluciones integrales para baños, cocinas, suelos y pintura. Presupuesto gratuito sin compromiso.</div>
+          <div class="type-meta">16px / line-height 1.6 / Inter — legibilidad técnica</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Small — Inter Regular 400</div>
+          <div class="small-sample">Todos los trabajos incluyen garantía de 2 años. Servicio postventa disponible.</div>
+          <div class="type-meta">14px / color #7f8c8d</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Buttons -->
+      <div class="section-label">Botones</div>
+
+      <div class="state-group">
+        <div class="state-group-title">Primary Button — Estados (sin border-radius)</div>
+        <div class="btn-group">
+          <button class="btn btn-primary">SOLICITAR PRESUPUESTO</button>
+          <button class="btn btn-primary" disabled>NO DISPONIBLE</button>
+          <button class="btn btn-sm btn-primary">MÁS INFO</button>
+          <button class="btn btn-lg btn-primary">LLAMAR AHORA</button>
+        </div>
+        <div class="btn-group" style="margin-top:8px;">
+          <button class="btn btn-secondary">SECONDARY</button>
+          <button class="btn btn-ghost">TERTIARY</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Form Inputs -->
+      <div class="section-label">Formularios</div>
+      <div class="state-group" style="max-width:500px;">
+        <div class="form-group">
+          <label class="form-label">NOMBRE COMPLETO</label>
+          <input type="text" class="form-input" placeholder="Ej: María García">
+          <div class="form-hint">Nombre y apellido</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">EMAIL</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">TELÉFONO</label>
+          <input type="tel" class="form-input error" value="123">
+          <div class="form-error-msg">El teléfono no es válido</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Cards -->
+      <div class="section-label">Cards</div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <div class="card-title">REFORMAS DE BAÑO</div>
+          <div class="card-text">Diseño y ejecución completa de baños. Materiales de primera calidad con garantía de 2 años.</div>
+          <button class="card-btn">VER MÁS →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏠</div>
+          <div class="card-title">REFORMAS DE COCINA</div>
+          <div class="card-text">Transformamos tu cocina en un espacio funcional y moderno. Trámites incluidos.</div>
+          <button class="card-btn">VER MÁS →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <div class="card-title">PINTURA</div>
+          <div class="card-text">Pintura interior y exterior, empapelado, efectos decorativos. Acabados profesionales.</div>
+          <button class="card-btn">VER MÁS →</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Badges -->
+      <div class="section-label">Badges</div>
+      <div class="badge-group">
+        <span class="badge badge-default">EMPRESA</span>
+        <span class="badge badge-accent">+10 AÑOS</span>
+        <span class="badge badge-success">GARANTÍA 2 AÑOS</span>
+        <span class="badge badge-warning">PRESUPUESTO GRATIS</span>
+      </div>
+
+      <!-- SECTION: Callout -->
+      <div class="callout">
+        <div class="callout-title">Tipografía</div>
+        <div class="callout-text">Oswald Bold (títulos, condensada para impacto) + Inter (cuerpo). Estética industrial / construcción.</div>
+      </div>
+
+      <!-- SECTION: Responsive -->
+      <div class="responsive-section">
+        <div class="section-label">Vista Responsive</div>
+        <h2 class="section-title">Comportamiento Multi-Dispositivo</h2>
+        <div class="device-row">
+          <div class="device-col">
+            <div class="device-label">Desktop &gt; 1024px</div>
+            <div class="device-frame device-desktop">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid">
+                  <div class="wf-card"></div><div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+              <div class="chrome"><div class="chrome-dot"></div><div class="chrome-dot"></div><div class="chrome-dot"></div></div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Tablet 768-1024px</div>
+            <div class="device-frame device-tablet">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid" style="grid-template-columns:1fr 1fr;">
+                  <div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Mobile &lt; 768px</div>
+            <div class="device-frame device-phone">
+              <div class="notch"></div>
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero" style="height:40px;"></div>
+                <div class="wf-card" style="height:60px;margin-bottom:12px;"></div>
+                <div class="wf-text w-90"></div>
+                <div class="wf-text w-75"></div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================== OPCIÓN C — ELEGANTE ===================== -->
+  <div id="tab-c" class="tab-content">
+
+    <div class="showcase">
+
+      <!-- SECTION: Colors -->
+      <div class="section-label">Colores</div>
+      <h2 class="section-title">Paleta Elegante</h2>
+      <p class="section-sub">Negro profundo con dorado cobre. Premium, sofisticado, se diferencia de la competencia.</p>
+
+      <div class="color-grid">
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#1a1a2e;">#1a1a2e</div>
+          <div class="swatch-info"><div class="swatch-name">Primary</div><div class="swatch-hex">#1a1a2e</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#6b6b6b;">#6b6b6b</div>
+          <div class="swatch-info"><div class="swatch-name">Secondary</div><div class="swatch-hex">#6b6b6b</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#b8860b;">#b8860b</div>
+          <div class="swatch-info"><div class="swatch-name">Accent / CTA</div><div class="swatch-hex">#b8860b</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#ffffff; border-bottom: 1px solid #e0e0e0;">#ffffff</div>
+          <div class="swatch-info"><div class="swatch-name">Background</div><div class="swatch-hex">#ffffff</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#f8f6f3;">#f8f6f3</div>
+          <div class="swatch-info"><div class="swatch-name">Background Alt</div><div class="swatch-hex">#f8f6f3</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#1a1a1a;">#1a1a1a</div>
+          <div class="swatch-info"><div class="swatch-name">Text</div><div class="swatch-hex">#1a1a1a</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#888888;">#888888</div>
+          <div class="swatch-info"><div class="swatch-name">Text Muted</div><div class="swatch-hex">#888888</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#2d6a4f;">#2d6a4f</div>
+          <div class="swatch-info"><div class="swatch-name">Success</div><div class="swatch-hex">#2d6a4f</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#9b2226;">#9b2226</div>
+          <div class="swatch-info"><div class="swatch-name">Error</div><div class="swatch-hex">#9b2226</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#e0e0e0;">#e0e0e0</div>
+          <div class="swatch-info"><div class="swatch-name">Border</div><div class="swatch-hex">#e0e0e0</div></div>
+        </div>
+      </div>
+
+      <!-- SHADES — Primary #1a1a2e -->
+      <div class="section-label" style="margin-top:12px;">Shades — Primary #1a1a2e</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#0f0f1a;"><span>50</span>#0f0f1a</div>
+        <div class="shade" style="background:#141424;"><span>100</span>#141424</div>
+        <div class="shade" style="background:#1a1a2e;"><span>500</span>#1a1a2e</div>
+        <div class="shade" style="background:#252542;"><span>600</span>#252542</div>
+        <div class="shade" style="background:#303056;"><span>700</span>#303056</div>
+        <div class="shade" style="background:#3b3b6a;"><span>800</span>#3b3b6a</div>
+        <div class="shade" style="background:#46467e;"><span>900</span>#46467e</div>
+      </div>
+
+      <!-- SHADES — Accent #b8860b -->
+      <div class="section-label" style="margin-top:16px;">Shades — Accent #b8860b</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#7a5c08;"><span>50</span>#7a5c08</div>
+        <div class="shade" style="background:#8f6c09;"><span>100</span>#8f6c09</div>
+        <div class="shade" style="background:#a47c0a;"><span>200</span>#a47c0a</div>
+        <div class="shade" style="background:#b8860b;"><span>500</span>#b8860b</div>
+        <div class="shade" style="background:#c9961c;"><span>600</span>#c9961c</div>
+        <div class="shade" style="background:#dba62d;"><span>700</span>#dba62d</div>
+        <div class="shade" style="background:#edb63e;"><span>800</span>#edb63e</div>
+      </div>
+
+      <!-- SECTION: Typography -->
+      <div class="section-label">Tipografía</div>
+      <div class="type specimen">
+        <div class="type-sample">
+          <div class="type-label">H1 — Playfair Display Bold 700 (serif)</div>
+          <div class="h1-sample">Reformas y Remodelaciones</div>
+          <div class="type-meta">48px / line-height 1.15 / Playfair Display — elegancia clásica</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H2 — Playfair Display SemiBold 600</div>
+          <div class="h2-sample">Servicio de Excelencia</div>
+          <div class="type-meta">36px / line-height 1.2</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H3 — Playfair Display SemiBold 600</div>
+          <div class="h3-sample">Presupuesto Sin Compromiso</div>
+          <div class="type-meta">24px / line-height 1.3</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Body — DM Sans Regular 400</div>
+          <div class="body-sample">Empresa de reformas en Barcelona con más de 10 años de experiencia. Ofrecemos soluciones integrales para baños, cocinas, suelos y pintura. Presupuesto gratuito sin compromiso.</div>
+          <div class="type-meta">16px / line-height 1.6 / DM Sans — moderno y legible</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Small — DM Sans Regular 400</div>
+          <div class="small-sample">Todos los trabajos incluyen garantía de 2 años. Servicio postventa disponible.</div>
+          <div class="type-meta">14px / color #888888</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Buttons -->
+      <div class="section-label">Botones</div>
+
+      <div class="state-group">
+        <div class="state-group-title">Primary Button — Estados (border-radius suave 8px)</div>
+        <div class="btn-group">
+          <button class="btn btn-primary">Solicitar Presupuesto</button>
+          <button class="btn btn-primary" disabled>Solicitar</button>
+          <button class="btn btn-sm btn-primary">Pequeño</button>
+          <button class="btn btn-lg btn-primary">Solicitar Presupuesto</button>
+        </div>
+        <div class="btn-group" style="margin-top:8px;">
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-ghost">Ghost</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Form Inputs -->
+      <div class="section-label">Formularios</div>
+      <div class="state-group" style="max-width:500px;">
+        <div class="form-group">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-input" placeholder="Ej: María García">
+          <div class="form-hint">Nombre y apellido</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Teléfono</label>
+          <input type="tel" class="form-input error" value="123">
+          <div class="form-error-msg">El teléfono no es válido</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Cards -->
+      <div class="section-label">Cards</div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <div class="card-title">Reformas de Baño</div>
+          <div class="card-text">Diseño y ejecución completa de baños. Materiales de primera calidad con garantía de 2 años.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏠</div>
+          <div class="card-title">Reformas de Cocina</div>
+          <div class="card-text">Transformamos tu cocina en un espacio funcional y moderno. Trámites incluidos.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <div class="card-title">Pintura y Decoración</div>
+          <div class="card-text">Pintura interior y exterior, empapelado, efectos decorativos. Acabados profesionales.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Badges -->
+      <div class="section-label">Badges</div>
+      <div class="badge-group">
+        <span class="badge badge-default">Empresa</span>
+        <span class="badge badge-accent">+10 años</span>
+        <span class="badge badge-success">Garantía 2 años</span>
+        <span class="badge badge-warning">Presupuesto gratis</span>
+      </div>
+
+      <!-- SECTION: Callout -->
+      <div class="callout">
+        <div class="callout-title">Tipografía</div>
+        <div class="callout-text">Playfair Display (títulos serif) + DM Sans (cuerpo). Elegancia clásica con toque premium.</div>
+      </div>
+
+      <!-- SECTION: Responsive -->
+      <div class="responsive-section">
+        <div class="section-label">Vista Responsive</div>
+        <h2 class="section-title">Comportamiento Multi-Dispositivo</h2>
+        <div class="device-row">
+          <div class="device-col">
+            <div class="device-label">Desktop &gt; 1024px</div>
+            <div class="device-frame device-desktop">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid">
+                  <div class="wf-card"></div><div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+              <div class="chrome"><div class="chrome-dot"></div><div class="chrome-dot"></div><div class="chrome-dot"></div></div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Tablet 768-1024px</div>
+            <div class="device-frame device-tablet">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid" style="grid-template-columns:1fr 1fr;">
+                  <div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Mobile &lt; 768px</div>
+            <div class="device-frame device-phone">
+              <div class="notch"></div>
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero" style="height:40px;"></div>
+                <div class="wf-card" style="height:60px;margin-bottom:12px;"></div>
+                <div class="wf-text w-90"></div>
+                <div class="wf-text w-75"></div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================== OPCIÓN D — AZUL NARANJA ===================== -->
+  <div id="tab-d" class="tab-content">
+
+    <div class="showcase">
+
+      <!-- SECTION: Colors -->
+      <div class="section-label">Colores</div>
+      <h2 class="section-title">Paleta Azul Naranja</h2>
+      <p class="section-sub">Azul corporativo #11224e con naranja #f87b1b. Profesional con energía. Moderno pero no startup.</p>
+
+      <div class="color-grid">
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#11224e;">#11224e</div>
+          <div class="swatch-info"><div class="swatch-name">Primary</div><div class="swatch-hex">#11224e</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#6b7b8a;">#6b7b8a</div>
+          <div class="swatch-info"><div class="swatch-name">Secondary</div><div class="swatch-hex">#6b7b8a</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#f87b1b;">#f87b1b</div>
+          <div class="swatch-info"><div class="swatch-name">Accent / CTA</div><div class="swatch-hex">#f87b1b</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#ffffff; border-bottom: 1px solid #d1d5db;">#ffffff</div>
+          <div class="swatch-info"><div class="swatch-name">Background</div><div class="swatch-hex">#ffffff</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#f0f2f5;">#f0f2f5</div>
+          <div class="swatch-info"><div class="swatch-name">Background Alt</div><div class="swatch-hex">#f0f2f5</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#1a1a2e;">#1a1a2e</div>
+          <div class="swatch-info"><div class="swatch-name">Text</div><div class="swatch-hex">#1a1a2e</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#6b7b8a;">#6b7b8a</div>
+          <div class="swatch-info"><div class="swatch-name">Text Muted</div><div class="swatch-hex">#6b7b8a</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#10b981;">#10b981</div>
+          <div class="swatch-info"><div class="swatch-name">Success</div><div class="swatch-hex">#10b981</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color light-text" style="background:#ef4444;">#ef4444</div>
+          <div class="swatch-info"><div class="swatch-name">Error</div><div class="swatch-hex">#ef4444</div></div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color dark-text" style="background:#d1d5db;">#d1d5db</div>
+          <div class="swatch-info"><div class="swatch-name">Border</div><div class="swatch-hex">#d1d5db</div></div>
+        </div>
+      </div>
+
+      <!-- SHADES — Primary #11224e -->
+      <div class="section-label" style="margin-top:12px;">Shades — Primary #11224e</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#0a1628;"><span>50</span>#0a1628</div>
+        <div class="shade" style="background:#0e1e38;"><span>100</span>#0e1e38</div>
+        <div class="shade" style="background:#11224e;"><span>500</span>#11224e</div>
+        <div class="shade" style="background:#1a2f5e;"><span>600</span>#1a2f5e</div>
+        <div class="shade" style="background:#233c6e;"><span>700</span>#233c6e</div>
+        <div class="shade" style="background:#2c497e;"><span>800</span>#2c497e</div>
+        <div class="shade" style="background:#35568e;"><span>900</span>#35568e</div>
+      </div>
+
+      <!-- SHADES — Accent #f87b1b -->
+      <div class="section-label" style="margin-top:16px;">Shades — Accent #f87b1b</div>
+      <div class="shade-row">
+        <div class="shade" style="background:#c46108;"><span>50</span>#c46108</div>
+        <div class="shade" style="background:#d46d0a;"><span>100</span>#d46d0a</div>
+        <div class="shade" style="background:#e0790c;"><span>200</span>#e0790c</div>
+        <div class="shade" style="background:#f87b1b;"><span>500</span>#f87b1b</div>
+        <div class="shade" style="background:#ff8a32;"><span>600</span>#ff8a32</div>
+        <div class="shade" style="background:#ff9949;"><span>700</span>#ff9949</div>
+        <div class="shade" style="background:#ffa866;"><span>800</span>#ffa866</div>
+      </div>
+
+      <!-- SECTION: Typography -->
+      <div class="section-label">Tipografía</div>
+      <div class="type specimen">
+        <div class="type-sample">
+          <div class="type-label">H1 — Poppins Bold 700</div>
+          <div class="h1-sample">Reformas 360 BNC</div>
+          <div class="type-meta">48px / line-height 1.15 / -0.02em tracking / Poppins Bold</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H2 — Poppins SemiBold 600</div>
+          <div class="h2-sample">Expertos en Reformas</div>
+          <div class="type-meta">36px / line-height 1.2</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">H3 — Poppins Medium 500</div>
+          <div class="h3-sample">Presupuesto Sin Compromiso</div>
+          <div class="type-meta">24px / line-height 1.3</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Body — Inter Regular 400</div>
+          <div class="body-sample">Empresa de reformas en Barcelona con más de 10 años de experiencia. Ofrecemos soluciones integrales para baños, cocinas, suelos y pintura. Presupuesto gratuito sin compromiso.</div>
+          <div class="type-meta">16px / line-height 1.6 / Inter — legibilidad técnica</div>
+        </div>
+        <div class="type-sample">
+          <div class="type-label">Small — Inter Regular 400</div>
+          <div class="small-sample">Todos los trabajos incluyen garantía de 2 años. Servicio postventa disponible.</div>
+          <div class="type-meta">14px / color #6b7b8a</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Buttons -->
+      <div class="section-label">Botones</div>
+
+      <div class="state-group">
+        <div class="state-group-title">Primary Button — Estados (border-radius 8px)</div>
+        <div class="btn-group">
+          <button class="btn btn-primary">Solicitar Presupuesto</button>
+          <button class="btn btn-primary" disabled>Deshabilitado</button>
+          <button class="btn btn-sm btn-primary">Pequeño</button>
+          <button class="btn btn-lg btn-primary">Grande</button>
+        </div>
+        <div class="btn-group" style="margin-top:8px;">
+          <button class="btn btn-secondary">Secondary</button>
+          <button class="btn btn-ghost">Ghost</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Form Inputs -->
+      <div class="section-label">Formularios</div>
+      <div class="state-group" style="max-width:500px;">
+        <div class="form-group">
+          <label class="form-label">Nombre completo</label>
+          <input type="text" class="form-input" placeholder="Ej: María García">
+          <div class="form-hint">Nombre y apellido</div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" placeholder="correo@ejemplo.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Teléfono</label>
+          <input type="tel" class="form-input error" value="123">
+          <div class="form-error-msg">El teléfono no es válido</div>
+        </div>
+      </div>
+
+      <!-- SECTION: Cards -->
+      <div class="section-label">Cards</div>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-icon">🔧</div>
+          <div class="card-title">Reformas de Baño</div>
+          <div class="card-text">Diseño y ejecución completa de baños. Materiales de primera calidad con garantía de 2 años.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🏠</div>
+          <div class="card-title">Reformas de Cocina</div>
+          <div class="card-text">Transformamos tu cocina en un espacio funcional y moderno. Trámites incluidos.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <div class="card-title">Pintura</div>
+          <div class="card-text">Pintura interior y exterior, empapelado, efectos decorativos. Acabados profesionales.</div>
+          <button class="card-btn">Ver más →</button>
+        </div>
+      </div>
+
+      <!-- SECTION: Badges -->
+      <div class="section-label">Badges</div>
+      <div class="badge-group">
+        <span class="badge badge-default">Empresa</span>
+        <span class="badge badge-accent">+10 años</span>
+        <span class="badge badge-success">Garantía 2 años</span>
+        <span class="badge badge-warning">Presupuesto gratis</span>
+      </div>
+
+      <!-- SECTION: Callout -->
+      <div class="callout">
+        <div class="callout-title">Tipografía</div>
+        <div class="callout-text">Poppins (títulos) + Inter (cuerpo). El azul #11224e transmite confianza corporativa, el naranja #f87b1b genera acción en CTAs.</div>
+      </div>
+
+      <!-- SECTION: Responsive -->
+      <div class="responsive-section">
+        <div class="section-label">Vista Responsive</div>
+        <h2 class="section-title">Comportamiento Multi-Dispositivo</h2>
+        <div class="device-row">
+          <div class="device-col">
+            <div class="device-label">Desktop &gt; 1024px</div>
+            <div class="device-frame device-desktop">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid">
+                  <div class="wf-card"></div><div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+              <div class="chrome"><div class="chrome-dot"></div><div class="chrome-dot"></div><div class="chrome-dot"></div></div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Tablet 768-1024px</div>
+            <div class="device-frame device-tablet">
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero"></div>
+                <div class="wf-grid" style="grid-template-columns:1fr 1fr;">
+                  <div class="wf-card"></div><div class="wf-card"></div>
+                </div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+          <div class="device-col">
+            <div class="device-label">Mobile &lt; 768px</div>
+            <div class="device-frame device-phone">
+              <div class="notch"></div>
+              <div class="screen">
+                <div class="wf-header"><span>LOGO</span></div>
+                <div class="wf-hero" style="height:40px;"></div>
+                <div class="wf-card" style="height:60px;margin-bottom:12px;"></div>
+                <div class="wf-text w-90"></div>
+                <div class="wf-text w-75"></div>
+                <div class="wf-cta"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- NAVIGATION DOTS -->
+  <div class="nav-dots">
+    <button class="nav-dot active" onclick="switchTab('a')" title="Opción A"></button>
+    <button class="nav-dot" onclick="switchTab('b')" title="Opción B"></button>
+    <button class="nav-dot" onclick="switchTab('c')" title="Opción C"></button>
+    <button class="nav-dot" onclick="switchTab('d')" title="Opción D"></button>
+  </div>
+
+  <script>
+    function switchTab(id) {
+      // Hide all tab contents
+      document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.nav-dot').forEach(el => el.classList.remove('active'));
+
+      // Remove all option body classes
+      document.body.classList.remove('option-a', 'option-b', 'option-c', 'option-d');
+
+      // Show selected tab
+      document.getElementById('tab-' + id).classList.add('active');
+      const tabMap = { a: 0, b: 1, c: 2, d: 3 };
+      const dotMap = { a: 0, b: 1, c: 2, d: 3 };
+      document.querySelectorAll('.tab-btn')[tabMap[id]].classList.add('active');
+      document.querySelectorAll('.nav-dot')[dotMap[id]].classList.add('active');
+
+      // Apply body class for CSS variables
+      document.body.classList.add('option-' + id);
+    }
+  </script>
+
+</body>
+</html>

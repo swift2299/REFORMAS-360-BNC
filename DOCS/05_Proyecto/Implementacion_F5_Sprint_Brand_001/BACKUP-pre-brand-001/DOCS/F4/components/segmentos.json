@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "slug": "segmentos",
+  "name": "Segmentos / Customer Segments",
+  "category": "layout",
+  "preview": "preview/component-segmentos.html",
+  "tokensConsumed": [
+    "--bg-surface", "--border-neutral-l1", "--border-accent",
+    "--text-primary", "--text-secondary", "--text-accent",
+    "--icon-accent", "--icon-default",
+    "--space-4", "--space-6", "--space-8",
+    "--text-sm", "--text-xs", "--text-xl",
+    "--weight-bold", "--weight-semibold",
+    "--radius-xl", "--radius-sm", "--radius-full",
+    "--shadow-hover",
+    "--duration-base", "--ease-default"
+  ],
+  "variants": [
+    { "name": "default", "modifiers": [], "description": "Grid 3 columnas con card central destacada" }
+  ],
+  "doNotInvent": ["No crear más de 3 segmentos"]
+}

@@ -1,6 +1,6 @@
 # QA Checklist F1 — Discovery
 
-**Proyecto:** Landing Page Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Responsable:** Agency
 **Estado:** ✅ FASE CERRADA

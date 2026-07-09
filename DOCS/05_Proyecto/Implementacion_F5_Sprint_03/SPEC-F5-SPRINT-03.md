@@ -1181,4 +1181,4 @@ Cerrar el **gap funcional más grande de la landing**: las 5 secciones de conten
 
 ---
 
-*SPEC-F5-SPRINT-03 v1.0 DRAFT · 2026-07-04 · F5 Execute · Reformas 360 BNC Landing*
+*SPEC-F5-SPRINT-03 v1.0 DRAFT · 2026-07-04 · F5 Execute · Reforma 360 BCN Landing*

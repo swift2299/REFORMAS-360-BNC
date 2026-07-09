@@ -1,7 +1,7 @@
 # Brief Producto
 
-**Proyecto:** Landing Page Reformas 360 BNC
-**Cliente:** Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
+**Cliente:** Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Servicio:** Landing Page (`landing`)
 **Versión:** 1.0 — Draft
@@ -10,7 +10,7 @@
 
 ## 1. Resumen Ejecutivo
 
-Reformas 360 BNC es una empresa de reformas y remodelaciones que necesita presencia digital básica. El objetivo principal es transmitir seriedad, profesionalidad y consolidación para generar confianza en clientes potenciales. Al no tener web actual, esta landing será la carta de presentación digital de la empresa.
+Reforma 360 BCN es una empresa de reformas y remodelaciones que necesita presencia digital básica. El objetivo principal es transmitir seriedad, profesionalidad y consolidación para generar confianza en clientes potenciales. Al no tener web actual, esta landing será la carta de presentación digital de la empresa.
 
 ---
 

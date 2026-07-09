@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "slug": "whatsapp",
+  "name": "WhatsApp Float",
+  "category": "action",
+  "preview": "preview/component-whatsapp.html",
+  "tokensConsumed": [
+    "--color-whatsapp", "--bg-whatsapp", "--icon-whatsapp",
+    "--shadow-float",
+    "--space-4", "--space-6",
+    "--radius-full",
+    "--z-whatsapp",
+    "--duration-fast", "--ease-default"
+  ],
+  "domAnatomy": {
+    "root": { "tag": "div", "classes": ["ds-whatsapp-float"] },
+    "children": [
+      { "tag": "a", "classes": ["ds-whatsapp-float__btn"], "attrs": { "href": "https://wa.me/34600000000?text=Hola%2C%20me%20interesa%20un%20presupuesto%20de%20reforma" } }
+    ]
+  },
+  "variants": [
+    { "name": "bottom-right", "modifiers": [], "description": "Posición estándar bottom-right", "example": "<div class='ds-whatsapp-float'><a class='ds-whatsapp-float__btn' href='...' aria-label='Contactar por WhatsApp'><svg>...</svg></a></div>" },
+    { "name": "bottom-left", "modifiers": ["ds-whatsapp-float--left"], "description": "Posición bottom-left para diseños con sidebar izq" }
+  ],
+  "states": ["default", "hover"],
+  "doNotInvent": [
+    "No cambiar el color verde (#25d366) — es brand WhatsApp",
+    "No cambiar la animación pulse por defecto",
+    "No subir el z-index por encima de z-whatsapp (999)"
+  ]
+}

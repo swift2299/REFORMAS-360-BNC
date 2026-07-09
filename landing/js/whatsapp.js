@@ -1,5 +1,5 @@
 /**
- * whatsapp.js — Reformas 360 BNC Landing · Sprint 01
+ * whatsapp.js — Reforma 360 BCN Landing · Sprint 01
  * SPEC: SPEC-F5-SPRINT-01
  * PLAN: implementation-plan-F5-SPRINT-01-PART-B.md (Phase 5 / T-05)
  * Autor: IA · 2026-07-04

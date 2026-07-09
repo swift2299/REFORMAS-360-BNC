@@ -142,7 +142,7 @@ Y a partir de 900 el header se rompe porque:
 #### 2.1.1 Header mobile (≤767px) — AMPLIACIÓN (RED descubrió bug)
 
 ```
-[🍔]  [logo símbolo]  [Reformas 360 BNC]              [CTA Presupuesto]
+[🍔]  [logo símbolo]  [Reforma 360 BCN]              [CTA Presupuesto]
                                      ↑ siempre visible (FIX: antes display:none)
 - Hamburger visible (botón ☰)
 - Logo: símbolo + nombre a la derecha del símbolo **← NOMBRE VISIBLE (nuevo)**
@@ -167,7 +167,7 @@ Y a partir de 900 el header se rompe porque:
 
 **Justificación del ancho a 390px:**
 - Logo símbolo: 32px
-- Logo__name a 14px Montserrat Bold: ~150px ("Reformas 360 BNC")
+- Logo__name a 14px Montserrat Bold: ~150px ("Reforma 360 BCN")
 - gap (space-2): 8px
 - **Subtotal logo: ~190px**
 - Hamburger: 44px (tap target WCAG)
@@ -182,7 +182,7 @@ Y a partir de 900 el header se rompe porque:
 **Justificación del layout:**
 
 A 900px de ancho, el viewport no tiene espacio para:
-- Logo símbolo (~40px) + nombre completo "Reformas 360 BNC" (~180px a 16px bold)
+- Logo símbolo (~40px) + nombre completo "Reforma 360 BCN" (~180px a 16px bold)
 - Nav inline con 6 links (~420px a 14px)
 - Lang-selector (~50px)
 - CTA "Presupuesto gratis" (~160px)
@@ -245,7 +245,7 @@ En tablet 768-1023: ocultar `secondary` → quedan 4 links + logo + lang + CTA.
 #### 2.1.3 Header desktop (≥1024px) — MANTIENE
 
 ```
-[logo símbolo]  [Reformas 360 BNC]  [Inicio Servicios Portfolio Testimonios Contacto FAQ]  [🌐 ES]  [CTA Presupuesto]
+[logo símbolo]  [Reforma 360 BCN]  [Inicio Servicios Portfolio Testimonios Contacto FAQ]  [🌐 ES]  [CTA Presupuesto]
 ```
 
 Layout actual intacto, todas las reglas `min-width: 1024px` se mantienen.
@@ -364,7 +364,7 @@ Añadir una sola media query nueva + ajustar la regla global que actualmente se 
 |--------|-----------|
 | Romper regresión desktop (≥1024) | Media query scoped a `max-width: 1023.98px`, no toca reglas `min-width: 1024` |
 | Cambio en nav links interfiere con smooth scroll | Solo se añade atributo `data-priority`, no se cambia `href` ni selector JS |
-| `logo__name` se sale en tablet con tamaño base | `font-size: var(--text-base)` ya validado en F4 con el texto "Reformas 360 BNC" (~180px → ~160px) |
+| `logo__name` se sale en tablet con tamaño base | `font-size: var(--text-base)` ya validado en F4 con el texto "Reforma 360 BCN" (~180px → ~160px) |
 | CTA móvil cambia de tamaño | La regla móvil actual (≤767) sigue aplicando, no se solapa con tablet |
 
 ---

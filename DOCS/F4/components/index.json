@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "name": "Reformas 360 BNC — Component Inventory",
+  "name": "Reforma 360 BCN — Component Inventory",
   "generated": "2026-07-01",
   "components": [
     { "slug": "buttons", "name": "Button", "category": "action", "file": "buttons.json" },

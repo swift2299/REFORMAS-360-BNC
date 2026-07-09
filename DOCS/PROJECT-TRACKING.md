@@ -1,4 +1,4 @@
-﻿# Project Tracking — Landing Page Reformas 360 BNC
+# Project Tracking — Landing Page Reforma 360 BCN
 
 |**Última actualización:** 2026-07-04
 | **Fase actual:** | F5 Execute 🟡 EN PROGRESO (Sprints 01-06 cerrados ✅) |
@@ -11,7 +11,7 @@
 
 | Campo | Valor |
 |-------|-------|
-| Cliente | Reformas 360 BNC |
+| Cliente | Reforma 360 BCN |
 | Proyecto | Landing Page Básica |
 | Servicio | `landing` |
 | Fecha inicio | 2026-07-01 |
@@ -96,7 +96,7 @@
   - `logo-symbol--white.svg` — blanco total (sin acento) para fondos muy oscuros/negro
   - `logo-symbol--orange.svg` — naranja destacado (blanco + naranja duplicado) para CTAs/badges
   - `logo-symbol--negative.svg` — inversión completa (naranja + azul oscuro) para ferias/packaging
-  - **Nombre "Reformas 360 BNC"**: NUNCA como path SVG — siempre `<span class="logo__name">` con Montserrat Bold
+  - **Nombre "Reforma 360 BCN"**: NUNCA como path SVG — siempre `<span class="logo__name">` con Montserrat Bold
   - **Regla de transparencia**: el SVG se mezcla con el fondo donde se coloque — seleccionar variante según fondo, NO añadir fondos al SVG
 
 ### De F2 (Research)
@@ -343,12 +343,12 @@
 - [x] 3.X.1.4 Incluir `checklist_datos_cliente` para tracking de qué falta ✅
 
 #### 3.X.2 Datos de empresa mockeados
-- [x] 3.X.2.1 Nombre: Reformas 360 BNC ✅
+- [x] 3.X.2.1 Nombre: Reforma 360 BCN ✅
 - [x] 3.X.2.2 Tagline: "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona" ✅
 - [x] 3.X.2.3 Dirección: Carrer de Girona XX, Principal, 08010 Barcelona (mock) ✅
 - [x] 3.X.2.4 Teléfono: +34 93X XX XX XX (mock — solicitar al cliente) ✅
 - [x] 3.X.2.5 WhatsApp: +34 600 000 000 (mock — solicitar al cliente) ✅
-- [x] 3.X.2.6 Email: info@reformas360bnc.com (mock) ✅
+- [x] 3.X.2.6 Email: info@reforma360bcn.com (mock) ✅
 - [x] 3.X.2.7 Horario: L-V 9:00-18:00, S 10:00-14:00 (mock — solicitar al cliente) ✅
 - [x] 3.X.2.8 Coordenadas GPS: lat 41.3891, lon 2.1749 (mock — solicitar al cliente) ✅
 

@@ -1,4 +1,4 @@
-# CSS Classes Reference — Reformas 360 BNC Landing
+# CSS Classes Reference — Reforma 360 BCN Landing
 
 > **Documento canónico de naming de clases CSS del proyecto.**
 > Resuelve la confusión surgida en Sprint 01 sobre qué nombres usar, dónde están definidos, y cómo evitar colisiones entre clases section-level del Sprint 01 y clases `.ds-*` del F4 Design System.
@@ -75,7 +75,7 @@ Definidas en `landing/css/styles.css`. **Total: 21 clases**.
 | `.site-header__cta` | idem | Botón "Presupuesto gratis" | Posiciona CTA a la derecha del header | ✅ Implementado |
 | `.logo` | idem | `<a class="logo">` | Wrapper del logo | ✅ Implementado |
 | `.logo__symbol` | idem | `<img>` del logo | Imagen 32×32 | ✅ Implementado |
-| `.logo__name` | idem | `<span>` con el nombre "Reformas 360 BNC" | Texto al lado del símbolo (R4: NUNCA en SVG) | ✅ Implementado |
+| `.logo__name` | idem | `<span>` con el nombre "Reforma 360 BCN" | Texto al lado del símbolo (R4: NUNCA en SVG) | ✅ Implementado |
 | `.site-nav` | idem | `<nav class="site-nav">` | Nav horizontal desktop (display:none en mobile) | ✅ Implementado |
 | `.site-nav__link` | idem | `<a>` items de la nav desktop | Link individual | ⚠️ **DEFINIDA PERO NO USADA en Sprint 01** (clases link + estructura aparecen en HTML, falta estilo del link individual si Sprint 02 quiere destacado hover) |
 | `.hamburger` | idem | `<button class="hamburger">` | Botón mobile, display:none en ≥768px | ✅ Implementado |

@@ -1,0 +1,348 @@
+﻿{
+  "schema_version": "1.0",
+  "last_updated": "2026-07-01",
+  "status": "MOCK — reemplazar con datos reales del cliente",
+  "notes": "Este archivo es la FUENTE DE VERDAD para todos los datos de contacto, empresa y contenido de la landing. Cuando el cliente facilite datos reales, actualizar este archivo y regenerate la web.",
+
+  "empresa": {
+    "nombre_completo": "Reformas 360 BNC",
+    "nombre_fiscal": "Reformas 360 BNC S.L.",
+    "nif": "B-XXXXXXXX",
+    "tagline": "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona",
+    "descripcion_corta": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
+    "direccion": {
+      "calle": "Carrer de Girona",
+      "numero": "XX",
+      "piso": "Principal",
+      "cp": "08010",
+      "ciudad": "Barcelona",
+      "provincia": "Barcelona",
+      "pais": "España"
+    },
+    "geolocalizacion": {
+      "latitud": "41.3891",
+      "longitud": "2.1749"
+    },
+    "horario": {
+      "lunes_a_viernes": {"apertura": "09:00", "cierre": "18:00"},
+      "sabado": {"apertura": "10:00", "cierre": "14:00"},
+      "domingo": {"apertura": null, "cierre": null, "nota": "Cerrado"}
+    },
+    "contacto": {
+      "telefono_principal": "+34 93X XX XX XX",
+      "telefono_whatsapp": "+34 600 000 000",
+      "email": "info@reformas360bnc.com",
+      "email_presupuestos": "presupuestos@reformas360bnc.com"
+    },
+    "redes_sociales": {
+      "instagram": null,
+      "facebook": null,
+      "linkedin": null,
+      "google_reviews": null,
+      "nota": "Pendiente de cliente — NO incluir hasta que faciliten URLs reales"
+    }
+  },
+
+  "stats": {
+    "anos_experiencia": null,
+    "reformas_completadas": null,
+    "clientes_satisfechos": null,
+    "equipo_en_plantilla": null,
+    "nota": "SOLICITAR AL CLIENTE — NO inventar. Estas cifras van en la sección 5 (Stats numéricas) y en Schema LocalBusiness."
+  },
+
+  "servicios": [
+    {
+      "id": "reforma-integral",
+      "nombre": "Reforma Integral",
+      "nombre_publico": "Reforma integral de pisos y casas",
+      "descripcion_corta": "Transformamos tu hogar al completo con un presupuesto cerrado y plazos garantizados.",
+      "descripcion_larga": "Nos encargamos de todo: albañilería, electricidad, fontanería, pintura y acabados. Presupuesto detallado por contrato desde el primer día.",
+      "icono": "🔨",
+      "keywords_asociadas": ["reforma integral barcelona", "reforma piso barcelona", "reforma casa barcelona"]
+    },
+    {
+      "id": "reforma-cocinas",
+      "nombre": "Reforma Cocinas",
+      "nombre_publico": "Reforma de cocinas",
+      "descripcion_corta": "Diseñamos y ejecutamos tu cocina ideal con plazos cerrados y sin sorpresas.",
+      "descripcion_larga": "Desde el replanteo hasta la entrega final. Trabajamos con proveedores de mobiliario y electrodoméstios para ofrecer un servicio completo.",
+      "icono": "🍳",
+      "keywords_asociadas": ["reforma cocina barcelona", "reforma cocina barcelona precio"]
+    },
+    {
+      "id": "reforma-banos",
+      "nombre": "Reforma Baños",
+      "nombre_publico": "Reforma de baños",
+      "descripcion_corta": "Reforma tu baño con acabados profesionales y un presupuesto que no cambia.",
+      "descripcion_larga": "Cambio completo de sanitarios, suelos, paredes, electricidad y fontanería. Garantía de 2 años en todos los trabajos.",
+      "icono": "🚿",
+      "keywords_asociadas": ["reforma bano barcelona", "reforma bano barcelona presupuesto"]
+    },
+    {
+      "id": "pintura-acabados",
+      "nombre": "Pintura y Acabados",
+      "nombre_publico": "Pintura y acabados",
+      "descripcion_corta": "Pintura interior y exterior, goteléeliminado,empaste y acabados de calidad.",
+      "descripcion_larga": "Servicio de pintura con materiales de primera calidad. Incluimos preparación de superficies, empaste y pintura final.",
+      "icono": "🎨",
+      "keywords_asociadas": ["pintura barcelona", "pintura pisos barcelona"]
+    },
+    {
+      "id": "comunidades",
+      "nombre": "Comunidades de Vecinos",
+      "nombre_publico": "Reformas para Comunidades de vecinos",
+      "descripcion_corta": "Especialistas en reformas de zonas comunes: portales, fachadas, ascensores y áreas comunitarias.",
+      "descripcion_larga": "Trabajamos para comunidades de vecinos con proyectos de reforma de portales, tratamiento de fachadas, instalación de ascensores y mejora de zonas comunes. Gestión completa de licencias y comunicación con el presidente de la comunidad.",
+      "icono": "🏢",
+      "keywords_asociadas": ["reformas comunidades barcelona", "reforma fachada comunidad barcelona", "empresa reformas comunidades barcelona"],
+      "destacado": true,
+      "nota": "Nicho diferenciador vs competencia — tratar como servicio destacado en landing"
+    },
+    {
+      "id": "empresas",
+      "nombre": "Empresas y Locales",
+      "nombre_publico": "Reformas para empresas y locales",
+      "descripcion_corta": "Reforma integral de locales comerciales y oficinas en Barcelona con mínima interrupción de tu actividad.",
+      "descripcion_larga": "Especialistas en reformas de locales comerciales y oficinas. Trabajamos en horarios flexibles para no interrumpir tu actividad. Presupuesto cerrado y plazos garantizados.",
+      "icono": "💼",
+      "keywords_asociadas": ["reforma local comercial barcelona", "reforma oficina barcelona"]
+    }
+  ],
+
+  "faq": [
+    {
+      "id": 1,
+      "pregunta": "¿Cuánto cuesta una reforma integral en Barcelona?",
+      "respuesta": "El coste depende de los metros cuadrados, el estado actual de la vivienda y la calidad de acabados elegida. Para un presupuesto preciso necesitamos hacer una visita gratuita de medición. Llámanos y te damos un presupuesto cerrado sin sorpresas."
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Cuánto tiempo tarda una reforma integral?",
+      "respuesta": "Una reforma integral de un piso de 80m² suele durar entre 6 y 10 semanas, dependiendo de la complejidad. En la visita gratuita te damos un plazo cerrado por escrito en el contrato."
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Trabajáis con personal propio o subcontratáis?",
+      "respuesta": "Trabajamos con equipo propio en las partidas principales (albañilería, fontanería, electricidad). Los gremios especializados (cristalería, aluminio, electrodomésticos) los subcontratamos con empresas de confianza que ya han trabajado con nosotros, siempre bajo nuestra supervisión directa."
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Ofrecéis garantía en los trabajos?",
+      "respuesta": "Sí. Todos nuestros trabajos incluyen garantía por escrito de 2 años para reformas de baños y cocinas, y de 1 año para trabajos de pintura y acabados. La garantía cubre materiales y mano de obra."
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Hacéis reformas en Comunidades de vecinos?",
+      "respuesta": "Sí, somos especialistas en reformas de comunidades de vecinos. Trabajamos portales, fachadas, instalaciones de ascensores y zonas comunes. Gestionamos las licencias necesarias y nos coordinamos con el presidente de la comunidad para minimizar molestias a los vecinos."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Qué zonas de Barcelona cubrís?",
+      "respuesta": "Damos servicio en toda Barcelona ciudad y área metropolitana: Eixample, Gràcia, Sarrià, Horta, Sant Martí, Sants, y también L'Hospitalet, Badalona, Santa Coloma y Sant Adrià."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Cómo es el proceso para pedir un presupuesto?",
+      "respuesta": "Simple: 1) Contacta por teléfono, WhatsApp o el formulario. 2) Visitamos tu vivienda para tomar medidas y conocer el estado actual. 3) Te enviamos un presupuesto detallado y cerrado en 48-72h. 4) Si te interesa, firmamos contrato y arrancamos."
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Puedo ver ejemplos de reformas que hayáis hecho?",
+      "respuesta": "Sí. En nuestra sección de proyectos puedes ver trabajos realizados en diferentes barrios de Barcelona. Además, en la visita gratuita te mostramos fotos de reformas similares a la tuya. También puedes visitarnos en nuestras obras en curso si lo prefieres."
+    }
+  ],
+
+  "testimonios": [
+    {
+      "id": 1,
+      "nombre": null,
+      "servicio": "Reforma integral · Eixample",
+      "zona": "Eixample, Barcelona",
+      "quote": "Estamos muy contentos con la reforma. Cumplieron los plazos cerrados en el contrato y el presupuesto no cambió ni un euro. El equipo propio de la empresa se ocupó de todo y el resultado es excelente.",
+      "estrellas": 5,
+      "foto": null,
+      "nota": "SOLICITAR AL CLIENTE — nombre real, foto (o usar placeholder), confirmar que podemos usarlo"
+    },
+    {
+      "id": 2,
+      "nombre": null,
+      "servicio": "Reforma de comunidad · Sant Martí",
+      "zona": "Sant Martí, Barcelona",
+      "quote": "La reforma del portal y la fachada quedó espectacular. Muy profesionales, se coordinaron con el presidente de la comunidad y cumplieron los plazos. Los vecinos están encantados.",
+      "estrellas": 5,
+      "foto": null,
+      "nota": "SOLICITAR AL CLIENTE — es importante tener al menos 1 testimonio de Comunidades"
+    },
+    {
+      "id": 3,
+      "nombre": null,
+      "servicio": "Reforma de cocina · Gràcia",
+      "zona": "Gràcia, Barcelona",
+      "quote": "Reformaron la cocina en 3 semanas. El diseño lo hicimos juntos y el resultado superó nuestras expectativas. El presupuesto era cerrado y no hubo sorpresas.",
+      "estrellas": 5,
+      "foto": null,
+      "nota": "SOLICITAR AL CLIENTE"
+    },
+    {
+      "id": 4,
+      "nombre": null,
+      "servicio": "Reforma de baño · Sarrià",
+      "zona": "Sarrià, Barcelona",
+      "quote": "El baño quedó perfecto. Los fontaneros y electricistas del equipo propio hicieron un trabajo impecable. El precio cerrado del presupuesto se respetó al céntimo.",
+      "estrellas": 5,
+      "foto": null,
+      "nota": "SOLICITAR AL CLIENTE"
+    },
+    {
+      "id": 5,
+      "nombre": null,
+      "servicio": "Reforma local comercial · Eixample",
+      "zona": "Eixample, Barcelona",
+      "quote": "Reformaron nuestro local de 120m² en 5 semanas. Trabajaron en horario nocturno para no cerrar la tienda de al lado. Extremadamente profesionales.",
+      "estrellas": 5,
+      "foto": null,
+      "nota": "SOLICITAR AL CLIENTE — testimony de Empresas"
+    }
+  ],
+
+  "portafolio": [
+    {
+      "id": 1,
+      "titulo": "Reforma integral Eixample",
+      "descripcion": "Reforma completa de piso de 85m² en el Eixample. Cocina abierta al salón, baño renovado y suelos de madera.",
+      "tipo": "reforma-integral",
+      "zona": "Eixample",
+      "metros_cuadrados": 85,
+      "duracion": "8 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "SOLICITAR AL CLIENTE — fotos reales de proyectos"
+    },
+    {
+      "id": 2,
+      "titulo": "Reforma cocina Gràcia",
+      "descripcion": "Diseño y ejecución de cocina de 18m² con isla central. Mobiliario a medida y electrodomésticos integrados.",
+      "tipo": "reforma-cocinas",
+      "zona": "Gràcia",
+      "metros_cuadrados": 18,
+      "duracion": "4 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "SOLICITAR AL CLIENTE"
+    },
+    {
+      "id": 3,
+      "titulo": "Reforma comunidad Sant Martí",
+      "descripcion": "Reforma integral de zonas comunes: portal renovado, fachada rehabilitada y nueva iluminación LED.",
+      "tipo": "comunidades",
+      "zona": "Sant Martí",
+      "metros_cuadrados": null,
+      "duracion": "10 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "CRÍTICO — es el diferenciador de Comunidades. SOLICITAR FOTOS REALES."
+    },
+    {
+      "id": 4,
+      "titulo": "Reforma baño Sarrià",
+      "descripcion": "Cambio completo de baño de 7m². Sanitarios, suelo radiante,GRP y mueble a medida.",
+      "tipo": "reforma-banos",
+      "zona": "Sarrià",
+      "metros_cuadrados": 7,
+      "duracion": "3 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "SOLICITAR AL CLIENTE"
+    },
+    {
+      "id": 5,
+      "titulo": "Reforma local comercial Eixample",
+      "descripcion": "Reforma de local de 120m² para tienda de moda. Estructura abierta, pavimento industrial y'éclairage decorativo.",
+      "tipo": "empresas",
+      "zona": "Eixample",
+      "metros_cuadrados": 120,
+      "duracion": "5 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "SOLICITAR AL CLIENTE"
+    },
+    {
+      "id": 6,
+      "titulo": "Reforma comunidad Horta",
+      "descripcion": "Instalación de ascensor en comunidad de 12 vecinos. Obra de estructura, shaft y puesta en marcha.",
+      "tipo": "comunidades",
+      "zona": "Horta",
+      "metros_cuadrados": null,
+      "duracion": "14 semanas",
+      "fotos": {
+        "antes": null,
+        "despues": null
+      },
+      "nota": "CRÍTICO — segundo proyecto Comunidades. SOLICITAR FOTOS."
+    }
+  ],
+
+  "legal": {
+    "aviso_legal": {
+      "contenido": null,
+      "nota": "SOLICITAR a asesor legal o usar plantilla estándar de AECE"
+    },
+    "politica_privacidad": {
+      "contenido": null,
+      "nota": "SOLICITAR a asesor legal o usar plantilla AEPD (agenciaespañoladedatospersonales.es)"
+    },
+    "politica_cookies": {
+      "contenido": null,
+      "nota": "Usar solución técnica: Cookiebot o OneTrust + política estándar"
+    }
+  },
+
+  "checklist_datos_cliente": {
+    "datos_empresa": {
+      "nombre_fiscal": {"status": "pendiente", "valor_mock": "Reformas 360 BNC S.L."},
+      "nif": {"status": "pendiente", "valor_mock": "B-XXXXXXXX"},
+      "direccion_completa": {"status": "pendiente", "valor_mock": "Carrer de Girona XX, Principal, 08010 Barcelona"},
+      "telefono": {"status": "pendiente", "valor_mock": "+34 93X XX XX XX"},
+      "whatsapp": {"status": "pendiente", "valor_mock": "+34 600 000 000"},
+      "email": {"status": "pendiente", "valor_mock": "info@reformas360bnc.com"},
+      "horario": {"status": "pendiente", "valor_mock": "L-V 9:00-18:00, S 10:00-14:00"}
+    },
+    "stats": {
+      "anos_experiencia": {"status": "pendiente", "valor_mock": null},
+      "reformas_completadas": {"status": "pendiente", "valor_mock": null},
+      "clientes_satisfechos": {"status": "pendiente", "valor_mock": null},
+      "equipo_plantilla": {"status": "pendiente", "valor_mock": null}
+    },
+    "testimonios": {
+      "testimonio_1_particular": {"status": "pendiente", "valor_mock": "Placeholder — reforma particular"},
+      "testimonio_2_comunidad": {"status": "pendiente", "valor_mock": "Placeholder — reforma comunidad"},
+      "testimonio_3_cocina": {"status": "pendiente", "valor_mock": "Placeholder — reforma cocina"}
+    },
+    "portafolio": {
+      "fotos_proyectos": {"status": "pendiente", "valor_mock": null, "nota": "MINIMO 3 proyectos reales para publicar"},
+      "proyecto_comunidad": {"status": "critico", "nota": "minimo 1 proyecto de comunidad para usar como proof of concept"}
+    },
+    "legal": {
+      "aviso_legal": {"status": "pendiente", "valor_mock": null},
+      "politica_privacidad": {"status": "pendiente", "valor_mock": null}
+    },
+    "redes": {
+      "instagram": {"status": "pendiente", "valor_mock": null},
+      "facebook": {"status": "pendiente", "valor_mock": null},
+      "linkedin": {"status": "pendiente", "valor_mock": null}
+    }
+  },
+
+  "version": "1.0-mock"
+}

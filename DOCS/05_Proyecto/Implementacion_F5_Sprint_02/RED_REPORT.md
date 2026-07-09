@@ -35,7 +35,7 @@
 | # | Invariante | Estado RED | Fuente |
 |---|---|:---:|---|
 | I-01 | Logo en header usa `logo-symbol.svg` (variante default) | ✅ | i18n-002 VERIFY §2.1 |
-| I-02 | Nombre "Reformas 360 BNC" como `<span>` HTML, no dentro del SVG | ✅ | R5 AGENTS |
+| I-02 | Nombre "Reforma 360 BCN" como `<span>` HTML, no dentro del SVG | ✅ | R5 AGENTS |
 | I-03 | Selector de idioma con 3 opciones (es/ca/en) | ✅ | i18n-001 |
 | I-04 | 70 elementos traducibles con `data-i18n` / `data-i18n-attr` | ✅ | i18n-002 |
 | I-05 | 4 `<link rel="alternate" hreflang>` en `<head>` | ✅ | i18n-002 D-03 |

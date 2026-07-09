@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "slug": "testimonials",
+  "name": "Testimonials",
+  "category": "display",
+  "preview": "preview/component-testimonials.html",
+  "tokensConsumed": ["--bg-surface", "--bg-base", "--border-neutral-l1", "--border-accent", "--text-primary", "--text-secondary", "--text-tertiary", "--color-warning", "--space-4", "--space-6", "--text-xs", "--text-sm", "--text-2xl", "--weight-semibold", "--weight-bold", "--leading-relaxed", "--radius-full", "--radius-lg"],
+  "variants": [{ "name": "grid-3-plus-2", "modifiers": [], "description": "3 columnas primera fila + 2 columnas segunda fila centrada" }],
+  "doNotInvent": ["5 testimonios exactos — 1 particular, 1 comunidad, 1 cocina, 1 baño, 1 empresa. No cambiar a 3 o 4."]
+}

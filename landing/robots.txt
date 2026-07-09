@@ -1,5 +1,5 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://reformas360bnc.com/sitemap.xml
+Sitemap: https://reforma360bcn.com/sitemap.xml

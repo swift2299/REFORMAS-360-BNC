@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Imagen pendiente — reforma de baño">
+  <rect width="800" height="600" fill="#e8e6e1"/>
+  <g fill="none" stroke="#8a7e6b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="80" y="80" width="640" height="440" rx="12"/>
+    <line x1="80" y1="200" x2="720" y2="200"/>
+    <circle cx="240" cy="320" r="40"/>
+    <rect x="360" y="280" width="220" height="120" rx="8"/>
+  </g>
+  <text x="400" y="540" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="20" font-weight="600" fill="#5a4f3f">Imagen pendiente · Reforma baño Sarrià</text>
+</svg>

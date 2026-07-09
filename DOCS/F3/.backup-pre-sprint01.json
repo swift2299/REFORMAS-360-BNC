@@ -1,12 +1,12 @@
-﻿{
+{
   "schema_version": "1.0",
   "last_updated": "2026-07-01",
   "status": "MOCK — reemplazar con datos reales del cliente",
   "notes": "Este archivo es la FUENTE DE VERDAD para todos los datos de contacto, empresa y contenido de la landing. Cuando el cliente facilite datos reales, actualizar este archivo y regenerate la web.",
 
   "empresa": {
-    "nombre_completo": "Reformas 360 BNC",
-    "nombre_fiscal": "Reformas 360 BNC S.L.",
+    "nombre_completo": "Reforma 360 BCN",
+    "nombre_fiscal": "Reforma 360 BCN S.L.",
     "nif": "B-XXXXXXXX",
     "tagline": "Reforma tu hogar sin sorpresas — Equipo propio en Barcelona",
     "descripcion_corta": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
@@ -31,8 +31,8 @@
     "contacto": {
       "telefono_principal": "+34 93X XX XX XX",
       "telefono_whatsapp": "+34 600 000 000",
-      "email": "info@reformas360bnc.com",
-      "email_presupuestos": "presupuestos@reformas360bnc.com"
+      "email": "info@reforma360bcn.com",
+      "email_presupuestos": "presupuestos@reforma360bcn.com"
     },
     "redes_sociales": {
       "instagram": null,
@@ -310,12 +310,12 @@
 
   "checklist_datos_cliente": {
     "datos_empresa": {
-      "nombre_fiscal": {"status": "pendiente", "valor_mock": "Reformas 360 BNC S.L."},
+      "nombre_fiscal": {"status": "pendiente", "valor_mock": "Reforma 360 BCN S.L."},
       "nif": {"status": "pendiente", "valor_mock": "B-XXXXXXXX"},
       "direccion_completa": {"status": "pendiente", "valor_mock": "Carrer de Girona XX, Principal, 08010 Barcelona"},
       "telefono": {"status": "pendiente", "valor_mock": "+34 93X XX XX XX"},
       "whatsapp": {"status": "pendiente", "valor_mock": "+34 600 000 000"},
-      "email": {"status": "pendiente", "valor_mock": "info@reformas360bnc.com"},
+      "email": {"status": "pendiente", "valor_mock": "info@reforma360bcn.com"},
       "horario": {"status": "pendiente", "valor_mock": "L-V 9:00-18:00, S 10:00-14:00"}
     },
     "stats": {

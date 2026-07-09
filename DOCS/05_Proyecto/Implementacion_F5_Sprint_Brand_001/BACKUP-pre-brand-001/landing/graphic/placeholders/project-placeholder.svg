@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+  <rect x="32" y="56" width="336" height="208" rx="10" stroke-opacity="0.18"/>
+  <path d="M120 196 L200 116 L280 196" stroke-opacity="0.45"/>
+  <path d="M148 196 V252 H252 V196" stroke-opacity="0.45"/>
+  <path d="M180 252 V220 H220 V252" stroke-opacity="0.45"/>
+  <circle cx="200" cy="92" r="4" fill="currentColor" stroke="none" stroke-opacity="0.35"/>
+</svg>

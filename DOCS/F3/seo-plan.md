@@ -1,7 +1,7 @@
-﻿# SEO On-Page Plan — Landing Reformas 360 BNC
+# SEO On-Page Plan — Landing Reforma 360 BCN
 
-**Proyecto:** Landing Page Reformas 360 BNC
-**Cliente:** Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
+**Cliente:** Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Fase:** F3 Strategy → 3.2 SEO Plan
 **Diseño:** Opción A — Mediterráneo (#2c3e50 + #d35400)
@@ -26,7 +26,7 @@ Plan SEO on-page para la landing basado en:
 ### Propuesta principal
 
 ```
-Reformas Integrales en Barcelona | Reformas 360 BNC
+Reformas Integrales en Barcelona | Reforma 360 BCN
 ```
 
 **Análisis:**
@@ -38,7 +38,7 @@ Reformas Integrales en Barcelona | Reformas 360 BNC
 ### Variante B (con beneficio, alternativa)
 
 ```
-Reformas sin Sorpresas en Barcelona | Reformas 360 BNC
+Reformas sin Sorpresas en Barcelona | Reforma 360 BCN
 ```
 
 **Análisis:**
@@ -204,7 +204,7 @@ Reforma tu hogar sin sorpresas — Equipo propio en Barcelona
 ### URL principal
 
 ```
-https://reformas360bnc.com/
+https://reforma360bcn.com/
 ```
 
 **Análisis:** raíz limpia, sin slug (es landing única).
@@ -233,7 +233,7 @@ https://reformas360bnc.com/
 
 | Tipo | Formato alt text | Ejemplo |
 |---|---|---|
-| Logo | "Logo Reformas 360 BNC" | "Logo Reformas 360 BNC" |
+| Logo | "Logo Reforma 360 BCN" | "Logo Reforma 360 BCN" |
 | Hero | "[servicio] en [zona]" | "Reforma integral de piso en Eixample, Barcelona" |
 | Servicio | "Servicio: [nombre]" | "Servicio de reforma de cocinas en Barcelona" |
 | Segmento | "Reformas para [tipo cliente]" | "Reformas para Comunidades de vecinos en Barcelona" |
@@ -262,9 +262,9 @@ https://reformas360bnc.com/
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Reformas 360 BNC",
-  "url": "https://reformas360bnc.com",
-  "logo": "https://reformas360bnc.com/assets/logo.png",
+  "name": "Reforma 360 BCN",
+  "url": "https://reforma360bcn.com",
+  "logo": "https://reforma360bcn.com/assets/logo.png",
   "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.",
   "address": {
     "@type": "PostalAddress",
@@ -293,10 +293,10 @@ https://reformas360bnc.com/
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://reformas360bnc.com/#business",
-  "name": "Reformas 360 BNC",
-  "image": "https://reformas360bnc.com/assets/hero.jpg",
-  "url": "https://reformas360bnc.com",
+  "@id": "https://reforma360bcn.com/#business",
+  "name": "Reforma 360 BCN",
+  "image": "https://reforma360bcn.com/assets/hero.jpg",
+  "url": "https://reforma360bcn.com",
   "telephone": "+34-93X-XX-XX-XX",
   "priceRange": "€€",
   "address": {
@@ -351,7 +351,7 @@ https://reformas360bnc.com/
   "@type": "Service",
   "serviceType": "Reforma integral de viviendas",
   "provider": {
-    "@id": "https://reformas360bnc.com/#business"
+    "@id": "https://reforma360bcn.com/#business"
   },
   "areaServed": {
     "@type": "City",
@@ -397,7 +397,7 @@ https://reformas360bnc.com/
   },
   "reviewBody": "[Quote del cliente]",
   "itemReviewed": {
-    "@id": "https://reformas360bnc.com/#business"
+    "@id": "https://reforma360bcn.com/#business"
   }
 }
 ```
@@ -440,25 +440,25 @@ https://reformas360bnc.com/
   <meta name="geo.placename" content="Barcelona">
   <meta name="robots" content="index, follow">
 
-  <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
+  <title>Reformas Integrales en Barcelona | Reforma 360 BCN</title>
   <meta name="description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. Expertos en Comunidades. Presupuesto gratis.">
 
-  <link rel="canonical" href="https://reformas360bnc.com/">
+  <link rel="canonical" href="https://reforma360bcn.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bnc.com/">
-  <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta property="og:url" content="https://reforma360bcn.com/">
+  <meta property="og:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita.">
-  <meta property="og:image" content="https://reformas360bnc.com/assets/og-image.jpg">
+  <meta property="og:image" content="https://reforma360bcn.com/assets/og-image.jpg">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:site_name" content="Reformas 360 BNC">
+  <meta property="og:site_name" content="Reforma 360 BCN">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita.">
-  <meta name="twitter:image" content="https://reformas360bnc.com/assets/og-image.jpg">
+  <meta name="twitter:image" content="https://reforma360bcn.com/assets/og-image.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -523,7 +523,7 @@ https://reformas360bnc.com/
   ```
   User-agent: *
   Allow: /
-  Sitemap: https://reformas360bnc.com/sitemap.xml
+  Sitemap: https://reforma360bcn.com/sitemap.xml
   ```
 - [ ] Sin contenido duplicado (no www vs no-www)
 - [ ] HTTPS activo (certificado SSL)
@@ -548,7 +548,7 @@ https://reformas360bnc.com/
 | Decisión | Bloquea | Quién decide |
 |---|---|---|
 | ¿URL `/comunidades` o solo sección? | F5 sección Comunidades | Cliente |
-| Dominio final (ej: reformas360bnc.com) | Deploy F7 | Cliente |
+| Dominio final (ej: reforma360bcn.com) | Deploy F7 | Cliente |
 | Datos reales empresa (dirección, horario, teléfono) | Schema LocalBusiness + Footer | Cliente |
 | Teléfono y email de contacto | Header + Footer + Schema | Cliente |
 | URLs redes sociales | Schema Organization sameAs | Cliente |

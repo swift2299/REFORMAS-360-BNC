@@ -1,4 +1,4 @@
-# Inventario de textos — Landing Reformas 360 BNC
+# Inventario de textos — Landing Reforma 360 BCN
 
 > **Proposito:** guia de referencia rapida para localizar cualquier texto visible de la landing
 > (`landing/index.html` + `landing/i18n/*.json`) y saber donde editarlo. Generado automaticamente
@@ -91,7 +91,7 @@ _Entradas: 1._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `title` | meta/SEO | — | L14 | Reformas Integrales en Barcelona \| Reformas 360 BNC | Reformas Integrales en Barcelona \| Reformas 360 BNC | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 1 | `title` | meta/SEO | — | L14 | Reformas Integrales en Barcelona \| Reforma 360 BCN | Reformas Integrales en Barcelona \| Reforma 360 BCN | (no aplica · sólo ES) | (no aplica · sólo ES) |
 
 ### Head — meta
 
@@ -107,9 +107,9 @@ _Entradas: 3._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `og:title` | meta/SEO | — | L26 | Reformas Integrales en Barcelona \| Reformas 360 BNC | Reformas Integrales en Barcelona \| Reformas 360 BNC | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 1 | `og:title` | meta/SEO | — | L26 | Reformas Integrales en Barcelona \| Reforma 360 BCN | Reformas Integrales en Barcelona \| Reforma 360 BCN | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 2 | `og:description` | meta/SEO | — | L27 | Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. | Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. | (no aplica · sólo ES) | (no aplica · sólo ES) |
-| 3 | `og:image:alt` | meta/SEO | — | L31 | Reformas 360 BNC — Empresa de reformas integrales en Barcelona | Reformas 360 BNC — Empresa de reformas integrales en Barcelona | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 3 | `og:image:alt` | meta/SEO | — | L31 | Reforma 360 BCN — Empresa de reformas integrales en Barcelona | Reforma 360 BCN — Empresa de reformas integrales en Barcelona | (no aplica · sólo ES) | (no aplica · sólo ES) |
 
 ### Head — Twitter Card
 
@@ -117,7 +117,7 @@ _Entradas: 2._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `twitter:title` | meta/SEO | — | L37 | Reformas Integrales en Barcelona \| Reformas 360 BNC | Reformas Integrales en Barcelona \| Reformas 360 BNC | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 1 | `twitter:title` | meta/SEO | — | L37 | Reformas Integrales en Barcelona \| Reforma 360 BCN | Reformas Integrales en Barcelona \| Reforma 360 BCN | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 2 | `twitter:description` | meta/SEO | — | L38 | Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita. | Empresa de reformas integrales en Barcelona. Equipo propio y garantía escrita. | (no aplica · sólo ES) | (no aplica · sólo ES) |
 
 ### Schema JSON-LD
@@ -126,12 +126,12 @@ _Entradas: 24._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `name` | meta/SEO | — | L— | Reformas 360 BNC | Reformas 360 BNC | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 1 | `name` | meta/SEO | — | L— | Reforma 360 BCN | Reforma 360 BCN | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 2 | `description` | meta/SEO | — | L— | Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. | Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantía escrita. | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 3 | `contactPoint.telephone` | meta/SEO | — | L— | +34-93-123-45-67 | +34-93-123-45-67 | (no aplica · sólo ES) | (no aplica · sólo ES) |
-| 4 | `name` | meta/SEO | — | L— | Reformas 360 BNC | Reformas 360 BNC | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 4 | `name` | meta/SEO | — | L— | Reforma 360 BCN | Reforma 360 BCN | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 5 | `telephone` | meta/SEO | — | L— | +34-93-123-45-67 | +34-93-123-45-67 | (no aplica · sólo ES) | (no aplica · sólo ES) |
-| 6 | `email` | meta/SEO | — | L— | info@reformas360bnc.com | info@reformas360bnc.com | (no aplica · sólo ES) | (no aplica · sólo ES) |
+| 6 | `email` | meta/SEO | — | L— | info@reforma360bcn.com | info@reforma360bcn.com | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 7 | `address.streetAddress` | meta/SEO | — | L— | Carrer de Girona 75 | Carrer de Girona 75 | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 8 | `address.addressLocality` | meta/SEO | — | L— | Barcelona | Barcelona | (no aplica · sólo ES) | (no aplica · sólo ES) |
 | 9 | `address.postalCode` | meta/SEO | — | L— | 08010 | 08010 | (no aplica · sólo ES) | (no aplica · sólo ES) |
@@ -165,8 +165,8 @@ _Entradas: 9._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `header.logoAriaLabel` | i18n-attr | aria-label | L222 | Reformas 360 BNC — Inicio | Reformas 360 BNC — Inicio | Reformes 360 BNC — Inici | Reformas 360 BNC — Home |
-| 2 | `header.logoName` | i18n-text | span | L224 | Reformas 360 BNC | Reformas 360 BNC | Reformes 360 BNC | Reformas 360 BNC |
+| 1 | `header.logoAriaLabel` | i18n-attr | aria-label | L222 | Reforma 360 BCN — Inicio | Reforma 360 BCN — Inicio | Reformes 360 BNC — Inici | Reforma 360 BCN — Home |
+| 2 | `header.logoName` | i18n-text | span | L224 | Reforma 360 BCN | Reforma 360 BCN | Reformes 360 BNC | Reforma 360 BCN |
 | 3 | `header.nav.segmentos` | i18n-text | a | L228 | Soluciones | Soluciones | Solucions | Solutions |
 | 4 | `header.nav.servicios` | i18n-text | a | L229 | Servicios | Servicios | Serveis | Services |
 | 5 | `header.nav.portfolio` | i18n-text | a | L230 | Proyectos | Proyectos | Projectes | Projects |
@@ -429,8 +429,8 @@ _Entradas: 25._
 
 | # | Clave / Campo | Tipo | Tag / Atributo | Linea HTML | ES (HTML · fallback o directo) | ES (JSON) | CA (JSON) | EN (JSON) |
 |---|---|---|---|---|---|---|---|---|
-| 1 | `footer.logoAriaLabel` | i18n-attr | aria-label | L1000 | Reformas 360 BNC — Inicio | Reformas 360 BNC — Inicio | Reformes 360 BNC — Inici | Reformas 360 BNC — Home |
-| 2 | `header.logoName` | i18n-text | span | L1002 | Reformas 360 BNC | Reformas 360 BNC | Reformes 360 BNC | Reformas 360 BNC |
+| 1 | `footer.logoAriaLabel` | i18n-attr | aria-label | L1000 | Reforma 360 BCN — Inicio | Reforma 360 BCN — Inicio | Reformes 360 BNC — Inici | Reforma 360 BCN — Home |
+| 2 | `header.logoName` | i18n-text | span | L1002 | Reforma 360 BCN | Reforma 360 BCN | Reformes 360 BNC | Reforma 360 BCN |
 | 3 | `empresa.tagline` | i18n-text | p | L1004 | Reforma tu hogar sin sorpresas — Equipo propio en Barcelona | Reforma tu hogar sin sorpresas — Equipo propio en Barcelona | Reforma la teva llar sense sorpreses — Equip propi a Barcelona | Renovate your home with no surprises — In-house team in Barcelona |
 | 4 | `footer.social.ariaLabel` | i18n-attr | aria-label | L1005 | Redes sociales | Redes sociales | Xarxes socials | Social media |
 | 5 | `footer.cols.servicios.title` | i18n-text | h3 | L1014 | Servicios | Servicios | Serveis | Services |
@@ -447,10 +447,10 @@ _Entradas: 25._
 | 16 | `footer.cols.empresa.items.faq` | i18n-text | li | L1032 | <a href="#faq" data-i18n="footer.cols.empresa.items.faq">Preguntas frecuentes</a> | Preguntas frecuentes | Preguntes freqüents | FAQ |
 | 17 | `footer.cols.contacto.title` | i18n-text | h3 | L1038 | Contacto | Contacto | Contacte | Contact |
 | 18 | `footer.cols.contacto.telefono` | i18n-text | a | L1044 | +34 93 123 45 67 | +34 93 123 45 67 | +34 93 123 45 67 | +34 93 123 45 67 |
-| 19 | `footer.cols.contacto.email` | i18n-text | a | L1051 | info@reformas360bnc.com | info@reformas360bnc.com | info@reformes360bcn.com | info@reformas360bnc.com |
+| 19 | `footer.cols.contacto.email` | i18n-text | a | L1051 | info@reforma360bcn.com | info@reforma360bcn.com | info@reformes360bcn.com | info@reforma360bcn.com |
 | 20 | `footer.cols.contacto.direccion` | i18n-text | address | L1058 | Carrer de Girona 75, Principal, 08010 Barcelona | Carrer de Girona 75, Principal, 08010 Barcelona | Carrer de Girona 75, Principal, 08010 Barcelona | Carrer de Girona 75, Principal, 08010 Barcelona |
 | 21 | `footer.cols.contacto.horario` | i18n-text | span | L1065 | L-V 9:00-18:00, S 10:00-14:00 | L-V 9:00-18:00, S 10:00-14:00 | Dl-Dv 9:00-18:00, Ds 10:00-14:00 | Mon-Fri 9:00-18:00, Sat 10:00-14:00 |
-| 22 | `footer.copyright` | i18n-text | p | L1072 | © 2026 Reformas 360 BNC. Todos los derechos reservados. | © 2026 Reformas 360 BNC. Todos los derechos reservados. | © 2026 Reformes 360 BNC. Tots els drets reservats. | © 2026 Reformas 360 BNC. All rights reserved. |
+| 22 | `footer.copyright` | i18n-text | p | L1072 | © 2026 Reforma 360 BCN. Todos los derechos reservados. | © 2026 Reforma 360 BCN. Todos los derechos reservados. | © 2026 Reformes 360 BNC. Tots els drets reservats. | © 2026 Reforma 360 BCN. All rights reserved. |
 | 23 | `footer.legal.avisoLegal` | i18n-text | li | L1074 | <a href="/legal/es/aviso-legal.html" data-i18n="footer.legal.avisoLegal">Aviso legal</a> | Aviso legal | Avís legal | Legal notice |
 | 24 | `footer.legal.privacidad` | i18n-text | li | L1075 | <a href="/legal/es/politica-privacidad.html" data-i18n="footer.legal.privacidad">Política de privacidad</a> | Política de privacidad | Política de privacitat | Privacy policy |
 | 25 | `footer.legal.cookies` | i18n-text | li | L1076 | <a href="/legal/es/politica-cookies.html" data-i18n="footer.legal.cookies">Política de cookies</a> | Política de cookies | Política de cookies | Cookies policy |

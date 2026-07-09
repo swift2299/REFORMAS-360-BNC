@@ -8,18 +8,18 @@
     "nota": "MOCK Sprint i18n — pending professional translator in F7. Replace before publishing."
   },
   "meta": {
-    "siteTitle": "Reformas 360 BNC",
+    "siteTitle": "Reforma 360 BCN",
     "siteSubtitle": "Full renovation company in Barcelona",
     "metaDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty. Specialists in Homeowners Associations. Free quote.",
-    "ogTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "ogTitle": "Full Renovation in Barcelona | Reforma 360 BCN",
     "ogDescription": "Full renovation company in Barcelona. In-house team, fixed-price contract and written warranty.",
-    "twitterTitle": "Full Renovation in Barcelona | Reformas 360 BNC",
+    "twitterTitle": "Full Renovation in Barcelona | Reforma 360 BCN",
     "twitterDescription": "Full renovation company in Barcelona. In-house team and written warranty."
   },
   "header": {
     "skipLink": "Skip to main content",
-    "logoName": "Reformas 360 BNC",
-    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "logoName": "Reforma 360 BCN",
+    "logoAriaLabel": "Reforma 360 BCN — Home",
     "nav": {
       "segmentos": "Solutions",
       "servicios": "Services",
@@ -294,8 +294,8 @@
     "privacidadHref": "/legal/en/privacy-policy.html"
   },
   "footer": {
-    "copyright": "© 2026 Reformas 360 BNC. All rights reserved.",
-    "logoAriaLabel": "Reformas 360 BNC — Home",
+    "copyright": "© 2026 Reforma 360 BCN. All rights reserved.",
+    "logoAriaLabel": "Reforma 360 BCN — Home",
     "cols": {
       "servicios": {
         "title": "Services",
@@ -320,7 +320,7 @@
       "contacto": {
         "title": "Contact",
         "telefono": "+34 93 123 45 67",
-        "email": "info@reformas360bnc.com",
+        "email": "info@reforma360bcn.com",
         "direccion": "Carrer de Girona 75, Principal, 08010 Barcelona",
         "horario": "Mon-Fri 9:00-18:00, Sat 10:00-14:00"
       }

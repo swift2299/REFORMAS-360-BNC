@@ -1,7 +1,7 @@
 # F2 Research — Análisis de Competencia Local
 
-**Proyecto:** Landing Page Reformas 360 BNC
-**Cliente:** Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
+**Cliente:** Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Diseño aprobado:** Opción A — Mediterráneo
 
@@ -9,7 +9,7 @@
 
 ## 1. Resumen Ejecutivo
 
-Se han analizado **9 competidores locales** del sector reformas integrales en Barcelona. El análisis incluye capturas de pantalla de cada web, extracción de copy, SEO on-page, patrones de UI y pricing. El objetivo es identificar oportunidades de diferenciación para Reformas 360 BNC antes de definir la estructura de la landing.
+Se han analizado **9 competidores locales** del sector reformas integrales en Barcelona. El análisis incluye capturas de pantalla de cada web, extracción de copy, SEO on-page, patrones de UI y pricing. El objetivo es identificar oportunidades de diferenciación para Reforma 360 BCN antes de definir la estructura de la landing.
 
 ### Competidores analizados
 1. Koncepto (reformasintegrales.com)
@@ -93,7 +93,7 @@ Portafolio/Proyectos → Testimonios → FAQ → Formulario contacto → Footer
 | ENCA | "Reformas de cocinas en Barcelona" |
 | COAN | "REFORMAS INTEGRALES BARCELONA" |
 
-**Insight:** Solo 1/9 (Montaplac) usa headline enfocado en **beneficio** en lugar de en **descripción**. Todos los demás son genéricos. Oportunidad para Reformas 360 BNC.
+**Insight:** Solo 1/9 (Montaplac) usa headline enfocado en **beneficio** en lugar de en **descripción**. Todos los demás son genéricos. Oportunidad para Reforma 360 BCN.
 
 ### 4.2 Propuestas de valor recurrentes
 - "Presupuesto gratuito / sin compromiso" — 100%
@@ -205,7 +205,7 @@ Portafolio/Proyectos → Testimonios → FAQ → Formulario contacto → Footer
 - **COAN** — Lo trata en una sección específica sobre "tramites y subvenciones disponibles"
 - **Dimari** — Lo cita en su copy: "damos servicio a comunidades, particulares y a otras empresas"
 
-**Oportunidad:** Ninguno lo trata como eje principal de su propuesta. Reformas 360 BNC puede explotar este nicho con:
+**Oportunidad:** Ninguno lo trata como eje principal de su propuesta. Reforma 360 BCN puede explotar este nicho con:
 - Sección dedicada en la landing con copy específico
 - Landing propia `/comunidades` (si se requiere)
 - Keywords long-tail específicas
@@ -234,13 +234,13 @@ Portafolio/Proyectos → Testimonios → FAQ → Formulario contacto → Footer
 - Reforma integral 100m²: 44.433€ (Dimari)
 
 ### 8.3 Conclusión
-Reformas 360 BNC ha decidido NO publicar pricing en la landing. La sección pricing de la landing se sustituye por CTA directo a "Solicita presupuesto". El análisis de pricing del sector queda como referencia de mercado (para uso interno) pero no como oportunidad a explotar.
+Reforma 360 BCN ha decidido NO publicar pricing en la landing. La sección pricing de la landing se sustituye por CTA directo a "Solicita presupuesto". El análisis de pricing del sector queda como referencia de mercado (para uso interno) pero no como oportunidad a explotar.
 
 ---
 
 ## 9. Hallazgos Clave y Recomendaciones
 
-### 9.1 Oportunidades para Reformas 360 BNC
+### 9.1 Oportunidades para Reforma 360 BCN
 
 1. **Headline con beneficio, no descripción**
    - ❌ "Reformas Integrales en Barcelona" (lo que dicen casi todos)
@@ -249,7 +249,7 @@ Reformas 360 BNC ha decidido NO publicar pricing en la landing. La sección pric
 2. **Comunidades de vecinos como servicio destacado**
    - Solo 3/9 lo mencionan y ninguno lo trata como eje principal
    - Oportunidad de nicho con leads cualificados y baja competencia
-   - Reformas 360 BNC puede ser la empresa de referencia para Comunidades en BCN
+   - Reforma 360 BCN puede ser la empresa de referencia para Comunidades en BCN
 
 3. **3 segmentos de cliente diferenciados**
    - Particulares (piso, casa, cocina, baño)

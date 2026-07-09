@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 2,
+  "slug": "hero",
+  "name": "Hero",
+  "category": "layout",
+  "preview": "preview/component-hero.html",
+  "tokensConsumed": [
+    "--bg-surface", "--text-primary", "--text-secondary", "--text-accent",
+    "--font-heading", "--font-body",
+    "--text-5xl", "--text-4xl", "--text-3xl", "--text-lg", "--text-sm",
+    "--weight-bold", "--weight-semibold", "--weight-regular",
+    "--leading-tight", "--leading-relaxed", "--tracking-wide", "--tracking-wider",
+    "--space-4", "--space-6", "--space-8", "--space-10", "--space-12",
+    "--border-neutral-l1",
+    "--radius-xl",
+    "--bg-overlay-l2", "--bg-overlay-l3"
+  ],
+  "domAnatomy": {
+    "root": { "tag": "section", "classes": ["ds-hero"] },
+    "children": [
+      { "tag": "div", "classes": ["ds-hero__inner"] },
+      { "tag": "div", "classes": ["ds-hero__content"] },
+      { "tag": "h1", "classes": ["ds-hero__title"] },
+      { "tag": "p", "classes": ["ds-hero__subtitle"] },
+      { "tag": "div", "classes": ["ds-hero__actions"] },
+      { "tag": "div", "classes": ["ds-hero__image"] }
+    ]
+  },
+  "variants": [
+    { "name": "right-image", "modifiers": [], "description": "Texto izq, imagen dcha (default)" },
+    { "name": "left-image", "modifiers": ["ds-hero--image-left"], "description": "Imagen izq, texto dcha" },
+    { "name": "stacked", "modifiers": ["ds-hero--stacked"], "description": "Todo centrado, imagen debajo" },
+    { "name": "with-stats", "modifiers": [], "description": "Con métricas debajo del subtitle" }
+  ],
+  "doNotInvent": [
+    "No cambiar el ratio del image container (4/3)",
+    "No usar bg-overlay sin ser overlay real de la imagen"
+  ]
+}

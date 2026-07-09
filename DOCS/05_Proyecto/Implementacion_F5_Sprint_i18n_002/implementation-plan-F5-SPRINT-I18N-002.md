@@ -166,18 +166,18 @@ Crear `DOCS/05_Proyecto/Implementacion_F5_Sprint_i18n_002/RED_REPORT.md` con:
 
 ```html
 <!-- ANTES -->
-<span class="logo__name">Reformas 360 BNC</span>
+<span class="logo__name">Reforma 360 BCN</span>
 <!-- DESPUÉS -->
-<span class="logo__name" data-i18n="header.logoName">Reformas 360 BNC</span>
+<span class="logo__name" data-i18n="header.logoName">Reforma 360 BCN</span>
 ```
 
 ### T-02.3 · Logo aria-label (1)
 
 ```html
 <!-- ANTES -->
-<a href="/" class="logo" aria-label="Reformas 360 BNC — Inicio">
+<a href="/" class="logo" aria-label="Reforma 360 BCN — Inicio">
 <!-- DESPUÉS -->
-<a href="/" class="logo" data-i18n-attr="aria-label:header.logoAriaLabel" aria-label="Reformas 360 BNC — Inicio">
+<a href="/" class="logo" data-i18n-attr="aria-label:header.logoAriaLabel" aria-label="Reforma 360 BCN — Inicio">
 ```
 
 ### T-02.4 · 6 nav links (6)
@@ -390,7 +390,7 @@ Aplicar a los 5 labels. El `<span data-i18n>` reemplaza solo su textContent; el 
 ### T-02.25 · Footer (1)
 
 ```html
-<p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+<p class="site-footer__copyright" data-i18n="footer.copyright">© 2026 Reforma 360 BCN. Todos los derechos reservados.</p>
 ```
 
 ### T-02.26 · Back-to-top aria-label (1)

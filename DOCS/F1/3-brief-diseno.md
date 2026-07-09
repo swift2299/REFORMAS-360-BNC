@@ -1,7 +1,7 @@
 # Brief Diseño
 
-**Proyecto:** Landing Page Reformas 360 BNC
-**Cliente:** Reformas 360 BNC
+**Proyecto:** Landing Page Reforma 360 BCN
+**Cliente:** Reforma 360 BCN
 **Fecha:** 2026-07-01
 **Servicio:** Landing Page (`landing`)
 **Versión:** 1.2 — **GANADORA: Opción A — Mediterráneo**

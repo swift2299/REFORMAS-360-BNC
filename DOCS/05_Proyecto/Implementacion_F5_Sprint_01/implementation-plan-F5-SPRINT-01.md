@@ -1,4 +1,4 @@
-﻿# IMPLEMENTATION PLAN Â· F5 SPRINT 01 (PARTE A: Fases 0-3)
+# IMPLEMENTATION PLAN Â· F5 SPRINT 01 (PARTE A: Fases 0-3)
 
 > **Plan segmentado por fases / tareas / subtareas atÃ³micas + snippets copy-paste + invariantes explÃ­citos.**
 >
@@ -66,13 +66,13 @@ Origen: SPEC Â§1.5 + Â§2.3.1 + AGENTS.md R4.
 - **NO hacer:** hardcodear telÃ©fono, direcciÃ³n, nombre en HTML. Nunca escribir `"MarÃ­a G."` directamente en HTML â€” va en el JSON.
 - **NO hacer:** usar `"undefined"` ni `null` literal en HTML â€” siempre `<!-- PENDIENTE -->` si JSON tiene `null`.
 
-### R4. **PROHIBIDO meter el nombre "Reformas 360 BNC" dentro del SVG del logo**
+### R4. **PROHIBIDO meter el nombre "Reforma 360 BCN" dentro del SVG del logo**
 
 - **Hacer:**
   ```html
   <a href="/" class="logo">
     <img src="/graphic/logo/logo-symbol.svg" alt="" class="logo__symbol" aria-hidden="true">
-    <span class="logo__name">Reformas 360 BNC</span>
+    <span class="logo__name">Reforma 360 BCN</span>
   </a>
   ```
 - **NO hacer:** `<img src="/graphic/logo/logo-with-text.svg">` (el texto siempre en `<span>` HTML)
@@ -362,7 +362,7 @@ Si encuentras estos tÃ©rminos en el SPEC, PLAN o tasks, su significado es **EX
 
 ```xml
 <!--
-  favicon.svg â€” Reformas 360 BNC
+  favicon.svg â€” Reforma 360 BCN
   Basado en logo-symbol.svg (variante default).
   Colores coinciden con tokens del F4 (--bg-brand y --bg-accent).
   Autor: IA Â· Sprint 01 Â· 2026-07-04
@@ -383,7 +383,7 @@ Si encuentras estos tÃ©rminos en el SPEC, PLAN o tasks, su significado es **EX
 <!-- âŒ âŒ âŒ NUNCA dentro de /landing/graphic/*.svg âŒ âŒ âŒ -->
 <svg ...>
   <rect width="100%" height="100%" fill="white"/>  <!-- rompe transparencia -->
-  <text>Reformas 360 BNC</text>                    <!-- nombre va en HTML, no SVG -->
+  <text>Reforma 360 BCN</text>                    <!-- nombre va en HTML, no SVG -->
   <path fill="red"/>                               <!-- hex hardcoded fuera de favicon -->
 </svg>
 ```
@@ -408,7 +408,7 @@ Si encuentras estos tÃ©rminos en el SPEC, PLAN o tasks, su significado es **EX
 
 ```css
 /**
- * styles.css â€” Reformas 360 BNC Landing Â· Sprint 01
+ * styles.css â€” Reforma 360 BCN Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01 (aprobado 2026-07-04)
  * PLAN: implementation-plan.md (Part A + Part B)
  * Autor: IA Â· 2026-07-04
@@ -1019,23 +1019,23 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
   <meta name="geo.placename" content="Barcelona">
   <meta name="language" content="es-ES">
 
-  <title>Reformas Integrales en Barcelona | Reformas 360 BNC</title>
-  <link rel="canonical" href="https://reformas360bnc.com/">
+  <title>Reformas Integrales en Barcelona | Reforma 360 BCN</title>
+  <link rel="canonical" href="https://reforma360bcn.com/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://reformas360bnc.com/">
-  <meta property="og:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta property="og:url" content="https://reforma360bcn.com/">
+  <meta property="og:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta property="og:description" content="Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita.">
-  <meta property="og:image" content="https://reformas360bnc.com/graphic/og-image.png">
+  <meta property="og:image" content="https://reforma360bcn.com/graphic/og-image.png">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:site_name" content="Reformas 360 BNC">
+  <meta property="og:site_name" content="Reforma 360 BCN">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reformas 360 BNC">
+  <meta name="twitter:title" content="Reformas Integrales en Barcelona | Reforma 360 BCN">
   <meta name="twitter:description" content="Empresa de reformas integrales en Barcelona. Equipo propio y garantÃ­a escrita.">
-  <meta name="twitter:image" content="https://reformas360bnc.com/graphic/og-image.png">
+  <meta name="twitter:image" content="https://reforma360bcn.com/graphic/og-image.png">
 
   <!-- Favicon + Apple touch -->
   <link rel="icon" type="image/svg+xml" href="/graphic/favicon.svg">
@@ -1090,9 +1090,9 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Reformas 360 BNC",
-  "url": "https://reformas360bnc.com",
-  "logo": "https://reformas360bnc.com/graphic/logo/logo-symbol.svg",
+  "name": "Reforma 360 BCN",
+  "url": "https://reforma360bcn.com",
+  "logo": "https://reforma360bcn.com/graphic/logo/logo-symbol.svg",
   "description": "Empresa de reformas integrales en Barcelona. Equipo propio, presupuesto por contrato y garantÃ­a escrita.",
   "contactPoint": {
     "@type": "ContactPoint",
@@ -1114,10 +1114,10 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://reformas360bnc.com/#business",
-  "name": "Reformas 360 BNC",
-  "image": "https://reformas360bnc.com/graphic/og-image.png",
-  "url": "https://reformas360bnc.com",
+  "@id": "https://reforma360bcn.com/#business",
+  "name": "Reforma 360 BCN",
+  "image": "https://reforma360bcn.com/graphic/og-image.png",
+  "url": "https://reforma360bcn.com",
   "telephone": "+34-93-123-45-67",
   "priceRange": "â‚¬â‚¬",
   "address": {
@@ -1255,9 +1255,9 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
   <header id="site-header" class="site-header" data-state="top">
     <div class="site-header__inner">
       <!-- R4: Logo con sÃ­mbolo + nombre como <span> HTML -->
-      <a href="/" class="logo" aria-label="Reformas 360 BNC â€” Inicio">
+      <a href="/" class="logo" aria-label="Reforma 360 BCN â€” Inicio">
         <img src="/graphic/logo/logo-symbol.svg" alt="" class="logo__symbol" aria-hidden="true" width="32" height="32">
-        <span class="logo__name">Reformas 360 BNC</span>
+        <span class="logo__name">Reforma 360 BCN</span>
       </a>
 
       <nav class="site-nav" aria-label="NavegaciÃ³n principal">
@@ -1485,7 +1485,7 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 ```html
   <footer id="site-footer" class="site-footer">
     <div class="container">
-      <p class="site-footer__copyright">Â© 2026 Reformas 360 BNC. Todos los derechos reservados.</p>
+      <p class="site-footer__copyright">Â© 2026 Reforma 360 BCN. Todos los derechos reservados.</p>
     </div>
   </footer>
 
@@ -1534,7 +1534,7 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 
 ```javascript
 /**
- * whatsapp.js â€” Reformas 360 BNC Landing Â· Sprint 01
+ * whatsapp.js â€” Reforma 360 BCN Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01
  * PLAN: implementation-plan.md (Phase 5 / T-05)
  * Autor: IA Â· 2026-07-04
@@ -1600,7 +1600,7 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 
 ```javascript
 /**
- * form-handler.js â€” Reformas 360 BNC Landing Â· Sprint 01
+ * form-handler.js â€” Reforma 360 BCN Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01
  * PLAN: implementation-plan.md (Phase 5 / T-06)
  * Autor: IA Â· 2026-07-04
@@ -1767,7 +1767,7 @@ body:has(.whatsapp-float) .back-to-top { bottom: 104px; /* 56 + 24 + 24 */ }
 
 ```javascript
 /**
- * main.js â€” Reformas 360 BNC Landing Â· Sprint 01
+ * main.js â€” Reforma 360 BCN Landing Â· Sprint 01
  * SPEC: SPEC-F5-SPRINT-01
  * PLAN: implementation-plan.md (Phase 5 / T-07)
  * Autor: IA Â· 2026-07-04
@@ -2010,7 +2010,7 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://reformas360bnc.com/sitemap.xml
+Sitemap: https://reforma360bcn.com/sitemap.xml
 ```
 
 ### T-08.3 â€” Crear `landing/sitemap.xml`
@@ -2019,7 +2019,7 @@ Sitemap: https://reformas360bnc.com/sitemap.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://reformas360bnc.com/</loc>
+    <loc>https://reforma360bcn.com/</loc>
     <lastmod>2026-07-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>

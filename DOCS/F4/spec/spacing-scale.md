@@ -1,4 +1,4 @@
-# Spacing Scale — Reformas 360 BNC Design System
+# Spacing Scale — Reforma 360 BCN Design System
 
 ## Escala de referencia
 

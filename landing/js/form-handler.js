@@ -1,5 +1,5 @@
 /**
- * form-handler.js — Reformas 360 BNC Landing · Sprint 01 + Sprint 04
+ * form-handler.js — Reforma 360 BCN Landing · Sprint 01 + Sprint 04
  * SPEC: SPEC-F5-SPRINT-01 / SPEC-F5-SPRINT-04
  * PLAN: implementation-plan-F5-SPRINT-04.md (Phase 5 / T-04.5)
  * Autor: IA · 2026-07-04

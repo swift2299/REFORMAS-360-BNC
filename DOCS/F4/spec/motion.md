@@ -1,4 +1,4 @@
-# Motion — Reformas 360 BNC Design System
+# Motion — Reforma 360 BCN Design System
 
 ## Duraciones
 
