@@ -1,30 +1,30 @@
-# OG Image — Pendiente
+# OG Image — Sprint logo-2026-07-09
 
 ## Estado
-🚧 **NO creado en Sprint 01** — marcado como TODO para Sprint 08 o F7 Delivery.
+✅ **Versión 2 (logo-only) creada** durante el sprint de rebranding del logo. El `og-image.png` definitivo con foto de proyecto real + texto sigue pendiente para F7 cuando lleguen las fotos reales del cliente.
 
-## Por qué
-- Sprint 01 no tiene acceso a las fotos reales del cliente (se facilitan en F7 según `task-board-f5.md`)
-- El `og-image.png` definitivo debe mostrar `logo-symbol--inverted.svg` sobre fondo `--bg-brand` (#2c3e50) con tagline + foto de un proyecto real
-- Crear un placeholder sintético en Sprint 01 introduce deuda técnica y un binario de baja calidad que tendríamos que regenerar
+## Versión actual
+- Archivo: `landing/graphic/og-image.png` (1200x630, 223 KB)
+- Contenido: solo el logo completo del cliente (`logo-full-letras.png`) centrado sobre fondo off-white con gradiente sutil, círculo decorativo naranja y banda vertical naranja a la derecha
+- Sin texto adicional (el logo ya lleva "REFORMA 360 BCN")
+- Sin foto de proyecto
 
-## Qué hace falta para crearlo
+## Versión archivada
+- `landing/graphic/old-og-image-v1.png` — primera versión que generé con tagline cortado por problemas de tipografía
+- `landing/graphic/old-og-image.svg` — SVG inline original de antes del rebranding (con el logo anterior)
+
+## Versión definitiva (pendiente para F7)
 1. Cliente facilita 1 foto real de proyecto terminado (mínimo 1200x630 px ratio)
 2. Diseño con texto superpuesto:
    - Headline: "Reformas integrales en Barcelona"
    - Subheadline: "Equipo propio · Presupuesto cerrado · Garantía escrita"
-   - Logo `--inverted.svg` bottom-left
+   - Logo + foto de proyecto
 3. Formato: PNG 1200x630, optimizado < 200 KB
 4. Path final: `landing/graphic/og-image.png`
 
-## Placeholder temporal actual
-- En `<meta property="og:image" content="https://reforma360bcn.com/graphic/og-image.png">` se apunta a este path
-- Cuando el archivo no exista, Facebook/Twitter mostrarán fallback automático (peor experiencia social pero no rompe SEO)
-
-## Trabajo futuro
-- Crear `SPEC-F5-SPRINT-08-OG-IMAGE` o incluir en Sprint 08
-- O crear `SPEC-F7-OG-IMAGE` si se decide esperar a las fotos reales del cliente
-- Decisión: depende de cuándo se reciban las fotos (¿F7 = junto con deploy?, ¿Sprint 08 = antes del QA?)
+## Referencias
+- Sprint: `DOCS/05_Proyecto/Implementacion_F5_Sprint_Logo_2026-07-09/` (cuando se cree el sprint formal)
+- Script de generación: `landing/graphic/make-og-image.py`
 
 ---
-*Creado en Sprint 01 siguiendo decisión de NO crear contenido sin assets del cliente.*
+*Actualizado 2026-07-09 tras rebranding del logo. v1 archivado por texto cortado.*

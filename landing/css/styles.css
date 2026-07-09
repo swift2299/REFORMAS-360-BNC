@@ -686,12 +686,12 @@
   font-weight: var(--weight-bold);
 }
 .logo__name-sub {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 0;
+  column-gap: 0.6em;
   font-size: 0.7em;
-  letter-spacing: 0.35em;
+  letter-spacing: normal;
   grid-column: 1;
   justify-self: stretch;
   width: 100%;
@@ -707,10 +707,12 @@
   background: var(--color-accent);
   border-radius: 1px;
   min-width: 0;
+  align-self: center;
 }
 .logo__name-bcn {
   display: inline-block;
   flex: 0 0 auto;
+  letter-spacing: 0.35em;
 }
 .logo:hover .logo__name,
 .logo:focus-visible .logo__name {
@@ -1231,12 +1233,12 @@ body:has(.whatsapp-float) .back-to-top {
   font-weight: var(--weight-bold);
 }
 .site-footer__logo-name-sub {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 0;
+  column-gap: 0.6em;
   font-size: 0.62em;
-  letter-spacing: 0.4em;
+  letter-spacing: normal;
   color: rgba(255, 255, 255, 0.75);
   font-weight: var(--weight-semi);
   text-transform: uppercase;
@@ -1249,10 +1251,12 @@ body:has(.whatsapp-float) .back-to-top {
   background: var(--color-accent-light);
   border-radius: 1px;
   min-width: 0;
+  align-self: center;
 }
 .site-footer__logo-name-bcn {
   display: inline-block;
   flex: 0 0 auto;
+  letter-spacing: 0.4em;
 }
 .site-footer__logo:hover .site-footer__logo-name,
 .site-footer__logo:focus-visible .site-footer__logo-name {
